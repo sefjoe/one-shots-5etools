@@ -314,7 +314,7 @@
                       "type": "image",
                       "href": {
                         "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/trouble-at-grogs-5etools/main/one-shots/chaos-at-the-food-court/west_fountain_player.png"
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/chaos-at-the-food-court/west_fountain_player.png"
                       },
                       "imageType": "mapPlayer",
                       "title": "West Concourse & Fountain - Players",
@@ -399,7 +399,7 @@
                       "type": "image",
                       "href": {
                         "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/trouble-at-grogs-5etools/main/one-shots/chaos-at-the-food-court/west_fountain_dm.png"
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/chaos-at-the-food-court/west_fountain_dm.png"
                       },
                       "imageType": "map",
                       "title": "West Concourse & Fountain - DM",
@@ -484,7 +484,7 @@
                       "type": "image",
                       "href": {
                         "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/trouble-at-grogs-5etools/main/one-shots/chaos-at-the-food-court/east_foodcourt_player.png"
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/chaos-at-the-food-court/east_foodcourt_player.png"
                       },
                       "imageType": "mapPlayer",
                       "title": "East Food Court & Coronet - Players",
@@ -548,7 +548,7 @@
                       "type": "image",
                       "href": {
                         "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/trouble-at-grogs-5etools/main/one-shots/chaos-at-the-food-court/east_foodcourt_dm.png"
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/chaos-at-the-food-court/east_foodcourt_dm.png"
                       },
                       "imageType": "map",
                       "title": "East Food Court & Coronet - DM",

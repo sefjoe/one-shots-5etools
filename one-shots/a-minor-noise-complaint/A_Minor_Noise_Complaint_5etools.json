@@ -448,7 +448,7 @@
                       "type": "image",
                       "href": {
                         "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/trouble-at-grogs-5etools/main/one-shots/a-minor-noise-complaint/img/summit-map.png"
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/a-minor-noise-complaint/img/summit-map.png"
                       },
                       "imageType": "map",
                       "title": "Agnes Grist’s Summit — DM Map, 20 × 16 squares",
@@ -460,7 +460,7 @@
                     }
                   ]
                 },
-                "{@link Open Summit Map|https://raw.githubusercontent.com/sefjoe/trouble-at-grogs-5etools/main/one-shots/a-minor-noise-complaint/img/summit-map.png}"
+                "{@link Open Summit Map|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/a-minor-noise-complaint/img/summit-map.png}"
               ],
               "id": "401"
             },
