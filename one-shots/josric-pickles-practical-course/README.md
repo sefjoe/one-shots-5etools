@@ -62,7 +62,7 @@ This version includes the corrected lesson-marker phrase, optional Librarian and
 All eight approved raster maps are stored in `img/adventure/JPTC/` and linked with direct raw GitHub image URLs. Each image is registered as a native 5etools map with its dimensions and a unique ID. Import the JSON using its raw URL, or update the existing homebrew entry; no local image-folder installation is required. The v1.6 adventure text is preserved.
 
 Import URL:
-https://raw.githubusercontent.com/sefjoe/Josric-Pickle-s-Practical-Course-for-Adventurers/main/Josric_Pickle_Practical_Course_for_Adventurers_5etools.json
+https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/josric-pickles-practical-course/Josric_Pickle_Practical_Course_for_Adventurers_5etools.json
 
 
 ## Approved map set
