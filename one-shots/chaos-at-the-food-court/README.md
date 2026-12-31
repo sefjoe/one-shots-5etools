@@ -9,7 +9,7 @@
 
 Load from URL:
 
-https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/chaos-at-the-food-court/Chaos_at_the_Food_Court_5etools.json
+https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/chaos-at-the-food-court/Chaos_at_the_Food_Court_5etools.json
 
 The adventure uses linked 2024 Monster Manual creature blocks (XMM).
 
