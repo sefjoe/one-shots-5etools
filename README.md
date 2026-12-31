@@ -1,5 +1,7 @@
 # Trouble at Grog's — 5etools Assets
 
+Other one-shots, including Josric Pickle's Practical Course, are in [one-shots/](one-shots/).
+
 Hall of Heroes DM qualification one-shot conversion of the older published adventure **Trouble at Grog's**.
 
 - Live 5etools update file: `Trouble_at_Grogs_5etools_CURRENT.json`
