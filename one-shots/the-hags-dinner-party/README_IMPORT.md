@@ -3,7 +3,7 @@
 In 5etools, open **Manage Homebrew** → **Load from URL** and paste this direct JSON link:
 
 ```text
-https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/the-hags-dinner-party/A_Matter_of_Hospitality_V13_4_5etools.json
+https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/the-hags-dinner-party/A_Matter_of_Hospitality_V13_4_5etools.json
 ```
 
 The previous `The_Hags_Dinner_Party_V13_4_5etools.json` import URL remains available as a compatibility alias. Both have the current adventure title and the same stable 5etools source ID. Do not import both as separate adventures.
