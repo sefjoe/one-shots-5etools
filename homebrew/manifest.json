@@ -20,10 +20,10 @@
   {
     "title": "An Honest Living",
     "source": "AHLCampaign",
-    "version": "2.25",
+    "version": "2.26",
     "canonical_url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/refs/heads/main/An_Honest_Living.json",
-    "canonical_sha256": "e8b1c9b12e3708e2413a73c6082e0a04e797e4a7c4f22c597f61023ab1056095",
-    "catalog_sha256": "e8b1c9b12e3708e2413a73c6082e0a04e797e4a7c4f22c597f61023ab1056095",
+    "canonical_sha256": "cb9288a73725a404324e7654bac33cd27cc30a5624e062da3f84d94df158e70f",
+    "catalog_sha256": "cb9288a73725a404324e7654bac33cd27cc30a5624e062da3f84d94df158e70f",
     "private_notes_omitted": false
   },
   {
@@ -65,10 +65,10 @@
   {
     "title": "Trouble at Grog's",
     "source": "TGHall2026",
-    "version": "2.0",
+    "version": "2.1",
     "canonical_url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/Trouble_at_Grogs_5etools_CURRENT.json",
-    "canonical_sha256": "d73a3ce79ff8976b86a8d1387ad86d0a702cd5679764ab9e0935d0b4f5b28c54",
-    "catalog_sha256": "d73a3ce79ff8976b86a8d1387ad86d0a702cd5679764ab9e0935d0b4f5b28c54",
+    "canonical_sha256": "40c079925589b2ec1d222f8245194f4a00373c1233446e378ed03dbc1d370298",
+    "catalog_sha256": "40c079925589b2ec1d222f8245194f4a00373c1233446e378ed03dbc1d370298",
     "private_notes_omitted": false
   }
 ]
