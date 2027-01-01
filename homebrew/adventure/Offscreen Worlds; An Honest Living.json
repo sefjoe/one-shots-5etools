@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.26",
+        "version": "2.27",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798818762
+    "dateLastModified": 1798820120
   },
   "adventure": [
     {
@@ -850,8 +850,7 @@
                       "width": 1752,
                       "height": 1104,
                       "title": "Bral — keyed DM map",
-                      "imageType": "map",
-                      "maxWidth": 700
+                      "maxWidth": 1100
                     },
                     "{@link Player-safe map of Bral|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_City_Player.jpg}"
                   ]
@@ -869,8 +868,7 @@
                       "width": 1470,
                       "height": 1254,
                       "title": "Great Market — illustrated keyed map",
-                      "imageType": "mapPlayer",
-                      "maxWidth": 700
+                      "maxWidth": 1100
                     },
                     {
                       "type": "entries",
@@ -1066,7 +1064,7 @@
                   "width": 2304,
                   "height": 1824,
                   "title": "Map 1. Drummer’s Agency (standard DM deployment)",
-                  "imageType": "map"
+                  "maxWidth": 1100
                 },
                 {
                   "type": "entries",
@@ -2080,7 +2078,7 @@
                   "width": 1600,
                   "height": 1556,
                   "title": "Salvation town map — player-safe",
-                  "maxWidth": 540
+                  "maxWidth": 1100
                 },
                 "The residential lanes and family courts surround the public market. Workers' bunkhouses occupy the southwest edge of the landing field. The public yard road runs past the hoists, bell and checkpoint toward the Pit (17). No tactical scale is implied.",
                 {
@@ -2117,7 +2115,7 @@
                   "width": 1600,
                   "height": 1470,
                   "title": "Market district — player-safe",
-                  "maxWidth": 540
+                  "maxWidth": 1100
                 },
                 "From the landing field (1), the main road passes the company buying counter (5) and independent bread stall (6), crosses the market square (8), and reaches Jenny’s shop (12). Sheriff’s office (9) is on the north side and the company offices (11) on the south.",
                 {
@@ -2898,7 +2896,7 @@
                   "width": 2048,
                   "height": 1536,
                   "title": "The Pit — player arena only",
-                  "maxWidth": 540
+                  "maxWidth": 1100
                 },
                 "The player map shows the western opening, two raised salvage decks, three burrows, the eastern wreck and containment ring. The crystal sits in the brass collar. The concealed passage and vault are omitted.",
                 "{@link Ungridded player-safe view of the Pit|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Pit_Atmosphere.png}",
@@ -3011,7 +3009,7 @@
                   "width": 3264,
                   "height": 2712,
                   "title": "The Pit — illustrated DM map and coordinate key",
-                  "maxWidth": 700
+                  "maxWidth": 1100
                 },
                 "The illustrated arena occupies C5–36/R7–30. The containment sphere is approximately 19 squares (95 ft) across. The Large bulette occupies 2 × 2 squares. The hidden vault occupies C39–47/R14–22 (9 × 9 including border), concealed until the chamber is accessible. Coordinates below refer to the illustrated DM map, not the separate 32 × 24 player arena.",
                 {
@@ -3465,7 +3463,7 @@
                   "width": 1656,
                   "height": 1209,
                   "title": "Salvage bell — keyed illustrated DM map (starting positions)",
-                  "maxWidth": 700
+                  "maxWidth": 1100
                 },
                 {
                   "type": "entries",
@@ -4408,7 +4406,7 @@
                       "title": "The Tavern Brawl — DM deployment",
                       "width": 1572,
                       "height": 1148,
-                      "imageType": "map"
+                      "maxWidth": 1100
                     },
                     "{@link Player-safe battlemap|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/appendices/Tavern_Brawl_Player.jpg}",
                     {
