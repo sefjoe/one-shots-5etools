@@ -6,7 +6,7 @@
         "json": "TGHall2026",
         "abbreviation": "TGH",
         "full": "Trouble at Grog's",
-        "version": "2.1",
+        "version": "2.2",
         "authors": [
           "Grant Boucher",
           "David Boucher",
@@ -21,7 +21,7 @@
     ],
     "edition": "one",
     "dateAdded": 1790311590,
-    "dateLastModified": 1798819591
+    "dateLastModified": 1798822765
   },
   "adventure": [
     {
@@ -402,7 +402,7 @@
                   "type": "image",
                   "href": {
                     "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/dm/happy_troll_dm_social.jpg"
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/painted/dm/happy_troll_dm_social.jpg"
                   },
                   "title": "Happy Troll — DM social",
                   "width": 4568,
@@ -1032,7 +1032,7 @@
               "type": "image",
               "href": {
                 "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/dm/happy_troll_dm_combat_2bandits.jpg"
+                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/painted/dm/happy_troll_dm_combat_2bandits.jpg"
               },
               "title": "Happy Troll — DM combat 2",
               "width": 4568,
@@ -1420,7 +1420,7 @@
               "type": "image",
               "href": {
                 "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/dm/happy_troll_dm_combat_3bandits.jpg"
+                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/painted/dm/happy_troll_dm_combat_3bandits.jpg"
               },
               "title": "Happy Troll — DM combat 3",
               "width": 4568,
@@ -1821,7 +1821,7 @@
               "type": "image",
               "href": {
                 "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/dm/happy_troll_dm_combat_4bandits.jpg"
+                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/painted/dm/happy_troll_dm_combat_4bandits.jpg"
               },
               "title": "Happy Troll — DM combat 4",
               "width": 4568,
@@ -2235,7 +2235,7 @@
               "type": "image",
               "href": {
                 "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/dm/happy_troll_dm_combat_5bandits.jpg"
+                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/painted/dm/happy_troll_dm_combat_5bandits.jpg"
               },
               "title": "Happy Troll — DM combat 5",
               "width": 4568,
@@ -2740,7 +2740,7 @@
               "type": "image",
               "href": {
                 "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/player/happy_troll_player_social.jpg"
+                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/painted/player/happy_troll_player_social.jpg"
               },
               "title": "Happy Troll — Player social",
               "width": 4568,
@@ -2765,7 +2765,7 @@
               "type": "image",
               "href": {
                 "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/player/happy_troll_player_combat.jpg"
+                "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/painted/player/happy_troll_player_combat.jpg"
               },
               "title": "Happy Troll — Player combat",
               "width": 4568,
@@ -2798,7 +2798,7 @@
                   "type": "image",
                   "href": {
                     "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/dm/happy_troll_dm_social.jpg"
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/painted/dm/happy_troll_dm_social.jpg"
                   },
                   "title": "Happy Troll — DM social",
                   "width": 4568,
