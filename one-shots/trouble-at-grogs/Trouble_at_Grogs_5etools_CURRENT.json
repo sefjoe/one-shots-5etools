@@ -6,7 +6,7 @@
         "json": "TGHall2026",
         "abbreviation": "TGH",
         "full": "Trouble at Grog's",
-        "version": "1.9-appendices",
+        "version": "2.0-review.2",
         "authors": [
           "Grant Boucher",
           "David Boucher",
@@ -21,7 +21,7 @@
     ],
     "edition": "one",
     "dateAdded": 1790311590,
-    "dateLastModified": 1798811704
+    "dateLastModified": 1798813902
   },
   "adventure": [
     {
@@ -32,8 +32,8 @@
       "published": "2026-09-24",
       "storyline": "Hall One-Shots",
       "level": {
-        "start": 3,
-        "end": 3
+        "start": 5,
+        "end": 5
       },
       "contents": [
         {
@@ -43,7 +43,8 @@
             "Adventure Background",
             "The Conspiracy",
             "Three-Hour Structure",
-            "Core Cast"
+            "Core Cast",
+            "Personal Miniature Pull"
           ]
         },
         {
@@ -67,6 +68,7 @@
             "Ellie Felan",
             "Sid Barrow",
             "Yuri Kinnon",
+            "Search the Cellar",
             "Evidence Strength",
             "1:15 Decision Checkpoint"
           ]
@@ -76,13 +78,63 @@
           "headers": [
             "Maps",
             "Evacuating the Tavern",
-            "Combat Map — Locked Build",
             "Finale Trigger",
-            "Enemy Starting Positions",
-            "Enemy Tactics",
             "Cellar Objective",
+            "Terrain in the Finale",
             "Resolution",
             "Rewards"
+          ]
+        },
+        {
+          "name": "Finale — 3 level-5 PCs",
+          "headers": [
+            "Encounter Dashboard",
+            "DM and Player Maps",
+            "Miniature Pull",
+            "Yuri",
+            "Ellie",
+            "Grunt and Hired Bandits",
+            "Terrain and Cover",
+            "Tactics and Morale"
+          ]
+        },
+        {
+          "name": "Finale — 4 level-5 PCs",
+          "headers": [
+            "Encounter Dashboard",
+            "DM and Player Maps",
+            "Miniature Pull",
+            "Yuri",
+            "Ellie",
+            "Grunt and Hired Bandits",
+            "Terrain and Cover",
+            "Tactics and Morale"
+          ]
+        },
+        {
+          "name": "Finale — 5 level-5 PCs",
+          "headers": [
+            "Encounter Dashboard",
+            "DM and Player Maps",
+            "Miniature Pull",
+            "Yuri",
+            "Ellie",
+            "Grunt and Hired Bandits",
+            "Terrain and Cover",
+            "Tactics and Morale"
+          ]
+        },
+        {
+          "name": "Finale — 6 level-5 PCs",
+          "headers": [
+            "Encounter Dashboard",
+            "DM and Player Maps",
+            "Miniature Pull",
+            "Yuri",
+            "Ellie",
+            "Grunt and Hired Bandits",
+            "Terrain and Cover",
+            "Tactics and Morale"
           ]
         },
         {
@@ -102,21 +154,6 @@
             "Essential Conclusions",
             "Portable Clues",
             "Unexpected Approaches"
-          ]
-        },
-        {
-          "name": "Appendix C: Encounter Scaling",
-          "headers": [
-            "Finale Scaling — Level 3",
-            "Combat Audit",
-            "Difficulty Controls"
-          ]
-        },
-        {
-          "name": "Appendix D: DM Quick Reference",
-          "headers": [
-            "One-Page Running Reference",
-            "Qualification-Test Reminders"
           ]
         },
         {
@@ -156,160 +193,213 @@
             {
               "type": "entries",
               "name": "Running the Adventure",
-              "id": "001",
               "entries": [
-                "Three-hour Hall of Heroes qualification one-shot for four or five 3rd-level PCs.",
-                "Run three substantive investigation beats unless the players solve the case sooner. Treat the investigation as a situation, not a prescribed sequence.",
-                "Clues fail forward. Never hide an essential conclusion behind one roll.",
-                "Assume the PCs reach the finale with most major resources and are willing to spend every spell slot, Rage, Action Surge, healing resource, consumable, and subclass resource they have.",
-                "The final battle is deliberately hard. One or more PCs can hit 0 hit points, but enemies do not repeatedly attack unconscious PCs while conscious threats remain.",
-                "Named cast only: Grog, Yuri Kinnon, Sid Barrow, Grunt, Jim Ramsey, Ellie Felan. Do not reintroduce removed named NPCs."
-              ]
+                "For 3–6 level 5 characters (approximately three hours). Grog needs to clear his name before the town turns against him. Let the players follow the evidence; a successful investigation may prevent the fight.",
+                "Finale: {@adventure 3 PCs|TG-HALL-1|4} · {@adventure 4 PCs|TG-HALL-1|5} · {@adventure 5 PCs|TG-HALL-1|6} · {@adventure 6 PCs|TG-HALL-1|7}.",
+                "{@adventure Opening at the Happy Orc|TG-HALL-1|1|Opening Read-Aloud}",
+                "{@adventure Investigation menu|TG-HALL-1|2|Running the Investigation}",
+                "{@adventure Resolution|TG-HALL-1|3|Resolution}"
+              ],
+              "id": "001"
             },
             {
               "type": "entries",
               "name": "Adventure Background",
-              "id": "002",
               "entries": [
-                "Grog is an orc adventurer-turned-innkeeper whose Happy Orc tavern has become one of Dagger Rock's most popular establishments. It is cheap, generous, welcoming, and successful.",
-                "Yuri Kinnon owns the competing Dagger Rock Tavern. His motive is simple: Grog's place is more successful than his, and Yuri wants Grog ruined.",
-                "Yuri manufactures a crime wave around Grog. Grunt burns a stable. Jim Ramsey falsely claims he saw an orc fleeing the fire. Ellie Felan steals property and plants it in the underground cellar beneath the Happy Orc so a later search appears to prove Grog is behind the thefts.",
-                "Sid Barrow is the honest captain of the guard and Grog's friend. Sid corroborates the PCs' work rather than solving the mystery for them."
-              ]
+                "Grog, a retired orc adventurer, owns the popular Happy Orc tavern in Dagger Rock. Its cheap food and warm welcome threaten his rival Yuri Kinnon, owner of the Dagger Rock Tavern.",
+                "Yuri engineers a frame-up: Grunt burns a stable unconnected to Grog; Jim Ramsey invents an orc eyewitness story; Ellie Felan steals property and plants it in Grog's cellar. Yuri intends the guard to discover it there. Captain Sid Barrow, Grog's friend, has to investigate objectively.",
+                "The frame-up will fail if the stolen items are recovered with credible evidence of the planting or if corroborating witnesses connect Yuri to the scheme. A confession is helpful but not necessary."
+              ],
+              "id": "002"
             },
             {
               "type": "entries",
               "name": "The Conspiracy",
-              "id": "003",
               "entries": [
                 {
                   "type": "table",
-                  "caption": "Frame-Up Chain",
+                  "caption": "Evidence chain",
                   "colLabels": [
                     "Agent",
-                    "Job",
-                    "What Breaks It"
+                    "What the agent did",
+                    "Where it can be proved"
                   ],
                   "rows": [
                     [
                       "Grunt",
-                      "Commits the stable arson and provides muscle.",
-                      "Physical evidence, surveillance, capture, or confession."
+                      "Stable arson; intimidator",
+                      " {@adventure Stable Fire|TG-HALL-1|2|Stable Fire}; {@adventure Grunt|TG-HALL-1|2|Grunt}"
                     ],
                     [
                       "Jim Ramsey",
-                      "Creates the accusation by falsely claiming an orc fled the stable.",
-                      "Contradictions, sightline/timeline evidence, pressure, magic, or surveillance."
+                      "Paid to claim an orc fled",
+                      " {@adventure Jim Ramsey|TG-HALL-1|2|Jim Ramsey}; {@adventure Sid Barrow|TG-HALL-1|2|Sid Barrow}"
                     ],
                     [
                       "Ellie Felan",
-                      "Creates the physical case by stealing and planting property in the Happy Orc's underground cellar.",
-                      "Catch her moving goods; match items to Sid's inventory; expose the cellar cache."
+                      "Stole and planted identifiable property",
+                      " {@adventure Ellie Felan|TG-HALL-1|2|Ellie Felan}; {@adventure Search the cellar|TG-HALL-1|2|Search the Cellar}"
                     ],
                     [
                       "Yuri Kinnon",
-                      "Coordinates the whole operation.",
-                      "Two independent links to Yuri, or one strong Yuri link plus decisive physical evidence."
+                      "Paid and directed all three",
+                      " {@adventure Yuri Kinnon|TG-HALL-1|2|Yuri Kinnon}; {@adventure Evidence Strength|TG-HALL-1|2|Evidence Strength}"
                     ]
                   ]
-                },
-                "Mental model: Grunt creates the crime; Jim creates the lie; Ellie creates the evidence; Yuri coordinates.",
-                "The burned stable is not Grog's property and has no legitimate connection to him."
-              ]
+                }
+              ],
+              "id": "003"
             },
             {
               "type": "entries",
               "name": "Three-Hour Structure",
-              "id": "004",
               "entries": [
                 {
                   "type": "table",
-                  "caption": "Real-Time Clock",
+                  "caption": "Real-time pacing (guidance, not events on a timer)",
                   "colLabels": [
                     "Elapsed",
-                    "Target"
+                    "Playable beat"
                   ],
                   "rows": [
                     [
-                      "0:00–0:10",
-                      "Character introductions and arrival in Dagger Rock."
+                      "0:00–0:15",
+                      "Opening, meet Grog, hear the job; let players pick a lead."
                     ],
                     [
-                      "0:10–0:25",
-                      "Enter the Happy Orc, meet Grog, understand the problem."
+                      "0:15–1:00",
+                      "Investigate two or three meaningful leads. Shorten when evidence is earned."
                     ],
                     [
-                      "0:25–0:30",
-                      "Players choose a lead."
+                      "1:00–1:15",
+                      "Discuss their theory; Sid can corroborate any earned clue. Decide whether a confrontation is still needed."
                     ],
                     [
-                      "0:30–1:15",
-                      "Three investigation beats, about 10–15 minutes each."
+                      "1:15–1:35",
+                      "Use the strongest remaining lead or go directly to secure evidence; if Yuri is already caught and proof secure, use the resolution now."
                     ],
                     [
-                      "1:15–1:20",
-                      "Ask the players what they think is happening and what they do next."
+                      "1:35 onward",
+                      "If Yuri remains free and the proof threatens him, run the selected tavern finale. Six players need extra combat time; avoid padding an already solved mystery."
                     ],
                     [
-                      "1:20–1:40",
-                      "Corroboration, pursuit, accusation, or Yuri's reaction."
-                    ],
-                    [
-                      "1:40–1:50",
-                      "Return to the Happy Orc, evacuation, enemy placement, initiative."
-                    ],
-                    [
-                      "1:50–2:35",
-                      "Final battle."
-                    ],
-                    [
-                      "2:35–2:50",
-                      "Secure cellar evidence; Sid clears Grog."
-                    ],
-                    [
-                      "2:50–3:00",
-                      "Buffer."
+                      "Final 10–15 minutes",
+                      "Evidence and rescue outcomes; Sid clears Grog if proof supports it; a closing round at the Happy Orc."
                     ]
                   ]
                 }
-              ]
+              ],
+              "id": "004"
             },
             {
               "type": "entries",
               "name": "Core Cast",
-              "id": "005",
               "entries": [
                 {
                   "type": "table",
-                  "caption": "Six Named NPCs",
+                  "caption": "Six NPCs",
                   "colLabels": [
                     "NPC",
-                    "Role"
+                    "Role and local voice"
                   ],
                   "rows": [
                     [
                       "Grog",
-                      "Huge-looking, extremely friendly owner; innocent client."
+                      "booming, friendly, quick laugh; speaks plainly and assumes people are worth welcoming until they prove otherwise. {@adventure Run card|TG-HALL-1|8|Grog}"
                     ],
                     [
                       "Yuri Kinnon",
-                      "Respectable rival tavern owner; sole mastermind; finale boss."
+                      "smooth, courteous, slightly too measured; rarely raises his voice until the finale. {@adventure Run card|TG-HALL-1|8|Yuri Kinnon}"
                     ],
                     [
                       "Sid Barrow",
-                      "Honest guard captain; verifies facts and handles the legal outcome."
+                      "low, precise, patient. He separates what he knows from what he suspects. {@adventure Run card|TG-HALL-1|8|Sid Barrow}"
                     ],
                     [
                       "Grunt",
-                      "Human mercenary; stable arsonist and muscle."
+                      "short sentences, impatient, contemptuous of complicated plans. {@adventure Run card|TG-HALL-1|8|Grunt}"
                     ],
                     [
                       "Jim Ramsey",
-                      "Former thief posing as a harmless drunk; false witness and rumor-spreader."
+                      "slurred when performing, suddenly crisp when surprised. {@adventure Run card|TG-HALL-1|8|Jim Ramsey}"
                     ],
                     [
                       "Ellie Felan",
-                      "Elf thief/spellcaster; steals and plants evidence; tries to reach the cellar in the finale."
+                      "quiet, economical, dry; does not waste words when a route to escape exists. {@adventure Run card|TG-HALL-1|8|Ellie Felan}"
+                    ]
+                  ]
+                }
+              ],
+              "id": "005"
+            },
+            {
+              "type": "entries",
+              "name": "Personal Miniature Pull",
+              "entries": [
+                "Pull the named figures listed below and the appropriate number of bandits for the finale.",
+                {
+                  "type": "table",
+                  "caption": "Catalog-verified personal proxy pull",
+                  "colLabels": [
+                    "Role",
+                    "Arcknight binder stand-in",
+                    "Deployment"
+                  ],
+                  "rows": [
+                    [
+                      "Grog",
+                      "#069 — Half-orc warrior with axe; p. 9 Back, Top left",
+                      "Behind west bar at opening; outside during finale."
+                    ],
+                    [
+                      "Yuri Kinnon",
+                      "#027 — Black-and-gold cloaked humanoid; p. 4 Front, Bottom left",
+                      "Reserve at Dagger Rock Tavern; C12 R4 if finale."
+                    ],
+                    [
+                      "Sid Barrow",
+                      "#044 — Lavender-armored officer; p. 6 Front, Bottom right",
+                      "Reserve for Watch desk; outside with evacuated patrons."
+                    ],
+                    [
+                      "Grunt",
+                      "#046 — Fur-cloaked barbarian; p. 6 Back, Top right",
+                      "Reserve at rear lane/yard; C18 R24 if still active."
+                    ],
+                    [
+                      "Jim Ramsey",
+                      "#071 — Robed Figure (hooded); p. 9 Back, Bottom left",
+                      "Reserve at public well/bench; not a finale combatant."
+                    ],
+                    [
+                      "Ellie Felan",
+                      "#047 — Female rogue with white fur cape; p. 6 Back, Bottom left",
+                      "Reserve for the storage route; C16 R17 if at liberty."
+                    ],
+                    [
+                      "Bandit 1",
+                      "#031 — Red-armored fighter; p. 4 Back, Bottom left",
+                      "C10 R3, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 2",
+                      "#033 — Shield-bearing swordsman; p. 5 Front, Top left",
+                      "C14 R3, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 3",
+                      "#034 — Female armored swordswoman; p. 5 Front, Top right",
+                      "C9 R11, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 4",
+                      "#045 — Female bandit with sword; p. 6 Back, Top left",
+                      "C17 R13, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 5",
+                      "#025 — Red-cloaked swordsman; p. 4 Front, Top left",
+                      "C20 R6, if finale proceeds."
                     ]
                   ]
                 }
@@ -325,185 +415,179 @@
             {
               "type": "entries",
               "name": "Maps",
-              "id": "100A",
               "entries": [
                 {
-                  "type": "gallery",
-                  "images": [
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/player/happy_orc_social.webp"
-                      },
-                      "imageType": "mapPlayer",
-                      "title": "The Happy Orc — Social Setup",
-                      "width": 1154,
-                      "height": 1363,
-                      "grid": {
-                        "type": "none"
-                      },
-                      "mapRegions": [
-                        {
-                          "area": "tgh-happy-orc",
-                          "points": [
-                            [
-                              0,
-                              0
-                            ],
-                            [
-                              1,
-                              0
-                            ],
-                            [
-                              1,
-                              1
-                            ],
-                            [
-                              0,
-                              1
-                            ]
-                          ]
-                        }
-                      ]
-                    }
-                  ]
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/dm/happy_orc_dm_social.jpg"
+                  },
+                  "imageType": "map",
+                  "title": "Happy Orc — DM social key",
+                  "width": 2634,
+                  "height": 3177
                 },
-                "{@link Open Social Map|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/player/happy_orc_social.webp}"
-              ]
+                "{@link Open full-size Happy Orc — DM social key|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/dm/happy_orc_dm_social.jpg}",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_social.jpg"
+                  },
+                  "imageType": "mapPlayer",
+                  "title": "Happy Orc — player social floor plan",
+                  "width": 2634,
+                  "height": 3177
+                },
+                "{@link Open full-size Happy Orc — player social floor plan|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_social.jpg}",
+                "The cellar hatch and staff-only rooms are marked on the DM map. See the {@adventure room key|TG-HALL-1|1|Physical Map — Locked Build} for the physical terrain."
+              ],
+              "id": "100A"
             },
             {
               "type": "entries",
               "name": "Physical Map — Locked Build",
-              "id": "101",
               "entries": [
-                "Use the embedded Happy Orc Social Setup as the canonical physical build. The generated picture is a placement guide; at the table use the actual L-shaped AF634A bar rather than the U-shaped bar shown by the generator.",
-                "The build sits on a 22 × 26 one-inch battle mat and uses only confirmed STAHLHAMMERS wall pieces and AF634A tavern furniture.",
+                "22×26 one-inch battle mat; 5 feet per square. Columns C1–22 run west→east; rows R1–26 run south→north. Wall lines are on the inside boundaries C1/C2, C21/C22, R1/R2 and R25/R26; main door C11–12 on south wall, rear door C17–18 north. Back rooms wall at R18/R19 (kitchen door C7; storage door C16); partition between C11/12.",
                 {
                   "type": "table",
-                  "caption": "Main-Floor Layout",
+                  "caption": "Room and feature key",
                   "colLabels": [
-                    "Area",
-                    "Locked Placement / Contents"
+                    "Key",
+                    "Squares and physical contents"
                   ],
                   "rows": [
                     [
-                      "Kitchen",
-                      "Northwest/back-left. Compact. Clear access from the common room."
+                      "A — Common room",
+                      "C2–21/R2–18; two round tables and eight chairs."
                     ],
                     [
-                      "Storage",
-                      "Northeast/back-right. Clear door from the common room and rear exit in its north wall."
+                      "B — West bar",
+                      "Actual L counter C6–7/R8–16 and return C3–5/R7–8; five stools at C8 R9,10,12,14,15; bottles and crockery on shelves against west wall."
                     ],
                     [
-                      "Underground Cellar",
-                      "Not a main-floor room. Draw the cellar entrance in the storage room. The planted evidence is downstairs."
+                      "C — Dining tables",
+                      "C12–13/R12–13 and C12–13/R6–7. Each table has four chairs; the DM combat layout parks them nearer the walls."
                     ],
                     [
-                      "Bar",
-                      "West side. Use the real L-shaped bar. Five stools are out during the social scene."
+                      "D — Fireplace nook",
+                      "East wall C21/R11–12; animal-hide rug C18–20/R8–10; two chairs."
                     ],
                     [
-                      "Dining",
-                      "Largest public zone, center and south-center. Exactly two round tables and eight dining chairs, four per table."
+                      "E — Music corner",
+                      "C18–20/R3–4, two crossbar stands and small loose accessories. No stage."
                     ],
                     [
-                      "Fireplace Nook",
-                      "East wall: small fireplace, the single white animal-hide rug, and two lounge chairs."
+                      "F — Kitchen",
+                      "NW C2–11/R19–25; cooking stove, work counter, utensils, firewood and shelf."
                     ],
                     [
-                      "Music Nook",
-                      "Small floor-level southeast performance corner using the two crossbar stands and minimal confirmed scatter. No stage."
+                      "G — Storage",
+                      "NE C12–21/R19–25; water and ale barrels, chest, crates and cellar hatch. Hatch C15–17/R19–20."
                     ],
                     [
-                      "Front Entrance",
-                      "Centered on the south wall, using a door-wall module."
-                    ],
-                    [
-                      "Rear Exit",
-                      "North wall of the storage room, using a door-wall module."
+                      "H — Cellar",
+                      "Below hatch, 10-foot stair, a 10×15-ft storage chamber with shelf and evidence sack. No mapped separate combat encounter unless players create one."
                     ]
                   ]
                 },
-                "No windows, plants, shrubs, extra rugs, stage, pillars, extra furniture, or unconfirmed terrain belong in this build."
-              ]
+                "{@adventure Tavern terrain and cover|TG-HALL-1|3|Terrain in the Finale}"
+              ],
+              "id": "101"
             },
             {
               "type": "entries",
               "name": "Opening Read-Aloud",
-              "id": "102",
               "entries": [
                 {
-                  "type": "quote",
+                  "type": "insetReadaloud",
                   "entries": [
-                    "The Happy Orc is easy to find: laughter, clattering mugs, and the smell of hot food spill into the street before you reach the door. Inside, a broad orc behind the bar looks like he could throw a horse through a window. Instead, he grins, waves you in, and calls, \"Find a seat. If you leave hungry, that's my fault.\""
+                    "Laughter, clattering mugs and the smell of hot food spill into the street before you reach the Happy Orc. Behind the bar, a broad orc looks as though he could throw a horse through a window. Instead, he grins and calls, “Find a seat. If you leave hungry, that's my fault.”"
                   ]
                 },
-                "Play the room as visibly successful: both dining tables in use, bar stools occupied, a tight fireplace nook, and a small performance corner. People like being here."
-              ]
+                "Both round tables are in use; customers perch on stools, two people warm their feet by the fire and someone tunes an instrument in the music corner. The tavern is busy because people actually like Grog. A couple of patrons lower their voices when they notice strangers discussing the stable fire.",
+                "Grog stands behind the west bar. The kitchen smells of onions and fresh bread; the rear storage door is closed but unlocked. No stolen goods are visible upstairs."
+              ],
+              "id": "102"
             },
             {
               "type": "entries",
               "name": "Grog",
-              "id": "103",
               "entries": [
-                "Grog is physically imposing and emotionally disarming. He laughs easily, remembers orders, gives away a little too much food, and treats strangers as future regulars.",
-                "He does not know who is framing him. He has noticed only the pattern: more crimes, more anti-orc rumors, and more claims that the Happy Orc is connected.",
-                "He hires outsiders because local loyalties and gossip are already tangled. He wants the truth, not revenge.",
                 {
-                  "type": "quote",
-                  "entries": [
-                    "\"Somebody wants people scared of this place. I can punch a man. Harder problem is punching a rumor.\""
-                  ]
-                }
-              ]
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/art/grog-welcome.jpg"
+                  },
+                  "title": "Grog welcomes travelers to the Happy Orc",
+                  "width": 1536,
+                  "height": 1024,
+                  "maxWidth": 680
+                },
+                "Voice: booming, friendly, quick laugh; speaks plainly and assumes people are worth welcoming until they prove otherwise.",
+                "Very large orc, weathered tavern clothes, old adventuring scars, quick smile. He asks about the party's previous adventures and knows the regulars by their usual order. Grog wants the truth, not revenge.",
+                "If the PCs ask about the fire, his face goes serious: “Somebody wants people scared of this place. I can punch a man. Harder problem is punching a rumor.” He heard that a witness saw an orc fleeing the stable. He didn't visit that stable yesterday and doesn't know who would want to blame him.",
+                "If asked for permission to search, Grog opens the kitchen and storage door and shows the ordinary cellar hatch. He has not gone down since yesterday's deliveries and doesn't know what Ellie hid. He can confirm the brass stamp, silver cup and leather pouch are not his; none is on his receipts.",
+                "If confronted with rumors, Grog does not retaliate or try to seize the evidence. He recommends asking {@adventure Captain Sid Barrow|TG-HALL-1|2|Sid Barrow}. If the players ask what he knows of his rival, he says Yuri has complained about his low prices. That's motive, not proof.",
+                "{@adventure Grog run card|TG-HALL-1|8|Grog}"
+              ],
+              "id": "103"
             },
             {
               "type": "entries",
               "name": "The Job",
-              "id": "104",
               "entries": [
-                "Grog tells the PCs that a stable recently burned and a witness claims an orc ran from the scene. Other stolen goods have also been blamed on his patrons.",
-                "He asks the PCs to find out who is doing it and why. Establish payment only if needed; Grog pays after the case is resolved.",
-                "If they investigate Grog himself, let them. They find ordinary tavern flaws, not organized-crime evidence."
-              ]
+                "Grog wants the stable-arson accusation and thefts investigated before the rumor closes his business. The stable is an unrelated local owner's property, burned last night; Jim Ramsey claims he saw an orc sprint away. Sid's theft list can distinguish stolen items from legitimate tavern stock. Grog offers food, drink and lodging and whatever fee is agreed at the start; if asked for a number before fees are otherwise set, use 25 gp per adventurer, paid after the case.",
+                "The PCs can question Grog, inspect the actual scene, test the witness or ask Sid for the report. Don't require clearance from the guard for ordinary questioning."
+              ],
+              "id": "104"
             },
             {
               "type": "entries",
               "name": "Initial Leads",
-              "id": "105",
               "entries": [
                 {
                   "type": "table",
-                  "caption": "Opening Leads",
+                  "caption": "Opening leads",
                   "colLabels": [
-                    "Lead",
-                    "What It Can Reveal"
+                    "Go here",
+                    "Why"
                   ],
                   "rows": [
                     [
-                      "Burned Stable",
-                      "The fire was deliberate; Jim's story does not fit the scene; physical trail toward Grunt."
+                      "{@adventure Burned stable|TG-HALL-1|2|Stable Fire}",
+                      "Story and physical traces can contradict Jim."
                     ],
                     [
-                      "Jim Ramsey",
-                      "The orc eyewitness story is rehearsed and false; Yuri-linked payment/contact is possible."
+                      "{@adventure Jim Ramsey|TG-HALL-1|2|Jim Ramsey}",
+                      "He gives the original orc claim by the public well."
                     ],
                     [
-                      "Sid Barrow",
-                      "Verified timeline, stolen-property inventory, and contradictions between rumor and evidence."
+                      "{@adventure Sid Barrow|TG-HALL-1|2|Sid Barrow}",
+                      "Watch desk by the well has verified facts, times and stolen objects."
                     ],
                     [
-                      "Grunt",
-                      "Arsonist/muscle; direct employer link to Yuri if pressured or captured."
+                      "{@adventure Grunt|TG-HALL-1|2|Grunt}",
+                      "Tracks run toward the rear lane; he spends days near the rented yard by Dagger Rock Tavern."
                     ],
                     [
-                      "Happy Orc / Storage / Cellar",
-                      "The planted cache is underground; Ellie is the person moving evidence."
+                      "{@adventure Ellie Felan|TG-HALL-1|2|Ellie Felan}",
+                      "Grog remembers a quiet courier using the rear lane on delivery day. Watch for a repeat visit."
+                    ],
+                    [
+                      "{@adventure Search the Happy Orc cellar|TG-HALL-1|2|Search the Cellar}",
+                      "Grog will show ordinary storage and hatch; evidence is physically downstairs."
+                    ],
+                    [
+                      "{@adventure Yuri Kinnon|TG-HALL-1|2|Yuri Kinnon}",
+                      "Rival tavern owner; he has motive, but motive alone is not proof."
                     ]
                   ]
-                }
-              ]
+                },
+                "{@adventure Investigation overview|TG-HALL-1|2|Running the Investigation}"
+              ],
+              "id": "105"
             }
           ]
         },
@@ -515,181 +599,318 @@
             {
               "type": "entries",
               "name": "Running the Investigation",
-              "id": "201",
               "entries": [
-                "Run three substantive beats unless the players solve the case sooner. A beat costs about 10–15 minutes.",
-                "Use DC 12 for cooperative/easy pressure, DC 14 for guarded people or useful scene analysis, and DC 16 for frightened liars or subtle evidence. If the method logically works, do not call for a roll.",
-                "Failure should cost time, create suspicion, produce partial information, or alert Yuri. Failure never deletes the only path forward.",
-                "Do not require the PCs to visit every lead. Move important facts to another logical source when the table skips a location."
-              ]
+                "Dagger Rock has four relevant public locations: Happy Orc on the main street; blackened stable a short walk east; public well and Watch desk between them; Dagger Rock Tavern across the well with servants' alley and yard behind it. Ordinary movement between them takes a few minutes and does not require a roll.",
+                "Use the {@adventure evidence register|TG-HALL-1|2|Evidence Strength} as clues emerge.",
+                "A straightforward investigation can start from any location. Make DC12 checks for useful scene observations beyond obvious facts, DC14 for analysis or guarded information, and DC16 only where a liar resists pressure and the approach can succeed. Give the essential obvious fact without a roll. Failure reveals partial facts or uses time; an alternate path remains.",
+                "When Yuri is caught and proof secured, go to {@adventure Resolution|TG-HALL-1|3|Resolution}.",
+                "{@adventure Return to opening lead list|TG-HALL-1|1|Initial Leads}"
+              ],
+              "id": "201"
             },
             {
               "type": "entries",
               "name": "Stable Fire",
-              "id": "202",
               "entries": [
                 {
-                  "type": "quote",
+                  "type": "insetReadaloud",
                   "entries": [
-                    "The stable smells of wet ash and scorched hay. One side of the structure is blackened almost to the ground, but the damage is strangely concentrated near the rear wall. Townsfolk keep repeating the same detail: somebody saw an orc running away."
+                    "Wet ash and scorched hay hang over a stable blackened along its rear wall. The front doors still stand. A water trough sits beside them, and the street has quieted now that the first rush of curiosity has passed. The townsfolk keep repeating one detail: somebody saw an orc running away."
                   ]
                 },
-                "The stable belongs to an unnamed local owner and has no connection to Grog.",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/art/stable.jpg"
+                  },
+                  "title": "The burned stable in Dagger Rock",
+                  "width": 1536,
+                  "height": 1024,
+                  "maxWidth": 680
+                },
+                "The wooden stable is roughly 30 ft wide and 40 ft deep, with double doors south, solid east wall (no windows), an open rear lane north and a low fence west. A public well sits southeast of the eastern corner, about 25 ft from Jim's claimed spot. The stable owner rescued the horses; charred tack, burned straw, a tipped lantern stand and the front water trough remain. No live fire, no trapped person, and no connection to Grog. The unnamed owner can verify both facts.",
+                "Without a roll: damage is concentrated on the rear wall and there are two places where fire started close to the ground. Jim claims he stood by the southeast corner, but anyone physically testing that viewpoint cannot see the northern exit. His identification is unreliable.",
                 {
                   "type": "table",
-                  "caption": "Stable Clues",
+                  "caption": "Search the site",
+                  "colLabels": [
+                    "Approach",
+                    "What the party finds"
+                  ],
+                  "rows": [
+                    [
+                      "Inspection, DC12 Investigation",
+                      "Separate ignition points under the rear timber; scorched lamp-oil stain rather than an accidental hay fire."
+                    ],
+                    [
+                      "Track the alley, DC14 Survival or Investigation",
+                      "Heavy broad boot impressions leave the rear lane toward the Dagger Rock Tavern yard; one left heel bears a triangular nick. Mud holds the shape. A failed check still shows the direction, not the heel detail."
+                    ],
+                    [
+                      "Sift burned debris, DC14 Investigation",
+                      "Strip of coarse dark cloth caught on a splinter at the rear; oil on fabric. A failed check yields the cloth but not the oil identification."
+                    ],
+                    [
+                      "Speak to witnesses or use applicable magic",
+                      "The owner confirms the fire began at the rear; no orc was seen by them. A witnessed figure may be a broad human smelling of smoke/oil, not an orc. Let an actual animal or magic give only its justified observations."
+                    ],
+                    [
+                      "Re-create Jim’s claimed viewpoint",
+                      "No roll if physically tested; the solid east corner blocks the rear exit."
+                    ]
+                  ]
+                },
+                "The boot nick and cloth can be compared directly with {@adventure Grunt|TG-HALL-1|2|Grunt}; the sightline challenges {@adventure Jim's lie|TG-HALL-1|2|Jim Ramsey}. Bring the timeline to {@adventure Sid|TG-HALL-1|2|Sid Barrow}.",
+                "{@adventure Return to leads|TG-HALL-1|1|Initial Leads}"
+              ],
+              "id": "202"
+            },
+            {
+              "type": "entries",
+              "name": "Jim Ramsey",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A man on the bench by the public well slouches as if the effort of sitting upright were too much. His coat is rumpled and a cup hangs loosely from his fingers. His story comes out before the question does: “Big orc. Ran from the fire. Saw him clear as day.”"
+                  ]
+                },
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/art/jim.jpg"
+                  },
+                  "title": "Jim Ramsey",
+                  "width": 1122,
+                  "height": 1402,
+                  "maxWidth": 480
+                },
+                "Voice: slurred when performing, suddenly crisp when surprised.",
+                "Jim was paid to tell the story; he was not a real witness. He claims he stood twenty-five feet south of the stable's east corner just before the alarm bell. He first says he saw the orc flee north, but changes it to east when asked how he could see through the solid wall. He won't name his payer without pressure or other evidence.",
+                {
+                  "type": "table",
+                  "caption": "Crack Jim’s story",
                   "colLabels": [
                     "Approach",
                     "Result"
                   ],
                   "rows": [
                     [
-                      "Inspect burn pattern — DC 12 Investigation",
-                      "The fire started low at the rear wall in more than one place. Deliberate arson."
+                      "Compare his account with the stable layout",
+                      "No roll after the party tested the sightline; Jim changes his claimed position. If pressed, he admits he could not identify the runner."
                     ],
                     [
-                      "Inspect ground — DC 14 Investigation or Survival",
-                      "Heavy boot tracks approach the rear, pause near ignition points, then leave by the alley. Can match Grunt's boots."
+                      "Insight DC14",
+                      "His slur vanishes when the players mention the alarm time, Grunt or Yuri. A failure still reveals that he repeats the same line word for word."
                     ],
                     [
-                      "Check Jim's claimed viewpoint — no roll once tested",
-                      "The stable corner blocks the route Jim claims he watched. He cannot reliably identify an orc from there."
+                      "Persuasion or Intimidation DC16 with leverage",
+                      "Jim admits he was paid to accuse an orc. With a direct connection to Yuri already in hand, he identifies Yuri as payer. Without leverage, he says a hired man from the rival tavern paid him."
                     ],
                     [
-                      "Question animals / magic / clever method",
-                      "Let it work according to the ability; useful information points toward a broad human smelling of smoke/oil, not an orc."
+                      "Follow Jim instead",
+                      "When he leaves, he goes to the rear alley of Dagger Rock Tavern to collect the remaining pay. A character who watches from the street sees him pass a folded chit to a waiting hired man. Successful DC14 Stealth lets a tail hear “Yuri said the other half is due when the guard searches the Orc.” Failure spooks Jim but leaves the visible contact."
                     ],
                     [
-                      "Search debris — DC 14 Investigation",
-                      "Coarse dark cloth and lamp-oil residue support deliberate close-range ignition; cloth can match Grunt."
+                      "Inspect Jim’s folded chit with permission or a lawful search",
+                      "It reads “J — orc story. Half now, half after search.” The reverse bears a Y.K. initial and the rival tavern’s common stamp. No one clue conclusively proves Yuri wrote it."
                     ]
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Jim Ramsey",
-              "id": "203",
-              "entries": [
-                {
-                  "type": "quote",
-                  "entries": [
-                    "Jim Ramsey has the practiced collapse of a man who wants everyone to underestimate him: rumpled coat, watery eyes, cup always in hand. His story is ready before the question is finished. \"Big orc. Ran from the fire. Saw him clear as day.\""
                   ]
                 },
-                "Jim is a former thief working for Yuri. His drunk act is partly performance.",
-                {
-                  "type": "table",
-                  "caption": "Cracking Jim",
-                  "colLabels": [
-                    "Method",
-                    "Result"
-                  ],
-                  "rows": [
-                    [
-                      "Compare his sightline to the stable",
-                      "He starts changing where he says he stood."
-                    ],
-                    [
-                      "Insight DC 14",
-                      "His drunkenness slips whenever exact times, Grunt, or Yuri are mentioned."
-                    ],
-                    [
-                      "Pressure / Persuasion / Intimidation DC 16",
-                      "He admits he was paid to repeat the orc story. If the party already has a Yuri link, he cracks fully."
-                    ],
-                    [
-                      "Follow him",
-                      "He makes a Yuri-linked contact or collects money from one of Yuri's people."
-                    ]
-                  ]
-                }
-              ]
+                "Jim tries to leave if cornered but does not fight by default. He'll cooperate with Sid if presented with the contradiction and evidence of payment. Use his statements alongside {@adventure Sid's register|TG-HALL-1|2|Sid Barrow} or {@adventure Grunt|TG-HALL-1|2|Grunt}.",
+                "{@adventure Jim's character card|TG-HALL-1|8|Jim Ramsey}"
+              ],
+              "id": "203"
             },
             {
               "type": "entries",
               "name": "Grunt",
-              "id": "204",
               "entries": [
-                "Grunt is a broad, blunt mercenary who prefers intimidation to conversation. He committed the arson for money.",
-                "He may tail or threaten the PCs before fighting. If captured or cornered, he identifies Yuri as the employer for the arson/intimidation work.",
-                "If neutralized here, he is absent from the finale and is not replaced."
-              ]
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/art/grunt.jpg"
+                  },
+                  "title": "Grunt",
+                  "width": 1122,
+                  "height": 1402,
+                  "maxWidth": 480
+                },
+                "Near the back yard behind the Dagger Rock Tavern there is a short muddy lane, empty water barrel, firewood stack and a rented storage shed. Grunt leans against the shed door, waiting for his next paid job. He wears coarse dark work clothes, battered boots and smells of old smoke and lamp oil. His left boot heel is nicked in a triangle.",
+                "Voice: short sentences, impatient, contemptuous of complicated plans.",
+                "Grunt is the arsonist. Yuri paid him to burn the stable and keep the investigators intimidated. If asked where he was last night, he claims he was drinking. He cannot give a believable tavern or partner to corroborate that.",
+                "If the party shows the matching bootprint or torn cloth, he goes quiet. A successful DC14 Persuasion or Intimidation check with physical evidence gets his employer's name: Yuri. If they only threaten him without evidence, he tells them to leave. If captured, or if convinced Yuri won't protect him, he admits his role; no unnecessary confession roll after the PCs have made the truth plainly unavoidable.",
+                "Grunt may follow the party from the yard. He avoids starting a fight in public unless cornered. If he is arrested, incapacitated, or persuaded to leave, he will not defend Yuri.",
+                "{@adventure Stable physical evidence|TG-HALL-1|2|Stable Fire}",
+                "{@adventure Grunt run card|TG-HALL-1|8|Grunt}",
+                "{@creature Grunt|TGHall2026|Grunt stat block}"
+              ],
+              "id": "204"
             },
             {
               "type": "entries",
               "name": "Ellie Felan",
-              "id": "205",
               "entries": [
-                "Ellie is Yuri's theft/evidence specialist and only named lieutenant. She steals property and plants it in the cellar beneath the Happy Orc.",
-                "She uses disguise, timing, concealment, and escape magic rather than standing in a fair fight.",
-                "Catching her with stolen goods or matching a cache to Sid's inventory can become decisive evidence. If exposed, she tries to move or destroy evidence and warns Yuri if able."
-              ]
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/art/ellie.jpg"
+                  },
+                  "title": "Ellie Felan",
+                  "width": 1122,
+                  "height": 1402,
+                  "maxWidth": 480
+                },
+                "Ellie moves between the Dagger Rock Tavern's rear lane and the Happy Orc's rear service door, dressed as an ordinary courier carrying a dark satchel. The Happy Orc storage door is normally unlocked; legitimate suppliers come and go, giving her cover. She has planted two of Sid's reported stolen objects; she's carrying the final item, a brass farrier's stamp, wrapped in cloth until she can place it downstairs.",
+                "Voice: quiet, economical, dry; does not waste words when a route to escape exists.",
+                "Ellie may disguise herself or slip away if watched. One observer in the rear alley can see deliveries; another with Grog’s permission can watch the hatch. If she learns the stash has been exposed, she tries to recover it only if safe.",
+                "If caught in the act or found with the stamped equipment, compare it to Sid's exact item descriptions. She claims to be making a legitimate delivery to Grog; Grog has no order or receipt for any of these goods. DC14 Insight spots her insistence that she not show the delivery order. No roll needed to establish the exact stolen object match.",
+                "If cornered, Ellie uses Disengage/Hide, Misty Step, or Fog Cloud. Capturing her removes her from the finale. If she escapes with the stamp, the two other items remain in the cellar.",
+                "{@adventure Search the cellar|TG-HALL-1|2|Search the Cellar}",
+                "{@adventure Sid's inventory|TG-HALL-1|2|Sid Barrow}",
+                "{@adventure Ellie run card|TG-HALL-1|8|Ellie Felan}",
+                "{@creature Ellie Felan|TGHall2026|Ellie stat block}"
+              ],
+              "id": "205"
             },
             {
               "type": "entries",
               "name": "Sid Barrow",
-              "id": "206",
               "entries": [
-                "Sid has a stolen-property inventory and notes separating verified facts from rumors. He corroborates; he does not announce the solution.",
-                "If the PCs are stuck, he can identify a stolen item as real and show that Jim's timeline conflicts with verified facts."
-              ]
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/art/sid.jpg"
+                  },
+                  "title": "Sid Barrow",
+                  "width": 1122,
+                  "height": 1402,
+                  "maxWidth": 480
+                },
+                "The Watch desk sits near the public well. A narrow bench, wall hooks, a battered records table, a locked evidence chest, notes and a stamped register make it a working guard station rather than a courtroom. Sid is waiting there unless actively protecting the town.",
+                "Voice: low, precise, patient. He separates what he knows from what he suspects.",
+                "Sid is Grog's friend, but won't clear him merely on friendship. He can show the incident log to investigators. The stable alarm was raised shortly after the last evening bell; owner reports a fire at the rear. Jim supplied his orc story after the alarm, not before. The only documented witness is Jim; no verified crime report names Grog or any patron of the Happy Orc. Sid notes the stable belongs to an unrelated owner.",
+                {
+                  "type": "table",
+                  "caption": "Stolen-property register",
+                  "colLabels": [
+                    "Item",
+                    "Owner and identifying mark"
+                  ],
+                  "rows": [
+                    [
+                      "Silver serving cup",
+                      "Kitchenware merchant; crescent dent below the handle and engraved three-dot mark underneath."
+                    ],
+                    [
+                      "Leather cash pouch",
+                      "Local peddler; blue stitching, repaired buckle, initials scratched inside flap. The money is not essential evidence."
+                    ],
+                    [
+                      "Brass farrier’s stamp",
+                      "Local tool merchant; horseshoe mark with three punched dots on the grip. Latest reported theft."
+                    ]
+                  ]
+                },
+                "Sid can verify a recovered item from any of these owners against its physical identifying marks. He asks the party to preserve it and note exactly where and from whom it came. He treats an item hidden in Grog's ordinary cellar as incriminating only until there is evidence explaining how it was placed.",
+                "Sid declines to arrest Yuri on gossip alone. With two independent links or one strong link plus physical evidence, he questions Yuri, secures the goods, or holds a captured suspect. If Yuri attacks the Happy Orc, Sid helps evacuate patrons.",
+                "{@adventure Evidence strength|TG-HALL-1|2|Evidence Strength}",
+                "{@adventure Sid run card|TG-HALL-1|8|Sid Barrow}"
+              ],
+              "id": "206"
             },
             {
               "type": "entries",
               "name": "Yuri Kinnon",
-              "id": "207",
               "entries": [
-                "Yuri is composed in public. Routine questions make him appear cooperative while he alerts his people. Direct accusation without proof accelerates the endgame.",
-                "The finale triggers when player success threatens the scheme, not because a timer expires."
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/art/yuri.jpg"
+                  },
+                  "title": "Yuri Kinnon",
+                  "width": 1122,
+                  "height": 1402,
+                  "maxWidth": 480
+                },
+                "Dagger Rock Tavern is older, quieter and more expensive. The front room has four rectangular tables, a bar, price board and a narrow rear service hall. Yuri stands behind the counter or occupies a table near it; his hired staff handle the rear yard. He can be approached in the public area without trespassing.",
+                "Voice: smooth, courteous, slightly too measured; rarely raises his voice until the finale.",
+                "Yuri's public explanation is that he is concerned for safety and merely repeats a rumor. He privately wants Grog's business destroyed. He knows Jim, Grunt and Ellie and will not volunteer their relationship to him.",
+                "If pressed about rival prices, Yuri claims Grog buys inferior supplies. If asked about the stable, he claims he heard the same story as everyone else. If shown Jim's payment chit, he says he sometimes hires people to help at the tavern, not to spread rumors. He refuses access to private ledgers unless Sid has cause for a lawful search; a legitimate ledger search can show payment to Grunt for “yard work” and two cash entries marked J and E on the same dates the incidents occurred.",
+                "If Yuri learns the PCs have found the cache or credible proof, he orders his remaining agents to the Happy Orc. If the investigators expose and capture him first, the scheme ends.",
+                "{@adventure Possible tavern confrontation|TG-HALL-1|3|Finale Trigger}",
+                "{@adventure Early success|TG-HALL-1|3|Resolution}",
+                "{@adventure Yuri run card|TG-HALL-1|8|Yuri Kinnon}"
+              ],
+              "id": "207"
+            },
+            {
+              "type": "entries",
+              "name": "Search the Cellar",
+              "entries": [
+                "Grog can let the party into the rear storage room. Five barrels, closed crates and a large chest sit against the north and east walls. The ordinary floor hatch is a wood panel at C15–17/R19–20 with a simple lift ring; no magical lock. With Grog's permission it can be opened without a check. Below it is a ten-foot stair to a 10×15-foot low storage cellar with a wall shelf, ordinary casks and stacked supplies.",
+                "Anyone checking the far shelf sees a tied canvas sack behind two old casks. It contains the silver cup and leather cash pouch as described in Sid's register. Both are freshly wrapped in discarded bottle cloth; neither belongs to Grog. An ordinary search takes a minute, not a mandatory Investigation check. DC12 Investigation can distinguish the fresh sack placement from dust on the surrounding stock; its recent origin matters, but an unsuccessful check never removes the stolen goods. If Ellie has made her later delivery, the brass stamp is in the same sack; otherwise it's still in her satchel.",
+                "The party can remove the evidence, watch the stash to catch the planter, or give it to Sid. Matching the reports proves theft; Grog’s receipts, fresh placement, witness testimony or surveillance establish who planted the goods.",
+                "{@adventure Sid's stolen-property register|TG-HALL-1|2|Sid Barrow}",
+                "{@adventure Ellie's movements|TG-HALL-1|2|Ellie Felan}",
+                "{@adventure Evidence assessment|TG-HALL-1|2|Evidence Strength}"
               ]
             },
             {
               "type": "entries",
               "name": "Evidence Strength",
-              "id": "208",
               "entries": [
                 {
                   "type": "table",
-                  "caption": "Evidence",
+                  "caption": "Earned evidence, not an imposed clue quota",
                   "colLabels": [
-                    "State",
-                    "Effect"
+                    "Fact",
+                    "Entries that establish it"
                   ],
                   "rows": [
                     [
-                      "One clue",
-                      "Keep investigating."
+                      "Jim lied or could not identify an orc",
+                      "Tested sightline; changes of story; admission."
                     ],
                     [
-                      "Two independent Yuri links",
-                      "Sid treats Yuri as a formal suspect."
+                      "Grunt burned the stable",
+                      "Matching heel/cloth + arson analysis; observation; confession."
                     ],
                     [
-                      "Physical evidence + testimony",
-                      "Strong case; Yuri reacts."
+                      "Ellie planted the stolen property",
+                      "Catch her in the act; stolen-item match and observed delivery; confession; a witness corroborates the fresh hidden stash."
                     ],
                     [
-                      "Ellie's planted property exposed",
-                      "Decisive proof of the frame-up."
+                      "Yuri coordinated the frame-up",
+                      "Grunt names him as employer; Jim’s paid-contact testimony or payment chit; Ellie admits it; lawful ledger records; direct observation of orders."
                     ],
                     [
-                      "Yuri's attack on the Happy Orc",
-                      "Publicly destroys his respectable facade."
+                      "The stolen items are secure",
+                      "The party has them under their control or supplies them to Sid with the circumstances recorded."
                     ]
                   ]
-                }
-              ]
+                },
+                "Sid can clear Grog and take action when two independent links establish Yuri’s role, or one strong link is supported by physical evidence and proof that the goods were planted. If proof is incomplete, Sid identifies the missing fact.",
+                "{@adventure Early or regular resolution|TG-HALL-1|3|Resolution}"
+              ],
+              "id": "208"
             },
             {
               "type": "entries",
               "name": "1:15 Decision Checkpoint",
-              "id": "209",
               "entries": [
-                "At about 1:15, ask the players: \"What do you think is happening, and what are you doing next?\"",
-                "If they have a viable route to Yuri, follow it. If not, use Sid to corroborate one fact they already earned and point them toward the strongest remaining lead."
-              ]
+                "Around the midpoint, Sid can corroborate an earned fact if the party is stalled. Useful remaining leads: the eyewitness’s impossible sightline, the matching bootprint, the payment chit, or the planted goods.",
+                "{@adventure Lead list|TG-HALL-1|1|Initial Leads}",
+                "{@adventure Possible finale|TG-HALL-1|3|Finale Trigger}",
+                "{@adventure Resolve a completed case|TG-HALL-1|3|Resolution}"
+              ],
+              "id": "209"
             }
           ]
         },
@@ -701,123 +922,88 @@
             {
               "type": "entries",
               "name": "Maps",
-              "id": "300A",
               "entries": [
                 {
-                  "type": "gallery",
-                  "images": [
-                    {
-                      "type": "image",
-                      "href": {
-                        "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/dm/happy_orc_combat.webp"
-                      },
-                      "imageType": "map",
-                      "title": "The Happy Orc — Combat Setup",
-                      "width": 1169,
-                      "height": 1346,
-                      "grid": {
-                        "type": "none"
-                      },
-                      "mapRegions": [
-                        {
-                          "area": "tgh-happy-orc",
-                          "points": [
-                            [
-                              0,
-                              0
-                            ],
-                            [
-                              1,
-                              0
-                            ],
-                            [
-                              1,
-                              1
-                            ],
-                            [
-                              0,
-                              1
-                            ]
-                          ]
-                        }
-                      ]
-                    }
-                  ]
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_combat.jpg"
+                  },
+                  "imageType": "mapPlayer",
+                  "title": "Happy Orc — player combat floor plan",
+                  "width": 2634,
+                  "height": 3177
                 },
-                "{@link Open Combat Map|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/dm/happy_orc_combat.webp}"
-              ]
+                "{@link Open full-size Happy Orc — player combat floor plan|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_combat.jpg}",
+                "The DM map and starting positions are on each table-size finale page."
+              ],
+              "id": "300A"
             },
             {
               "type": "entries",
               "name": "Evacuating the Tavern",
-              "id": "301",
               "entries": [
-                "Once the PCs warn Grog, he evacuates the Happy Orc. Grog, staff, patrons, and civilians are outside before initiative.",
-                "Sid is outside handling law/order and perimeter. Neither Grog nor Sid contributes allied DPR.",
-                "During evacuation, some dining chairs are pulled toward walls, bar stools are tucked tighter to the bar, and loose tiny tabletop clutter is removed. The two round tables and all major terrain stay in place."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Combat Map — Locked Build",
-              "id": "302",
-              "entries": [
-                "Use the embedded Happy Orc Combat Setup as the canonical finale placement. It is the same tavern build as the Social Setup.",
-                "The generated image leaves most furniture in place; at the table manually pull some chairs toward the perimeter and tuck stools tighter to the bar to create the intended movement lanes.",
-                "Use the actual L-shaped bar rather than the U-shaped version shown by the generator.",
-                "The evidence is not upstairs. It is below in the underground cellar, accessed from the storage room."
-              ]
+                "Grog starts evacuating when warned of an imminent attack. He directs patrons out the front if safe or through storage and the rear exit if the front is threatened. Sid is outside organizing the perimeter. PCs can help or pick another route; if some civilians remain, they try to escape and are not added as combatants.",
+                "Chairs are moved to the perimeter; stools tuck under the bar. The round tables, L-shaped bar, fireplace, rug and doors stay in place."
+              ],
+              "id": "301"
             },
             {
               "type": "entries",
               "name": "Finale Trigger",
-              "id": "303",
               "entries": [
-                "Yuri attacks only after the PCs' success threatens the frame-up. His goal is to destroy, move, or secure the planted evidence and break the case before Sid can act.",
-                "Do not trigger this merely because the clock reached a certain minute; the clock tells you when to accelerate consequences."
-              ]
+                "If Yuri is free and believes the investigators are about to expose him, he sends his remaining agents into the Happy Orc. Yuri clears a path to storage; Ellie tries to recover the stolen goods; Grunt and the bandits protect their employer.",
+                "If the party has already captured Yuri and secured proof, proceed to {@adventure Resolution|TG-HALL-1|3|Resolution}. If they have secured the goods with Sid, Yuri must deal with the evidence where it is rather than raid the empty cellar.",
+                "Finale: {@adventure 3 PCs|TG-HALL-1|4} · {@adventure 4 PCs|TG-HALL-1|5} · {@adventure 5 PCs|TG-HALL-1|6} · {@adventure 6 PCs|TG-HALL-1|7}."
+              ],
+              "id": "303"
             },
             {
               "type": "entries",
-              "name": "Enemy Starting Positions",
-              "id": "304",
+              "name": "Cellar Objective",
+              "entries": [
+                "Ellie's priority is the evidence. If the sack remains where it was planted, she needs to move into the storage room, open the ordinary hatch (one object interaction if not hindered), descend 10 feet of stairs and move the short distance to the shelf. Taking and gathering the full three-item sack uses her action. On a subsequent turn she can move back up the stair and toward the rear exit carrying it. If blocked, she'll use mobility or concealment; she cannot pass through bodies or walls without an applicable rule.",
+                "If intercepted, Ellie may drop the sack, retreat or surrender. She can damage one item with an action; other items and independent testimony remain. Record which objects are secured.",
+                "{@adventure Search the cellar|TG-HALL-1|2|Search the Cellar}",
+                "{@adventure Evidence strength|TG-HALL-1|2|Evidence Strength}"
+              ],
+              "id": "306"
+            },
+            {
+              "type": "entries",
+              "name": "Terrain in the Finale",
               "entries": [
                 {
                   "type": "table",
-                  "caption": "Starting Positions",
+                  "caption": "Features and adjudication",
                   "colLabels": [
-                    "Enemy",
-                    "Start"
+                    "Terrain",
+                    "What the characters can use"
                   ],
                   "rows": [
                     [
-                      "Yuri",
-                      "Just inside the front entrance, centered."
+                      "L-shaped bar",
+                      "Solid 3-ft-high counter. Half cover when it actually obscures a target; climbing/vaulting costs normal difficult movement as appropriate. Five stools can be moved."
                     ],
                     [
-                      "Bandit 1",
-                      "Front-left of Yuri."
+                      "Two tables and loose chairs",
+                      "Ordinary wooden tables; overturn one with an action if useful, granting half cover where it blocks the line. Moving through cluttered occupied chair squares costs extra movement; clear lanes normal. Chair is an improvised weapon."
                     ],
                     [
-                      "Bandit 2",
-                      "Front-right of Yuri."
+                      "Fireplace, iron tools, rug",
+                      "Unlit or low hearth fire depending on the opening scene, poker/wood tools within reach, loose rug can be pulled aside; judge improvised use according to the actual approach."
                     ],
                     [
-                      "Bandit 3",
-                      "Near the bar-side lane."
+                      "Kitchen",
+                      "Hot pans, crockery, water, knives and firewood where shown. A closed door blocks line of sight; unlocked wood doors open normally."
                     ],
                     [
-                      "Bandit 4",
-                      "Farther right/rear; use only for a 5-PC party."
+                      "Storage and cellar",
+                      "Barrels, chest and two crates provide half cover only where they obstruct; creature can move a crate with action if feasible. Hatch is ordinary wood; cellar stair narrow, so occupancy matters."
                     ],
                     [
-                      "Ellie",
-                      "Near the storage-room doorway and cellar route."
-                    ],
-                    [
-                      "Grunt",
-                      "If still active, in or immediately outside storage near the rear exit."
+                      "Rear and front doors",
+                      "Both are ordinary unlocked doors and possible evacuation/escape routes; a physically blocked door requires the obstruction to be dealt with in a reasonable way."
                     ]
                   ]
                 }
@@ -825,43 +1011,859 @@
             },
             {
               "type": "entries",
-              "name": "Enemy Tactics",
-              "id": "305",
-              "entries": [
-                "Yuri presses dangerous PCs, uses allies to enable Dirty Fighting, and uses Parry against the attack most likely to hurt him. Below half hit points he becomes more aggressive.",
-                "Ellie uses control, concealment, and mobility to protect the cellar route, then tries to reach the evidence if the fight allows it.",
-                "Grunt blocks movement and pressures isolated targets. Hired bandits spread out enough to avoid one easy area spell.",
-                "Yuri does not flee or surrender simply because he is losing. At 0 hit points he dies unless the players deliberately take him alive with a legal nonlethal melee attack.",
-                "Ellie, Grunt, and hired muscle may flee or surrender when the fight is clearly lost."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Cellar Objective",
-              "id": "306",
-              "entries": [
-                "Ellie's priority is the underground planted cache. If she reaches the cellar entrance and can spend an action unopposed, she begins moving or damaging evidence rather than making a damage attack.",
-                "Do not erase all evidence on a single action. The PCs should have a chance to interrupt her, recover surviving items, or rely on testimony already earned."
-              ]
-            },
-            {
-              "type": "entries",
               "name": "Resolution",
-              "id": "307",
               "entries": [
-                "If Yuri falls and enough evidence survives, Sid clears Grog and arrests surviving conspirators.",
-                "If Ellie escapes with some evidence, prior testimony plus Yuri's public violence can still clear Grog if the PCs built a credible case.",
-                "End at the Happy Orc. Do not add a council hearing unless the players specifically seek one."
-              ]
+                "If Yuri is caught and adequate evidence is secured, Sid clears Grog, records the recovered items for return and takes surviving suspects into custody as justified. This is a complete success even if nobody fought. If Yuri falls during an attack, follow the same evidence standard. His public violent interference can corroborate an existing credible case; it does not magically identify the stolen objects.",
+                "If Ellie escapes with an item, recovered goods and independent testimony may still establish the case. If proof remains incomplete, Sid identifies the missing corroboration.",
+                "End the completed case at the Happy Orc when safe. Grog slaps the bar with a huge grin: “Eat first. Tell me the good bits after. Nobody thinks well hungry.” He promises the party they'll always be welcome. A prolonged hearing is not a required scene.",
+                "{@adventure Rewards|TG-HALL-1|3|Rewards}"
+              ],
+              "id": "307"
             },
             {
               "type": "entries",
               "name": "Rewards",
-              "id": "308",
               "entries": [
-                "Primary reward: Grog's name is cleared and the Happy Orc survives.",
-                "Grog pays any fee established at the opening; otherwise use the Hall's normal one-shot convention.",
-                "Recovered stolen property belongs to its owners. Grog offers food, drink, lodging, and permanent welcome."
+                "Grog pays the agreed fee (25 gp per character if no other amount was set), returns the recovered property to the merchants, and offers food, drink and lodging at the Happy Orc."
+              ],
+              "id": "308"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Finale — 3 level-5 PCs",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Encounter Dashboard",
+              "entries": [
+                "3 level 5 PCs. 2 hired bandits; Yuri, Ellie and Grunt join if still at liberty.",
+                {
+                  "type": "table",
+                  "caption": "Encounter roster and placement",
+                  "colLabels": [
+                    "Actor",
+                    "Initial square",
+                    "Stat line",
+                    "Full stat block"
+                  ],
+                  "rows": [
+                    [
+                      "Yuri Kinnon",
+                      "C12 R4",
+                      "95 HP / AC 16",
+                      "{@creature Yuri Kinnon|TGHall2026|Yuri stat block}"
+                    ],
+                    [
+                      "Ellie Felan",
+                      "C16 R17, if still active",
+                      "33 HP / AC14",
+                      "{@creature Ellie Felan|TGHall2026|Ellie stat block}"
+                    ],
+                    [
+                      "Grunt",
+                      "C18 R24, if still at liberty",
+                      "32 HP / AC13",
+                      "{@creature Grunt|TGHall2026|Grunt stat block}"
+                    ],
+                    [
+                      "Bandit 1",
+                      "C10 R3",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ],
+                    [
+                      "Bandit 2",
+                      "C14 R3",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ]
+                  ]
+                },
+                "PCs are placed according to the positions they actually established before the confrontation. Grog and Sid are outside with evacuated civilians."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM and Player Maps",
+              "entries": [
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/dm/happy_orc_dm_combat_2bandits.jpg"
+                  },
+                  "imageType": "map",
+                  "title": "Happy Orc — DM combat, 3 PCs",
+                  "width": 2634,
+                  "height": 3177
+                },
+                "{@link Open full-size Happy Orc — DM combat, 3 PCs|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/dm/happy_orc_dm_combat_2bandits.jpg}",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_combat.jpg"
+                  },
+                  "imageType": "mapPlayer",
+                  "title": "Happy Orc — player combat floor plan",
+                  "width": 2634,
+                  "height": 3177
+                },
+                "{@link Open full-size Happy Orc — player combat floor plan|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_combat.jpg}",
+                "The DM map shows the cellar hatch and enemy starts; the player map omits them. 5 feet per square."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Miniature Pull",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Catalog-verified personal proxy pull",
+                  "colLabels": [
+                    "Role",
+                    "Arcknight binder stand-in",
+                    "Deployment"
+                  ],
+                  "rows": [
+                    [
+                      "Grog",
+                      "#069 — Half-orc warrior with axe; p. 9 Back, Top left",
+                      "Behind west bar at opening; outside during finale."
+                    ],
+                    [
+                      "Yuri Kinnon",
+                      "#027 — Black-and-gold cloaked humanoid; p. 4 Front, Bottom left",
+                      "Reserve at Dagger Rock Tavern; C12 R4 if finale."
+                    ],
+                    [
+                      "Sid Barrow",
+                      "#044 — Lavender-armored officer; p. 6 Front, Bottom right",
+                      "Reserve for Watch desk; outside with evacuated patrons."
+                    ],
+                    [
+                      "Grunt",
+                      "#046 — Fur-cloaked barbarian; p. 6 Back, Top right",
+                      "Reserve at rear lane/yard; C18 R24 if still active."
+                    ],
+                    [
+                      "Jim Ramsey",
+                      "#071 — Robed Figure (hooded); p. 9 Back, Bottom left",
+                      "Reserve at public well/bench; not a finale combatant."
+                    ],
+                    [
+                      "Ellie Felan",
+                      "#047 — Female rogue with white fur cape; p. 6 Back, Bottom left",
+                      "Reserve for the storage route; C16 R17 if at liberty."
+                    ],
+                    [
+                      "Bandit 1",
+                      "#031 — Red-armored fighter; p. 4 Back, Bottom left",
+                      "C10 R3, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 2",
+                      "#033 — Shield-bearing swordsman; p. 5 Front, Top left",
+                      "C14 R3, if finale proceeds."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Yuri",
+              "entries": [
+                "Voice: smooth, courteous, slightly too measured; rarely raises his voice until the finale.",
+                "AC 16; HP 95; walk 30 ft; three weapon attacks; Shortsword +6, 1d8+4 piercing; Dagger +6, 1d4+4 piercing, reach 5 ft or range 20/60. Dirty Fighting 1/turn: +2d6 with advantage or an active ally within 5 ft of target. Bonus Action Dash/Disengage. Reaction Parry +3 AC vs one melee attack or, at 47 HP or lower, one counterattack against adjacent attacker that misses; one reaction between his turns.",
+                "Clear space for Ellie and threaten PCs who can secure the proof. “You are mistaking a popular story for proof.”",
+                "{@creature Yuri Kinnon|TGHall2026|Full Yuri stat block}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Ellie",
+              "entries": [
+                "Voice: quiet, economical, dry; does not waste words when a route to escape exists.",
+                "AC14; HP 33; walk30 ft; dagger +5, 1d4+3 piercing, reach5 or range20/60; INT spell attack +4, DC12. At will Minor Illusion and Ray of Frost; four 1st-level slots for Disguise Self, Fog Cloud and Magic Missile; two 2nd-level slots for Mirror Image and Misty Step. Bonus Action Disengage/Hide. Her opening priority is to retrieve the sack, not maximize damage.",
+                "When the storage route is open, move to hatch, open, descend ten feet, reach shelf; use an action to take the planted sack; retreat next turn with whatever she actually carries. If blocked, mobility/concealment or retreat; evidence already held by the PCs cannot be recovered from an empty cellar.",
+                "{@creature Ellie Felan|TGHall2026|Full Ellie stat block}",
+                "{@adventure Cellar Objective|TG-HALL-1|3|Cellar Objective}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Grunt and Hired Bandits",
+              "entries": [
+                "Voice: short sentences, impatient, contemptuous of complicated plans.",
+                "Grunt AC13, HP 32; walk30 ft; 2 Mace attacks, +4, 1d6+2 bludgeoning. Heavy Crossbow +2, 1d10 piercing, range100/400. Pack Muscle: advantage on melee attacks when a non-incapacitated ally is within 5 ft of target. No attack if Grunt is absent.",
+                "Hired Bandit AC12, HP11, walk30 ft; Scimitar +3, 1d6+1 slashing; Light Crossbow +3, 1d8+1 piercing, range80/320. Bandits speak in hurried, impatient short commands; keep an exit open.",
+                "{@creature Grunt|TGHall2026|Full Grunt stat block}",
+                "{@creature Hired Bandit|TGHall2026|Full Hired Bandit stat block}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Terrain and Cover",
+              "entries": [
+                "The actual L-bar affords half cover only when it obstructs the line; two wooden tables can be tipped with an action to create cover; chairs cost additional movement when they physically clutter a square and can be improvised weapons. Kitchen shelves, worktop, water and firewood remain; storage contains barrels, crates, chest and cellar hatch. Neither rug nor normal floor is difficult terrain by itself. Doors block line of sight when closed; unlocked doors open normally. Hatch leads down ten feet of stairs to 10×15-ft cellar, no separate enforced combat map.",
+                "{@adventure Full physical build key|TG-HALL-1|1|Physical Map — Locked Build}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Tactics and Morale",
+              "entries": [
+                "When Yuri is defeated, the bandits abandon the attack. Grunt flees or surrenders; Ellie tries to escape with the evidence.",
+                "Remove any conspirators neutralized earlier. No enemy deliberately attacks an unconscious PC while conscious threats remain.",
+                "{@adventure Resolution|TG-HALL-1|3|Resolution}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Finale — 4 level-5 PCs",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Encounter Dashboard",
+              "entries": [
+                "4 level 5 PCs. 3 hired bandits; Yuri, Ellie and Grunt join if still at liberty.",
+                {
+                  "type": "table",
+                  "caption": "Encounter roster and placement",
+                  "colLabels": [
+                    "Actor",
+                    "Initial square",
+                    "Stat line",
+                    "Full stat block"
+                  ],
+                  "rows": [
+                    [
+                      "Yuri Kinnon",
+                      "C12 R4",
+                      "95 HP / AC 16",
+                      "{@creature Yuri Kinnon|TGHall2026|Yuri stat block}"
+                    ],
+                    [
+                      "Ellie Felan",
+                      "C16 R17, if still active",
+                      "33 HP / AC14",
+                      "{@creature Ellie Felan|TGHall2026|Ellie stat block}"
+                    ],
+                    [
+                      "Grunt",
+                      "C18 R24, if still at liberty",
+                      "32 HP / AC13",
+                      "{@creature Grunt|TGHall2026|Grunt stat block}"
+                    ],
+                    [
+                      "Bandit 1",
+                      "C10 R3",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ],
+                    [
+                      "Bandit 2",
+                      "C14 R3",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ],
+                    [
+                      "Bandit 3",
+                      "C9 R11",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ]
+                  ]
+                },
+                "PCs are placed according to the positions they actually established before the confrontation. Grog and Sid are outside with evacuated civilians."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM and Player Maps",
+              "entries": [
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/dm/happy_orc_dm_combat_3bandits.jpg"
+                  },
+                  "imageType": "map",
+                  "title": "Happy Orc — DM combat, 4 PCs",
+                  "width": 2634,
+                  "height": 3177
+                },
+                "{@link Open full-size Happy Orc — DM combat, 4 PCs|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/dm/happy_orc_dm_combat_3bandits.jpg}",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_combat.jpg"
+                  },
+                  "imageType": "mapPlayer",
+                  "title": "Happy Orc — player combat floor plan",
+                  "width": 2634,
+                  "height": 3177
+                },
+                "{@link Open full-size Happy Orc — player combat floor plan|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_combat.jpg}",
+                "The DM map shows the cellar hatch and enemy starts; the player map omits them. 5 feet per square."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Miniature Pull",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Catalog-verified personal proxy pull",
+                  "colLabels": [
+                    "Role",
+                    "Arcknight binder stand-in",
+                    "Deployment"
+                  ],
+                  "rows": [
+                    [
+                      "Grog",
+                      "#069 — Half-orc warrior with axe; p. 9 Back, Top left",
+                      "Behind west bar at opening; outside during finale."
+                    ],
+                    [
+                      "Yuri Kinnon",
+                      "#027 — Black-and-gold cloaked humanoid; p. 4 Front, Bottom left",
+                      "Reserve at Dagger Rock Tavern; C12 R4 if finale."
+                    ],
+                    [
+                      "Sid Barrow",
+                      "#044 — Lavender-armored officer; p. 6 Front, Bottom right",
+                      "Reserve for Watch desk; outside with evacuated patrons."
+                    ],
+                    [
+                      "Grunt",
+                      "#046 — Fur-cloaked barbarian; p. 6 Back, Top right",
+                      "Reserve at rear lane/yard; C18 R24 if still active."
+                    ],
+                    [
+                      "Jim Ramsey",
+                      "#071 — Robed Figure (hooded); p. 9 Back, Bottom left",
+                      "Reserve at public well/bench; not a finale combatant."
+                    ],
+                    [
+                      "Ellie Felan",
+                      "#047 — Female rogue with white fur cape; p. 6 Back, Bottom left",
+                      "Reserve for the storage route; C16 R17 if at liberty."
+                    ],
+                    [
+                      "Bandit 1",
+                      "#031 — Red-armored fighter; p. 4 Back, Bottom left",
+                      "C10 R3, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 2",
+                      "#033 — Shield-bearing swordsman; p. 5 Front, Top left",
+                      "C14 R3, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 3",
+                      "#034 — Female armored swordswoman; p. 5 Front, Top right",
+                      "C9 R11, if finale proceeds."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Yuri",
+              "entries": [
+                "Voice: smooth, courteous, slightly too measured; rarely raises his voice until the finale.",
+                "AC 16; HP 95; walk 30 ft; three weapon attacks; Shortsword +6, 1d8+4 piercing; Dagger +6, 1d4+4 piercing, reach 5 ft or range 20/60. Dirty Fighting 1/turn: +2d6 with advantage or an active ally within 5 ft of target. Bonus Action Dash/Disengage. Reaction Parry +3 AC vs one melee attack or, at 47 HP or lower, one counterattack against adjacent attacker that misses; one reaction between his turns.",
+                "Clear space for Ellie and threaten PCs who can secure the proof. “You are mistaking a popular story for proof.”",
+                "{@creature Yuri Kinnon|TGHall2026|Full Yuri stat block}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Ellie",
+              "entries": [
+                "Voice: quiet, economical, dry; does not waste words when a route to escape exists.",
+                "AC14; HP 33; walk30 ft; dagger +5, 1d4+3 piercing, reach5 or range20/60; INT spell attack +4, DC12. At will Minor Illusion and Ray of Frost; four 1st-level slots for Disguise Self, Fog Cloud and Magic Missile; two 2nd-level slots for Mirror Image and Misty Step. Bonus Action Disengage/Hide. Her opening priority is to retrieve the sack, not maximize damage.",
+                "When the storage route is open, move to hatch, open, descend ten feet, reach shelf; use an action to take the planted sack; retreat next turn with whatever she actually carries. If blocked, mobility/concealment or retreat; evidence already held by the PCs cannot be recovered from an empty cellar.",
+                "{@creature Ellie Felan|TGHall2026|Full Ellie stat block}",
+                "{@adventure Cellar Objective|TG-HALL-1|3|Cellar Objective}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Grunt and Hired Bandits",
+              "entries": [
+                "Voice: short sentences, impatient, contemptuous of complicated plans.",
+                "Grunt AC13, HP 32; walk30 ft; 2 Mace attacks, +4, 1d6+2 bludgeoning. Heavy Crossbow +2, 1d10 piercing, range100/400. Pack Muscle: advantage on melee attacks when a non-incapacitated ally is within 5 ft of target. No attack if Grunt is absent.",
+                "Hired Bandit AC12, HP11, walk30 ft; Scimitar +3, 1d6+1 slashing; Light Crossbow +3, 1d8+1 piercing, range80/320. Bandits speak in hurried, impatient short commands; keep an exit open.",
+                "{@creature Grunt|TGHall2026|Full Grunt stat block}",
+                "{@creature Hired Bandit|TGHall2026|Full Hired Bandit stat block}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Terrain and Cover",
+              "entries": [
+                "The actual L-bar affords half cover only when it obstructs the line; two wooden tables can be tipped with an action to create cover; chairs cost additional movement when they physically clutter a square and can be improvised weapons. Kitchen shelves, worktop, water and firewood remain; storage contains barrels, crates, chest and cellar hatch. Neither rug nor normal floor is difficult terrain by itself. Doors block line of sight when closed; unlocked doors open normally. Hatch leads down ten feet of stairs to 10×15-ft cellar, no separate enforced combat map.",
+                "{@adventure Full physical build key|TG-HALL-1|1|Physical Map — Locked Build}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Tactics and Morale",
+              "entries": [
+                "When Yuri is defeated, the bandits abandon the attack. Grunt flees or surrenders; Ellie tries to escape with the evidence.",
+                "Remove any conspirators neutralized earlier. No enemy deliberately attacks an unconscious PC while conscious threats remain.",
+                "{@adventure Resolution|TG-HALL-1|3|Resolution}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Finale — 5 level-5 PCs",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Encounter Dashboard",
+              "entries": [
+                "5 level 5 PCs. 4 hired bandits; Yuri, Ellie and Grunt join if still at liberty.",
+                {
+                  "type": "table",
+                  "caption": "Encounter roster and placement",
+                  "colLabels": [
+                    "Actor",
+                    "Initial square",
+                    "Stat line",
+                    "Full stat block"
+                  ],
+                  "rows": [
+                    [
+                      "Yuri Kinnon",
+                      "C12 R4",
+                      "95 HP / AC 16",
+                      "{@creature Yuri Kinnon|TGHall2026|Yuri stat block}"
+                    ],
+                    [
+                      "Ellie Felan",
+                      "C16 R17, if still active",
+                      "33 HP / AC14",
+                      "{@creature Ellie Felan|TGHall2026|Ellie stat block}"
+                    ],
+                    [
+                      "Grunt",
+                      "C18 R24, if still at liberty",
+                      "32 HP / AC13",
+                      "{@creature Grunt|TGHall2026|Grunt stat block}"
+                    ],
+                    [
+                      "Bandit 1",
+                      "C10 R3",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ],
+                    [
+                      "Bandit 2",
+                      "C14 R3",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ],
+                    [
+                      "Bandit 3",
+                      "C9 R11",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ],
+                    [
+                      "Bandit 4",
+                      "C17 R13",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ]
+                  ]
+                },
+                "PCs are placed according to the positions they actually established before the confrontation. Grog and Sid are outside with evacuated civilians."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM and Player Maps",
+              "entries": [
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/dm/happy_orc_dm_combat_4bandits.jpg"
+                  },
+                  "imageType": "map",
+                  "title": "Happy Orc — DM combat, 5 PCs",
+                  "width": 2634,
+                  "height": 3177
+                },
+                "{@link Open full-size Happy Orc — DM combat, 5 PCs|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/dm/happy_orc_dm_combat_4bandits.jpg}",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_combat.jpg"
+                  },
+                  "imageType": "mapPlayer",
+                  "title": "Happy Orc — player combat floor plan",
+                  "width": 2634,
+                  "height": 3177
+                },
+                "{@link Open full-size Happy Orc — player combat floor plan|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_combat.jpg}",
+                "The DM map shows the cellar hatch and enemy starts; the player map omits them. 5 feet per square."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Miniature Pull",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Catalog-verified personal proxy pull",
+                  "colLabels": [
+                    "Role",
+                    "Arcknight binder stand-in",
+                    "Deployment"
+                  ],
+                  "rows": [
+                    [
+                      "Grog",
+                      "#069 — Half-orc warrior with axe; p. 9 Back, Top left",
+                      "Behind west bar at opening; outside during finale."
+                    ],
+                    [
+                      "Yuri Kinnon",
+                      "#027 — Black-and-gold cloaked humanoid; p. 4 Front, Bottom left",
+                      "Reserve at Dagger Rock Tavern; C12 R4 if finale."
+                    ],
+                    [
+                      "Sid Barrow",
+                      "#044 — Lavender-armored officer; p. 6 Front, Bottom right",
+                      "Reserve for Watch desk; outside with evacuated patrons."
+                    ],
+                    [
+                      "Grunt",
+                      "#046 — Fur-cloaked barbarian; p. 6 Back, Top right",
+                      "Reserve at rear lane/yard; C18 R24 if still active."
+                    ],
+                    [
+                      "Jim Ramsey",
+                      "#071 — Robed Figure (hooded); p. 9 Back, Bottom left",
+                      "Reserve at public well/bench; not a finale combatant."
+                    ],
+                    [
+                      "Ellie Felan",
+                      "#047 — Female rogue with white fur cape; p. 6 Back, Bottom left",
+                      "Reserve for the storage route; C16 R17 if at liberty."
+                    ],
+                    [
+                      "Bandit 1",
+                      "#031 — Red-armored fighter; p. 4 Back, Bottom left",
+                      "C10 R3, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 2",
+                      "#033 — Shield-bearing swordsman; p. 5 Front, Top left",
+                      "C14 R3, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 3",
+                      "#034 — Female armored swordswoman; p. 5 Front, Top right",
+                      "C9 R11, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 4",
+                      "#045 — Female bandit with sword; p. 6 Back, Top left",
+                      "C17 R13, if finale proceeds."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Yuri",
+              "entries": [
+                "Voice: smooth, courteous, slightly too measured; rarely raises his voice until the finale.",
+                "AC 16; HP 95; walk 30 ft; three weapon attacks; Shortsword +6, 1d8+4 piercing; Dagger +6, 1d4+4 piercing, reach 5 ft or range 20/60. Dirty Fighting 1/turn: +2d6 with advantage or an active ally within 5 ft of target. Bonus Action Dash/Disengage. Reaction Parry +3 AC vs one melee attack or, at 47 HP or lower, one counterattack against adjacent attacker that misses; one reaction between his turns.",
+                "Clear space for Ellie and threaten PCs who can secure the proof. “You are mistaking a popular story for proof.”",
+                "{@creature Yuri Kinnon|TGHall2026|Full Yuri stat block}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Ellie",
+              "entries": [
+                "Voice: quiet, economical, dry; does not waste words when a route to escape exists.",
+                "AC14; HP 33; walk30 ft; dagger +5, 1d4+3 piercing, reach5 or range20/60; INT spell attack +4, DC12. At will Minor Illusion and Ray of Frost; four 1st-level slots for Disguise Self, Fog Cloud and Magic Missile; two 2nd-level slots for Mirror Image and Misty Step. Bonus Action Disengage/Hide. Her opening priority is to retrieve the sack, not maximize damage.",
+                "When the storage route is open, move to hatch, open, descend ten feet, reach shelf; use an action to take the planted sack; retreat next turn with whatever she actually carries. If blocked, mobility/concealment or retreat; evidence already held by the PCs cannot be recovered from an empty cellar.",
+                "{@creature Ellie Felan|TGHall2026|Full Ellie stat block}",
+                "{@adventure Cellar Objective|TG-HALL-1|3|Cellar Objective}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Grunt and Hired Bandits",
+              "entries": [
+                "Voice: short sentences, impatient, contemptuous of complicated plans.",
+                "Grunt AC13, HP 32; walk30 ft; 2 Mace attacks, +4, 1d6+2 bludgeoning. Heavy Crossbow +2, 1d10 piercing, range100/400. Pack Muscle: advantage on melee attacks when a non-incapacitated ally is within 5 ft of target. No attack if Grunt is absent.",
+                "Hired Bandit AC12, HP11, walk30 ft; Scimitar +3, 1d6+1 slashing; Light Crossbow +3, 1d8+1 piercing, range80/320. Bandits speak in hurried, impatient short commands; keep an exit open.",
+                "{@creature Grunt|TGHall2026|Full Grunt stat block}",
+                "{@creature Hired Bandit|TGHall2026|Full Hired Bandit stat block}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Terrain and Cover",
+              "entries": [
+                "The actual L-bar affords half cover only when it obstructs the line; two wooden tables can be tipped with an action to create cover; chairs cost additional movement when they physically clutter a square and can be improvised weapons. Kitchen shelves, worktop, water and firewood remain; storage contains barrels, crates, chest and cellar hatch. Neither rug nor normal floor is difficult terrain by itself. Doors block line of sight when closed; unlocked doors open normally. Hatch leads down ten feet of stairs to 10×15-ft cellar, no separate enforced combat map.",
+                "{@adventure Full physical build key|TG-HALL-1|1|Physical Map — Locked Build}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Tactics and Morale",
+              "entries": [
+                "When Yuri is defeated, the bandits abandon the attack. Grunt flees or surrenders; Ellie tries to escape with the evidence.",
+                "Remove any conspirators neutralized earlier. No enemy deliberately attacks an unconscious PC while conscious threats remain.",
+                "{@adventure Resolution|TG-HALL-1|3|Resolution}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Finale — 6 level-5 PCs",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Encounter Dashboard",
+              "entries": [
+                "6 level 5 PCs. 5 hired bandits; Yuri, Ellie and Grunt join if still at liberty.",
+                {
+                  "type": "table",
+                  "caption": "Encounter roster and placement",
+                  "colLabels": [
+                    "Actor",
+                    "Initial square",
+                    "Stat line",
+                    "Full stat block"
+                  ],
+                  "rows": [
+                    [
+                      "Yuri Kinnon",
+                      "C12 R4",
+                      "95 HP / AC 16",
+                      "{@creature Yuri Kinnon|TGHall2026|Yuri stat block}"
+                    ],
+                    [
+                      "Ellie Felan",
+                      "C16 R17, if still active",
+                      "33 HP / AC14",
+                      "{@creature Ellie Felan|TGHall2026|Ellie stat block}"
+                    ],
+                    [
+                      "Grunt",
+                      "C18 R24, if still at liberty",
+                      "32 HP / AC13",
+                      "{@creature Grunt|TGHall2026|Grunt stat block}"
+                    ],
+                    [
+                      "Bandit 1",
+                      "C10 R3",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ],
+                    [
+                      "Bandit 2",
+                      "C14 R3",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ],
+                    [
+                      "Bandit 3",
+                      "C9 R11",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ],
+                    [
+                      "Bandit 4",
+                      "C17 R13",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ],
+                    [
+                      "Bandit 5",
+                      "C20 R6",
+                      "11 HP / AC12",
+                      "{@creature Hired Bandit|TGHall2026|Bandit stat block}"
+                    ]
+                  ]
+                },
+                "PCs are placed according to the positions they actually established before the confrontation. Grog and Sid are outside with evacuated civilians."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM and Player Maps",
+              "entries": [
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/dm/happy_orc_dm_combat_5bandits.jpg"
+                  },
+                  "imageType": "map",
+                  "title": "Happy Orc — DM combat, 6 PCs",
+                  "width": 2634,
+                  "height": 3177
+                },
+                "{@link Open full-size Happy Orc — DM combat, 6 PCs|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/dm/happy_orc_dm_combat_5bandits.jpg}",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_combat.jpg"
+                  },
+                  "imageType": "mapPlayer",
+                  "title": "Happy Orc — player combat floor plan",
+                  "width": 2634,
+                  "height": 3177
+                },
+                "{@link Open full-size Happy Orc — player combat floor plan|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/grog-level5-review/one-shots/trouble-at-grogs/img/player/happy_orc_player_combat.jpg}",
+                "The DM map shows the cellar hatch and enemy starts; the player map omits them. 5 feet per square."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Miniature Pull",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Catalog-verified personal proxy pull",
+                  "colLabels": [
+                    "Role",
+                    "Arcknight binder stand-in",
+                    "Deployment"
+                  ],
+                  "rows": [
+                    [
+                      "Grog",
+                      "#069 — Half-orc warrior with axe; p. 9 Back, Top left",
+                      "Behind west bar at opening; outside during finale."
+                    ],
+                    [
+                      "Yuri Kinnon",
+                      "#027 — Black-and-gold cloaked humanoid; p. 4 Front, Bottom left",
+                      "Reserve at Dagger Rock Tavern; C12 R4 if finale."
+                    ],
+                    [
+                      "Sid Barrow",
+                      "#044 — Lavender-armored officer; p. 6 Front, Bottom right",
+                      "Reserve for Watch desk; outside with evacuated patrons."
+                    ],
+                    [
+                      "Grunt",
+                      "#046 — Fur-cloaked barbarian; p. 6 Back, Top right",
+                      "Reserve at rear lane/yard; C18 R24 if still active."
+                    ],
+                    [
+                      "Jim Ramsey",
+                      "#071 — Robed Figure (hooded); p. 9 Back, Bottom left",
+                      "Reserve at public well/bench; not a finale combatant."
+                    ],
+                    [
+                      "Ellie Felan",
+                      "#047 — Female rogue with white fur cape; p. 6 Back, Bottom left",
+                      "Reserve for the storage route; C16 R17 if at liberty."
+                    ],
+                    [
+                      "Bandit 1",
+                      "#031 — Red-armored fighter; p. 4 Back, Bottom left",
+                      "C10 R3, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 2",
+                      "#033 — Shield-bearing swordsman; p. 5 Front, Top left",
+                      "C14 R3, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 3",
+                      "#034 — Female armored swordswoman; p. 5 Front, Top right",
+                      "C9 R11, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 4",
+                      "#045 — Female bandit with sword; p. 6 Back, Top left",
+                      "C17 R13, if finale proceeds."
+                    ],
+                    [
+                      "Bandit 5",
+                      "#025 — Red-cloaked swordsman; p. 4 Front, Top left",
+                      "C20 R6, if finale proceeds."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Yuri",
+              "entries": [
+                "Voice: smooth, courteous, slightly too measured; rarely raises his voice until the finale.",
+                "AC 16; HP 95; walk 30 ft; three weapon attacks; Shortsword +6, 1d8+4 piercing; Dagger +6, 1d4+4 piercing, reach 5 ft or range 20/60. Dirty Fighting 1/turn: +2d6 with advantage or an active ally within 5 ft of target. Bonus Action Dash/Disengage. Reaction Parry +3 AC vs one melee attack or, at 47 HP or lower, one counterattack against adjacent attacker that misses; one reaction between his turns.",
+                "Clear space for Ellie and threaten PCs who can secure the proof. “You are mistaking a popular story for proof.”",
+                "{@creature Yuri Kinnon|TGHall2026|Full Yuri stat block}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Ellie",
+              "entries": [
+                "Voice: quiet, economical, dry; does not waste words when a route to escape exists.",
+                "AC14; HP 33; walk30 ft; dagger +5, 1d4+3 piercing, reach5 or range20/60; INT spell attack +4, DC12. At will Minor Illusion and Ray of Frost; four 1st-level slots for Disguise Self, Fog Cloud and Magic Missile; two 2nd-level slots for Mirror Image and Misty Step. Bonus Action Disengage/Hide. Her opening priority is to retrieve the sack, not maximize damage.",
+                "When the storage route is open, move to hatch, open, descend ten feet, reach shelf; use an action to take the planted sack; retreat next turn with whatever she actually carries. If blocked, mobility/concealment or retreat; evidence already held by the PCs cannot be recovered from an empty cellar.",
+                "{@creature Ellie Felan|TGHall2026|Full Ellie stat block}",
+                "{@adventure Cellar Objective|TG-HALL-1|3|Cellar Objective}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Grunt and Hired Bandits",
+              "entries": [
+                "Voice: short sentences, impatient, contemptuous of complicated plans.",
+                "Grunt AC13, HP 32; walk30 ft; 2 Mace attacks, +4, 1d6+2 bludgeoning. Heavy Crossbow +2, 1d10 piercing, range100/400. Pack Muscle: advantage on melee attacks when a non-incapacitated ally is within 5 ft of target. No attack if Grunt is absent.",
+                "Hired Bandit AC12, HP11, walk30 ft; Scimitar +3, 1d6+1 slashing; Light Crossbow +3, 1d8+1 piercing, range80/320. Bandits speak in hurried, impatient short commands; keep an exit open.",
+                "{@creature Grunt|TGHall2026|Full Grunt stat block}",
+                "{@creature Hired Bandit|TGHall2026|Full Hired Bandit stat block}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Terrain and Cover",
+              "entries": [
+                "The actual L-bar affords half cover only when it obstructs the line; two wooden tables can be tipped with an action to create cover; chairs cost additional movement when they physically clutter a square and can be improvised weapons. Kitchen shelves, worktop, water and firewood remain; storage contains barrels, crates, chest and cellar hatch. Neither rug nor normal floor is difficult terrain by itself. Doors block line of sight when closed; unlocked doors open normally. Hatch leads down ten feet of stairs to 10×15-ft cellar, no separate enforced combat map.",
+                "{@adventure Full physical build key|TG-HALL-1|1|Physical Map — Locked Build}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Tactics and Morale",
+              "entries": [
+                "When Yuri is defeated, the bandits abandon the attack. Grunt flees or surrenders; Ellie tries to escape with the evidence.",
+                "Remove any conspirators neutralized earlier. No enemy deliberately attacks an unconscious PC while conscious threats remain.",
+                "{@adventure Resolution|TG-HALL-1|3|Resolution}"
               ]
             }
           ]
@@ -957,141 +1959,57 @@
             {
               "type": "entries",
               "name": "Essential Conclusions",
-              "id": "B01",
               "entries": [
                 {
                   "type": "table",
-                  "caption": "Redundant Clues",
+                  "caption": "Redundant clue routes",
                   "colLabels": [
                     "Conclusion",
-                    "Ways to Learn It"
+                    "Ways to establish it"
                   ],
                   "rows": [
                     [
-                      "Grog is framed",
-                      "Deliberate fire; Jim's false story; planted property."
+                      "Grog was framed",
+                      "{@adventure Stable evidence|TG-HALL-1|2|Stable Fire}; {@adventure Ellie|TG-HALL-1|2|Ellie Felan}; {@adventure Cellar|TG-HALL-1|2|Search the Cellar}"
                     ],
                     [
                       "Grunt burned the stable",
-                      "Physical evidence; tracks; magic; surveillance; confession."
+                      "{@adventure Cloth/boot track|TG-HALL-1|2|Stable Fire}; {@adventure Grunt's statement|TG-HALL-1|2|Grunt}"
                     ],
                     [
                       "Jim lied",
-                      "Timeline; sightline; surveillance; magic; pressure."
+                      "{@adventure Jim's sightline and account|TG-HALL-1|2|Jim Ramsey}; {@adventure Sid's timeline|TG-HALL-1|2|Sid Barrow}"
                     ],
                     [
                       "Ellie plants evidence",
-                      "Stolen-goods match; surveillance; caught possession; cellar route."
+                      "{@adventure Ellie's movements|TG-HALL-1|2|Ellie Felan}; {@adventure Stolen inventory|TG-HALL-1|2|Sid Barrow}"
                     ],
                     [
                       "Yuri directs it",
-                      "Grunt employer link; Jim payment/contact; Ellie connection; Yuri's reactions."
+                      "{@adventure Yuri's records and reactions|TG-HALL-1|2|Yuri Kinnon}; {@adventure Jim's payment|TG-HALL-1|2|Jim Ramsey}; {@adventure Grunt's hire|TG-HALL-1|2|Grunt}"
                     ]
                   ]
-                }
-              ]
+                },
+                "{@adventure Proof and resolution conditions|TG-HALL-1|2|Evidence Strength}"
+              ],
+              "id": "B01"
             },
             {
               "type": "entries",
               "name": "Portable Clues",
-              "id": "B02",
               "entries": [
-                "If the PCs skip a scene, move facts rather than forcing sightseeing. A payment clue can be on Jim, Grunt, or Ellie. Sid can validate ownership of recovered goods. The stable's sightline contradiction remains available even if examined later."
-              ]
+                "Keep a fact available through its real alternate source rather than forcing visits to a location. Sid recognizes a recovered object wherever the party found it; testing the stable view remains possible even after an interview. The cash chit is a physical object, not a clue that changes hands because the DM needs it to. If Jim has disposed of it, follow his actual contact or expose another agent."
+              ],
+              "id": "B02"
             },
             {
               "type": "entries",
               "name": "Unexpected Approaches",
-              "id": "B03",
               "entries": [
-                "Let Zone of Truth, Detect Thoughts, Speak with Animals, surveillance, capture, disguise, and early cellar discovery work normally.",
-                "Successful magic or clever play can shorten the mystery; Yuri reacts sooner.",
-                "If the players solve the case early, go to the finale. Do not invent more mystery."
-              ]
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "name": "Appendix C: Encounter Scaling",
-          "id": "C00",
-          "entries": [
-            {
-              "type": "entries",
-              "name": "Finale Scaling — Level 3",
-              "id": "C01",
-              "entries": [
-                {
-                  "type": "table",
-                  "caption": "Happy Orc Finale",
-                  "colLabels": [
-                    "Party",
-                    "Enemy Side"
-                  ],
-                  "rows": [
-                    [
-                      "4 level-3 PCs",
-                      "Yuri Kinnon; Ellie Felan; Grunt if available; 3 Hired Bandits."
-                    ],
-                    [
-                      "5 level-3 PCs",
-                      "Yuri Kinnon; Ellie Felan; Grunt if available; 4 Hired Bandits."
-                    ]
-                  ]
-                },
-                "If Grunt was neutralized earlier, remove him and do not replace him."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Combat Audit",
-              "id": "C02",
-              "entries": [
-                "Assume a full one-shot nova. Yuri is deliberately tougher than a Bandit Captain so he survives the opening burst.",
-                "Use enemy morale rather than hidden HP reductions to keep the ending moving. Hired muscle can surrender or flee once Yuri is down and the objective is lost."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Difficulty Controls",
-              "id": "C03",
-              "entries": [
-                "If the table is materially weaker than expected, have Ellie spend more turns on the evidence objective and movement instead of damage.",
-                "If the table is materially stronger than expected, use Grunt aggressively, keep the bandits coordinated, and make full use of Yuri's Dirty Fighting and reaction choice."
-              ]
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "name": "Appendix D: DM Quick Reference",
-          "id": "D00",
-          "entries": [
-            {
-              "type": "entries",
-              "name": "One-Page Running Reference",
-              "id": "D01",
-              "entries": [
-                "4–5 level-3 PCs; three-hour target; three investigation beats.",
-                "Named cast only: Grog, Yuri, Sid, Grunt, Jim, Ellie.",
-                "Truth: Yuri is mastermind; Grunt burns stable; Jim lies that an orc fled; Ellie steals/plants evidence; Grog is innocent; Sid is ally.",
-                "Stable is not Grog's property.",
-                "Two independent Yuri links or one strong link plus decisive physical evidence is enough.",
-                "Finale: Happy Orc after evacuation. Yuri + Ellie + Grunt if available + 3 bandits (4 PCs) or 4 bandits (5 PCs).",
-                "Evidence is in the underground cellar reached from storage.",
-                "Use the embedded social and combat maps; replace the image's U-shaped bar with the real L-shaped bar at the table."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Qualification-Test Reminders",
-              "id": "D02",
-              "entries": [
-                "Ask quieter players directly what their characters are doing when one player dominates.",
-                "Restate known facts and ask for a decision if debate stalls.",
-                "Make a quick rules ruling and keep play moving when uncertain.",
-                "Reward clever methods by shortening the investigation rather than negating them."
-              ]
+                "Let Zone of Truth, Detect Thoughts, Speak with Animals, surveillance, capture, disguise and early cellar discovery work normally under the current rules. Don't invalidate a clever spell or force more mystery after the players have decisive evidence. Early arrest and secured proof are a complete win.",
+                "{@adventure Early success|TG-HALL-1|3|Resolution}"
+              ],
+              "id": "B03"
             }
           ]
         },
@@ -1530,7 +2448,7 @@
                 "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
               ]
             },
-            "{@adventure Go to the tavern brawl|TG-HALL-1|9}"
+            "{@adventure Go to the tavern brawl|TG-HALL-1|11}"
           ]
         },
         {
@@ -1632,7 +2550,7 @@
                 "If a magically unstable drink was already ordered, roll on {@table Liv's Drink Table|TGHall2026} when its effect triggers. The result is cosmetic and doesn't replace or complicate the brawl's combat rules."
               ]
             },
-            "{@adventure Go to Liv's Drink Table|TG-HALL-1|8}"
+            "{@adventure Go to Liv's Drink Table|TG-HALL-1|10}"
           ]
         }
       ]
