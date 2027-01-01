@@ -8,21 +8,21 @@
         "full": "A Minor Noise Complaint — Hall One-Shot",
         "version": "1.1",
         "authors": [
-          "Josef Pickett"
+          "Offscreen Worlds"
         ],
-        "dateLastModified": 1798692815
+        "dateLastModified": 1798810923
       }
     ],
     "edition": "one",
     "dateAdded": 1791979200,
-    "dateLastModified": 1798692815
+    "dateLastModified": 1798810923
   },
   "adventure": [
     {
       "name": "A Minor Noise Complaint",
       "id": "AMNC-HALL-1",
       "source": "AMNCHall2026",
-      "group": "other",
+      "group": "homebrew",
       "published": "2026-10-14",
       "storyline": "Hall One-Shots",
       "level": {
