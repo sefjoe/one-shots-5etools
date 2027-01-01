@@ -7,20 +7,20 @@
         "full": "A Matter of Hospitality",
         "version": "13.5",
         "authors": [
-          "Josef Pickett"
+          "Offscreen Worlds"
         ]
       }
     ],
     "edition": "one",
     "dateAdded": 1793056800,
-    "dateLastModified": 1798692815
+    "dateLastModified": 1798810923
   },
   "adventure": [
     {
       "name": "A Matter of Hospitality",
       "id": "HDP-1",
       "source": "HDP2026",
-      "group": "other",
+      "group": "homebrew",
       "published": "2026-10-26",
       "storyline": "Hall One-Shots",
       "level": {
