@@ -407,8 +407,7 @@
                   "title": "Happy Troll — DM social",
                   "width": 4568,
                   "height": 3390,
-                  "maxWidth": 1100,
-                  "imageType": "map"
+                  "maxWidth": 1100
                 }
               ]
             },
@@ -1038,8 +1037,7 @@
               "title": "Happy Troll — DM combat 2",
               "width": 4568,
               "height": 3390,
-              "maxWidth": 1100,
-              "imageType": "map"
+              "maxWidth": 1100
             },
             "{@adventure Open the player-safe battlemap|TG-HALL-1|13}",
             {
@@ -1427,8 +1425,7 @@
               "title": "Happy Troll — DM combat 3",
               "width": 4568,
               "height": 3390,
-              "maxWidth": 1100,
-              "imageType": "map"
+              "maxWidth": 1100
             },
             "{@adventure Open the player-safe battlemap|TG-HALL-1|13}",
             {
@@ -1829,8 +1826,7 @@
               "title": "Happy Troll — DM combat 4",
               "width": 4568,
               "height": 3390,
-              "maxWidth": 1100,
-              "imageType": "map"
+              "maxWidth": 1100
             },
             "{@adventure Open the player-safe battlemap|TG-HALL-1|13}",
             {
@@ -2244,8 +2240,7 @@
               "title": "Happy Troll — DM combat 5",
               "width": 4568,
               "height": 3390,
-              "maxWidth": 1100,
-              "imageType": "map"
+              "maxWidth": 1100
             },
             "{@adventure Open the player-safe battlemap|TG-HALL-1|13}",
             {
@@ -2750,8 +2745,7 @@
               "title": "Happy Troll — Player social",
               "width": 4568,
               "height": 3390,
-              "maxWidth": 1100,
-              "imageType": "mapPlayer"
+              "maxWidth": 1100
             },
             {
               "type": "entries",
@@ -2776,8 +2770,7 @@
               "title": "Happy Troll — Player combat",
               "width": 4568,
               "height": 3390,
-              "maxWidth": 1100,
-              "imageType": "mapPlayer"
+              "maxWidth": 1100
             },
             {
               "type": "entries",
@@ -2810,8 +2803,7 @@
                   "title": "Happy Troll — DM social",
                   "width": 4568,
                   "height": 3390,
-                  "maxWidth": 1100,
-                  "imageType": "map"
+                  "maxWidth": 1100
                 },
                 "28 × 20 squares at 5 ft per square; draw or print at 1 inch per square. C1 R1 is southwest. Interior C2–27/R2–19, rear wall between R13/R14 with two openings, kitchen/store partition between C13/C14. Main door opens south and service door north.",
                 {
