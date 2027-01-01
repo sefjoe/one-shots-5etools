@@ -9,26 +9,28 @@
         "version": "1.9-appendices",
         "authors": [
           "Grant Boucher",
-          "David Boucher"
+          "David Boucher",
+          "Offscreen Worlds (adaptation)"
         ],
         "convertedBy": [
           "Josef Pickett",
-          "ChatGPT"
+          "ChatGPT",
+          "Offscreen Worlds"
         ],
-        "dateLastModified": 1798692815
+        "dateLastModified": 1798810923
       }
     ],
     "edition": "one",
     "dateAdded": 1790311590,
-    "dateLastModified": 1798692815,
-    "_dateLastModifiedHash": "github-link-repair-1798692815"
+    "dateLastModified": 1798810923,
+    "_dateLastModifiedHash": "metadata-normalization-1798810923"
   },
   "adventure": [
     {
       "name": "Trouble at Grog's",
       "id": "TG-HALL-1",
       "source": "TGHall2026",
-      "group": "other",
+      "group": "homebrew",
       "published": "2026-09-24",
       "storyline": "Hall One-Shots",
       "level": {
