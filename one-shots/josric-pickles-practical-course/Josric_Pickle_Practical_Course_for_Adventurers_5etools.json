@@ -1,4 +1,5 @@
 {
+  "$schema": "https://raw.githubusercontent.com/TheGiddyLimit/5etools-utils/master/schema/brew-fast/homebrew.json",
   "_meta": {
     "sources": [
       {
@@ -8,15 +9,12 @@
         "version": "1.24",
         "authors": [
           "Offscreen Worlds"
-        ],
-        "dateLastModified": 1798810923,
-        "_dateLastModifiedHash": "metadata-normalization-1798810923"
+        ]
       }
     ],
     "edition": "classic",
     "dateAdded": 1791188839,
-    "dateLastModified": 1798810923,
-    "_dateLastModifiedHash": "metadata-normalization-1798810923"
+    "dateLastModified": 1798811503
   },
   "adventure": [
     {
