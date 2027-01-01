@@ -1,0 +1,74 @@
+[
+  {
+    "title": "A Matter of Hospitality",
+    "source": "HDP2026",
+    "version": "13.5",
+    "canonical_url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/the-hags-dinner-party/A_Matter_of_Hospitality_V13_4_5etools.json",
+    "canonical_sha256": "abafb5a63157b8e82dfa1407b49b8656bbb65396f91ed10d5b6dc509d72093bf",
+    "catalog_sha256": "abafb5a63157b8e82dfa1407b49b8656bbb65396f91ed10d5b6dc509d72093bf",
+    "private_notes_omitted": false
+  },
+  {
+    "title": "A Minor Noise Complaint",
+    "source": "AMNCHall2026",
+    "version": "1.1",
+    "canonical_url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/a-minor-noise-complaint/A_Minor_Noise_Complaint_5etools.json",
+    "canonical_sha256": "8638c14bc4ce6bb98a6be2f03ce97685d0b846d1e4c601b5ab2bf8e5d1f7f8e0",
+    "catalog_sha256": "8638c14bc4ce6bb98a6be2f03ce97685d0b846d1e4c601b5ab2bf8e5d1f7f8e0",
+    "private_notes_omitted": false
+  },
+  {
+    "title": "An Honest Living",
+    "source": "AHLCampaign",
+    "version": "2.25",
+    "canonical_url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/refs/heads/main/An_Honest_Living.json",
+    "canonical_sha256": "e8b1c9b12e3708e2413a73c6082e0a04e797e4a7c4f22c597f61023ab1056095",
+    "catalog_sha256": "e8b1c9b12e3708e2413a73c6082e0a04e797e4a7c4f22c597f61023ab1056095",
+    "private_notes_omitted": false
+  },
+  {
+    "title": "Chaos at the Food Court",
+    "source": "CFCE2026",
+    "version": "1.8.4-appendices",
+    "canonical_url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/chaos-at-the-food-court/Chaos_at_the_Food_Court_5etools.json",
+    "canonical_sha256": "fecde2af031b5dca417a783066a7a1aabbfc346dc15ff6d9dea179b570bd0a45",
+    "catalog_sha256": "fecde2af031b5dca417a783066a7a1aabbfc346dc15ff6d9dea179b570bd0a45",
+    "private_notes_omitted": false
+  },
+  {
+    "title": "It's A Vibe",
+    "source": "ItsAVibe",
+    "version": "1.6",
+    "canonical_url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/its-a-vibe/Its_A_Vibe_5etools.json",
+    "canonical_sha256": "4a8ee0e5597093d7a58119988c8b5002c2ef21f9a83ec331c36c9e4234047133",
+    "catalog_sha256": "4a8ee0e5597093d7a58119988c8b5002c2ef21f9a83ec331c36c9e4234047133",
+    "private_notes_omitted": false
+  },
+  {
+    "title": "Josric Pickle's Practical Course for Adventurers",
+    "source": "JPTC2026",
+    "version": "1.24",
+    "canonical_url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/josric-pickles-practical-course/Josric_Pickle_Practical_Course_for_Adventurers_5etools.json",
+    "canonical_sha256": "51f390d39c0484e068b0c1fec3748bd2d5ee956708f4e293865ae0dc09456ca3",
+    "catalog_sha256": "1aaf04b659d46aa25b925483a2fd1844ff12d6567c0dfc2189aa7db25294eb1f",
+    "private_notes_omitted": true
+  },
+  {
+    "title": "No Cause for Alarm",
+    "source": "NCFA",
+    "version": "5.69",
+    "canonical_url": "https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/refs/heads/main/No_Cause_for_Alarm_5etools_CURRENT.json",
+    "canonical_sha256": "fc9ae3ff37671565195eff4dd8699c303d29c6846d0b630fc74b0236aafc33eb",
+    "catalog_sha256": "fc9ae3ff37671565195eff4dd8699c303d29c6846d0b630fc74b0236aafc33eb",
+    "private_notes_omitted": false
+  },
+  {
+    "title": "Trouble at Grog's",
+    "source": "TGHall2026",
+    "version": "1.9-appendices",
+    "canonical_url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/Trouble_at_Grogs_5etools_CURRENT.json",
+    "canonical_sha256": "1e5bc20a9f3a184fcfa1383ef76306dc45c06ccd809eaff46c1342ae72936a05",
+    "catalog_sha256": "1e5bc20a9f3a184fcfa1383ef76306dc45c06ccd809eaff46c1342ae72936a05",
+    "private_notes_omitted": false
+  }
+]

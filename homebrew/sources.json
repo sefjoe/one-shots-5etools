@@ -1,0 +1,10 @@
+[
+  {"title":"A Matter of Hospitality","author":"Offscreen Worlds","source":"HDP2026","local":"one-shots/the-hags-dinner-party/A_Matter_of_Hospitality_V13_4_5etools.json"},
+  {"title":"A Minor Noise Complaint","author":"Offscreen Worlds","source":"AMNCHall2026","local":"one-shots/a-minor-noise-complaint/A_Minor_Noise_Complaint_5etools.json"},
+  {"title":"An Honest Living","author":"Offscreen Worlds","source":"AHLCampaign","url":"https://raw.githubusercontent.com/sefjoe/An_Honest_Living/refs/heads/main/An_Honest_Living.json"},
+  {"title":"Chaos at the Food Court","author":"Offscreen Worlds","source":"CFCE2026","local":"one-shots/chaos-at-the-food-court/Chaos_at_the_Food_Court_5etools.json"},
+  {"title":"It's A Vibe","author":"Offscreen Worlds","source":"ItsAVibe","local":"one-shots/its-a-vibe/Its_A_Vibe_5etools.json"},
+  {"title":"Josric Pickle's Practical Course for Adventurers","author":"Offscreen Worlds","source":"JPTC2026","local":"one-shots/josric-pickles-practical-course/Josric_Pickle_Practical_Course_for_Adventurers_5etools.json","omit_private_designer_notes":true},
+  {"title":"No Cause for Alarm","author":"Offscreen Worlds","source":"NCFA","url":"https://raw.githubusercontent.com/sefjoe/no-cause-for-alarm-5etools/refs/heads/main/No_Cause_for_Alarm_5etools_CURRENT.json"},
+  {"title":"Trouble at Grog's","author":"Grant & David Boucher (Offscreen Worlds adaptation)","source":"TGHall2026","local":"one-shots/trouble-at-grogs/Trouble_at_Grogs_5etools_CURRENT.json"}
+]

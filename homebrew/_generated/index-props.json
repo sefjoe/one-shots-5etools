@@ -1,0 +1,46 @@
+{
+  "adventure": {
+    "adventure/Offscreen Worlds; A Matter of Hospitality.json": "adventure",
+    "adventure/Offscreen Worlds; A Minor Noise Complaint.json": "adventure",
+    "adventure/Offscreen Worlds; An Honest Living.json": "adventure",
+    "adventure/Offscreen Worlds; Chaos at the Food Court.json": "adventure",
+    "adventure/Offscreen Worlds; It's A Vibe.json": "adventure",
+    "adventure/Offscreen Worlds; Josric Pickle's Practical Course for Adventurers.json": "adventure",
+    "adventure/Offscreen Worlds; No Cause for Alarm.json": "adventure",
+    "adventure/Grant & David Boucher (Offscreen Worlds adaptation); Trouble at Grog's.json": "adventure"
+  },
+  "adventureData": {
+    "adventure/Offscreen Worlds; A Matter of Hospitality.json": "adventure",
+    "adventure/Offscreen Worlds; A Minor Noise Complaint.json": "adventure",
+    "adventure/Offscreen Worlds; An Honest Living.json": "adventure",
+    "adventure/Offscreen Worlds; Chaos at the Food Court.json": "adventure",
+    "adventure/Offscreen Worlds; It's A Vibe.json": "adventure",
+    "adventure/Offscreen Worlds; Josric Pickle's Practical Course for Adventurers.json": "adventure",
+    "adventure/Offscreen Worlds; No Cause for Alarm.json": "adventure",
+    "adventure/Grant & David Boucher (Offscreen Worlds adaptation); Trouble at Grog's.json": "adventure"
+  },
+  "monster": {
+    "adventure/Offscreen Worlds; A Matter of Hospitality.json": "adventure",
+    "adventure/Offscreen Worlds; A Minor Noise Complaint.json": "adventure",
+    "adventure/Offscreen Worlds; An Honest Living.json": "adventure",
+    "adventure/Offscreen Worlds; Chaos at the Food Court.json": "adventure",
+    "adventure/Offscreen Worlds; It's A Vibe.json": "adventure",
+    "adventure/Offscreen Worlds; Josric Pickle's Practical Course for Adventurers.json": "adventure",
+    "adventure/Offscreen Worlds; No Cause for Alarm.json": "adventure",
+    "adventure/Grant & David Boucher (Offscreen Worlds adaptation); Trouble at Grog's.json": "adventure"
+  },
+  "table": {
+    "adventure/Offscreen Worlds; A Matter of Hospitality.json": "adventure",
+    "adventure/Offscreen Worlds; A Minor Noise Complaint.json": "adventure",
+    "adventure/Offscreen Worlds; An Honest Living.json": "adventure",
+    "adventure/Offscreen Worlds; Chaos at the Food Court.json": "adventure",
+    "adventure/Offscreen Worlds; It's A Vibe.json": "adventure",
+    "adventure/Offscreen Worlds; Josric Pickle's Practical Course for Adventurers.json": "adventure",
+    "adventure/Offscreen Worlds; No Cause for Alarm.json": "adventure",
+    "adventure/Grant & David Boucher (Offscreen Worlds adaptation); Trouble at Grog's.json": "adventure"
+  },
+  "item": {
+    "adventure/Offscreen Worlds; An Honest Living.json": "adventure",
+    "adventure/Offscreen Worlds; No Cause for Alarm.json": "adventure"
+  }
+}

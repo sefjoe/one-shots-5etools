@@ -1,0 +1,42 @@
+{
+  "hdp-1": {
+    "name": "A Matter of Hospitality",
+    "source": "HDP2026",
+    "id": "HDP-1"
+  },
+  "amnc-hall-1": {
+    "name": "A Minor Noise Complaint",
+    "source": "AMNCHall2026",
+    "id": "AMNC-HALL-1"
+  },
+  "ahlcampaign": {
+    "name": "An Honest Living",
+    "source": "AHLCampaign",
+    "id": "AHLCampaign"
+  },
+  "cf-2026-1": {
+    "name": "Chaos at the Food Court",
+    "source": "CFCE2026",
+    "id": "CF-2026-1"
+  },
+  "ironguy": {
+    "name": "It's A Vibe",
+    "source": "ItsAVibe",
+    "id": "IronGuy"
+  },
+  "jptc-1": {
+    "name": "Josric Pickle's Practical Course for Adventurers",
+    "source": "JPTC2026",
+    "id": "JPTC-1"
+  },
+  "ncfa-ruinsofbellweather": {
+    "name": "No Cause for Alarm: The Crown, The Magic, and The People",
+    "source": "NCFA",
+    "id": "NCFA-RuinsOfBellweather"
+  },
+  "tg-hall-1": {
+    "name": "Trouble at Grog's",
+    "source": "TGHall2026",
+    "id": "TG-HALL-1"
+  }
+}

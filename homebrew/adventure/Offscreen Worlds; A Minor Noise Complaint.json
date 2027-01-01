@@ -1,0 +1,1888 @@
+{
+  "$schema": "https://raw.githubusercontent.com/TheGiddyLimit/5etools-utils/master/schema/brew-fast/homebrew.json",
+  "_meta": {
+    "sources": [
+      {
+        "json": "AMNCHall2026",
+        "abbreviation": "AMNC",
+        "full": "A Minor Noise Complaint",
+        "version": "1.1",
+        "authors": [
+          "Offscreen Worlds"
+        ]
+      }
+    ],
+    "edition": "one",
+    "dateAdded": 1791979200,
+    "dateLastModified": 1798811503
+  },
+  "adventure": [
+    {
+      "name": "A Minor Noise Complaint",
+      "id": "AMNC-HALL-1",
+      "source": "AMNCHall2026",
+      "group": "homebrew",
+      "published": "2026-10-14",
+      "storyline": "Hall One-Shots",
+      "level": {
+        "start": 4,
+        "end": 4
+      },
+      "contents": [
+        {
+          "name": "Adventure Guide",
+          "headers": [
+            "Running the Adventure",
+            "Three-Hour Running Clock",
+            "Core Cast"
+          ]
+        },
+        {
+          "name": "Chapter 1: The Trial",
+          "headers": [
+            "Opening Read-Aloud",
+            "Evidence and Questions",
+            "Guilty Verdict",
+            "Not-Guilty Verdict"
+          ]
+        },
+        {
+          "name": "Chapter 2: The Department of Municipal Property",
+          "headers": [
+            "The Clerk and Form 19-B",
+            "Form 19-B Handout Text"
+          ]
+        },
+        {
+          "name": "Chapter 3: Mountain Ascent",
+          "headers": [
+            "The Abandoned Miners’ Track",
+            "Sheer Cliff — Forty-Foot Traverse",
+            "Failing Rope Bridge — Fifty Feet",
+            "Three Territorial Giant Goats",
+            "Approach to the Summit"
+          ]
+        },
+        {
+          "name": "Chapter 4: The Summit Map",
+          "headers": [
+            "DM Tactical Map",
+            "Battlefield Features"
+          ]
+        },
+        {
+          "name": "Chapter 5A: Guilty — Recover the Bell",
+          "headers": [
+            "Finale Opening",
+            "Hostile Roster and Combat Tactics",
+            "Fixed-Point Teleportation and Bell Recovery"
+          ]
+        },
+        {
+          "name": "Chapter 5B: Not Guilty — Defend the Hag",
+          "headers": [
+            "Airship Arrival",
+            "Guard Roster and Tactics",
+            "Outcome"
+          ]
+        },
+        {
+          "name": "Appendix A: DM Reference",
+          "headers": [
+            "Quick Rulings",
+            "At-a-Glance Pacing",
+            "Verified Arcknight Mini Pull List"
+          ]
+        },
+        {
+          "name": "Appendix: Liv's Drink Table",
+          "headers": [
+            "Roll the table",
+            "Reference"
+          ]
+        },
+        {
+          "name": "Appendix: The Tavern Brawl",
+          "headers": [
+            "When to use",
+            "Opening",
+            "Before the first punch",
+            "Encounter at a glance",
+            "Tactics and escalation",
+            "Interactive terrain",
+            "Opponents and quick rules",
+            "Ending the scene",
+            "Optional tie-in: Liv's Drink Table"
+          ]
+        }
+      ]
+    }
+  ],
+  "adventureData": [
+    {
+      "id": "AMNC-HALL-1",
+      "source": "AMNCHall2026",
+      "data": [
+        {
+          "type": "section",
+          "name": "Adventure Guide",
+          "id": "000",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Running the Adventure",
+              "entries": [
+                "Three-hour Hall one-shot for five level-4 PCs using the D&D 2024 rules. A ludicrous municipal property dispute is played with complete seriousness. No mystery or puzzle; the verdict determines the opposition.",
+                "Agnes Grist, an evil hag, stole the enormous town bell because it rings every fifteen minutes. She lives on the mountain above the city and has turned the upside-down 2,080-pound bronze bell into a birdbath.",
+                "GUILTY: Jury must recover the bell; hag has a fixed teleport link between city and cottage; no town airship. NOT GUILTY: Jury may defend the hag against a civil property seizure; hag has no teleport magic; the guard arrives by dirigible, disembarks, and the airship leaves.",
+                "Use the single summit map for either finale. The cliff and bridge are theater of the mind; the goat fight is a brief interlude. Do not turn transit into a skill-check gauntlet."
+              ],
+              "id": "001"
+            },
+            {
+              "type": "entries",
+              "name": "Three-Hour Running Clock",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Pacing targets (not mandatory)",
+                  "colLabels": [
+                    "Time",
+                    "Scene"
+                  ],
+                  "rows": [
+                    [
+                      "0:00–0:25",
+                      "Jury introduction, testimony, verdict"
+                    ],
+                    [
+                      "0:25–0:40",
+                      "Form 19-B municipal authorization"
+                    ],
+                    [
+                      "0:40–1:20",
+                      "Sheer cliff, failing rope bridge, giant goats"
+                    ],
+                    [
+                      "1:20–2:00",
+                      "Summit, decisions, tactical positioning or preparation"
+                    ],
+                    [
+                      "2:00–2:55",
+                      "Finale: hag and bugbears OR Captain Vale and guards"
+                    ],
+                    [
+                      "2:55–3:00",
+                      "Payment, bell disposition, biscuits, epilogue"
+                    ]
+                  ]
+                },
+                "Fast play can end earlier; clever solutions and decisive victories count."
+              ],
+              "id": "002"
+            },
+            {
+              "type": "entries",
+              "name": "Core Cast",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Named NPCs",
+                  "colLabels": [
+                    "Name",
+                    "Personality and role"
+                  ],
+                  "rows": [
+                    [
+                      "Magistrate Pell",
+                      "Dry, exacting judge who considers the town charter sacred."
+                    ],
+                    [
+                      "Clerk Brindle",
+                      "Cheerfully fanatical administrator; enjoys correctly approving outrageous paperwork."
+                    ],
+                    [
+                      "Agnes Grist",
+                      "Selfish, genuinely evil green hag obsessed with peace and quiet."
+                    ],
+                    [
+                      "Captain Vale",
+                      "Professional, restrained guard commander who enforces municipal property claims."
+                    ],
+                    [
+                      "Bram",
+                      "Loyal bugbear laborer/bodyguard; uses Bugbear Stalker statistics."
+                    ],
+                    [
+                      "Odo",
+                      "Loyal bugbear laborer/bodyguard; uses Bugbear Warrior statistics."
+                    ]
+                  ]
+                }
+              ],
+              "id": "003"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Chapter 1: The Trial",
+          "id": "100",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Opening Read-Aloud",
+              "entries": [
+                "\"The matter before this court is Municipal Bell versus Agnes Grist. Please refrain from bringing livestock into the deliberation chamber.\"",
+                "The five adventurers have been assigned to jury duty. Each introduces their character. Agnes testifies through a two-way speaking mirror; she continually objects to Pell banging the gavel."
+              ],
+              "id": "101"
+            },
+            {
+              "type": "entries",
+              "name": "Evidence and Questions",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "25-minute trial",
+                  "colLabels": [
+                    "When",
+                    "What happens"
+                  ],
+                  "rows": [
+                    [
+                      "0–5 min",
+                      "Call to order and introductions."
+                    ],
+                    [
+                      "5–12 min",
+                      "Three short uncontested statements."
+                    ],
+                    [
+                      "12–20 min",
+                      "Jury questions and deliberation."
+                    ],
+                    [
+                      "20–25 min",
+                      "Majority verdict and branch instructions."
+                    ]
+                  ]
+                },
+                "Bell keeper: City owns the bell. It rang every fifteen minutes. Bram and Odo helped steal it.",
+                "Town clerk: Agnes lodged 47 noise complaints, all recorded and ignored by the city council.",
+                "Agnes: \"I took it. I did not steal it. There is a difference, and I object to that gavel.\"",
+                "Everyone knows the facts; the jury weighs justification, not guilt by evidence discovery. No correct verdict is scripted."
+              ],
+              "id": "102"
+            },
+            {
+              "type": "entries",
+              "name": "Guilty Verdict",
+              "entries": [
+                "Pell: \"By Article Nine of the Town Charter, a jury convicting an absentee offender of municipal-property theft must personally ensure restitution.\"",
+                "The jury must retrieve and return the bell. Pay each PC 150 gp on completion. This version: Agnes has city/cottage fixed teleport pads; the guards do not have a flying machine. Agnes and her two bugbear guards are final opponents."
+              ],
+              "id": "103"
+            },
+            {
+              "type": "entries",
+              "name": "Not-Guilty Verdict",
+              "entries": [
+                "Pell: \"The criminal charge is dismissed. Municipal ownership is unaffected. Civil retrieval will proceed.\"",
+                "Agnes offers 150 gp per character if they defend her property against the guards. Her assistants Bram and Odo are separately detained for unlicensed heavy transport. In this reality Agnes has no teleportation; the guards have a huge dirigible to deploy the seizure team.",
+                "If the jury is split, Pell calls a final show of hands and rules by simple majority. The acquittal does not transfer municipal ownership of the bell."
+              ],
+              "id": "104"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Chapter 2: The Department of Municipal Property",
+          "id": "200",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "The Clerk and Form 19-B",
+              "entries": [
+                "Brindle: \"We can authorize unreasonable expenditures. We cannot authorize expenditures that are not itemized.\"",
+                "The party chooses exactly TWO of THREE seals. No check is required; aim for 10–15 minutes.",
+                {
+                  "type": "table",
+                  "caption": "Choose 2 seals",
+                  "colLabels": [
+                    "Seal",
+                    "Immediate effect"
+                  ],
+                  "rows": [
+                    [
+                      "SUPPLY",
+                      "Two Potions of Healing, each restoring 2d4 + 2 HP; Bonus Action to drink or administer using 2024 rules."
+                    ],
+                    [
+                      "PUBLIC WORKS",
+                      "200 feet rope, two climber’s kits, pitons, block-and-tackle, hand winch, municipal rigging diagrams."
+                    ],
+                    [
+                      "CIVIC AUTHORITY",
+                      "One extraordinary written requisition involving municipal property/personnel, limited by actual municipal authority."
+                    ]
+                  ]
+                },
+                "Example requests: inspection of belfry; maintenance labor; hauling cart; meeting with Captain Vale; municipal supplies. Brindle is helpful and strict, not obstructive. Stamp their selections and move on.",
+                "GUILTY: City belfry inspection can disclose the fixed teleport platform. NOT GUILTY: The writ does not automatically override Vale’s separate civil seizure."
+              ],
+              "id": "201"
+            },
+            {
+              "type": "entries",
+              "name": "Form 19-B Handout Text",
+              "entries": [
+                "POST-VERDICT AUTHORIZATION FOR BELL-RELATED ACTIVITIES. The jury is entitled to choose exactly TWO of the following THREE seals: [ ] SUPPLY  [ ] PUBLIC WORKS  [ ] CIVIC AUTHORITY.",
+                "Extraordinary requisition: ____________________. VERDICT: [ ] GUILTY  [ ] NOT GUILTY. JURY FOREPERSON: __________. FILED BY: Clerk Brindle.",
+                "\"The absence of an appropriate form does not excuse the absence of an appropriate form.\""
+              ],
+              "id": "202"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Chapter 3: Mountain Ascent",
+          "id": "300",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "The Abandoned Miners’ Track",
+              "entries": [
+                "The public path is narrow, steep and long neglected. It crosses one sheer cliff, one failing rope bridge, and a goat-occupied switchback. The mountain hazards are not Agnes’s traps."
+              ],
+              "id": "301"
+            },
+            {
+              "type": "entries",
+              "name": "Sheer Cliff — Forty-Foot Traverse",
+              "entries": [
+                "\"The trail simply stops. Across a bare wall of stone, the old path resumes forty feet away. A narrow lip, rusted pitons, and a rope bleached by years of weather are all that remain.\"",
+                "One lead character anchors a dependable line with climber’s kit or DC 13 Strength (Athletics). Once anchored, others traverse without individual checks. Valid spell, tool, and rope plans may avoid the check.",
+                "Failure: slip toward a rocky shelf 20 feet down; DC 12 Dexterity saving throw to catch anchor/rope and dangle. On failed save, land on shelf and take 2d6 bludgeoning. Others can help retrieve them."
+              ],
+              "id": "302"
+            },
+            {
+              "type": "entries",
+              "name": "Failing Rope Bridge — Fifty Feet",
+              "entries": [
+                "\"The suspension bridge sways against the rock. Planks are missing, the support ropes creak, and one end has pulled loose from its stone anchor.\"",
+                "Start a four-round countdown as soon as first PC steps on bridge. At END OF ROUND 4 a main support snaps. Up to two Medium characters can cross simultaneously.",
+                {
+                  "type": "table",
+                  "caption": "Crossing actions",
+                  "colLabels": [
+                    "Action",
+                    "Ruling"
+                  ],
+                  "rows": [
+                    [
+                      "Dash across",
+                      "One lead DC 12 Strength (Athletics) OR Dexterity (Acrobatics) check per wave of up to two PCs; partner may Help. Three waves gets five PCs across in about three rounds."
+                    ],
+                    [
+                      "Careful crossing",
+                      "No check, but normal 30-ft speed requires two rounds to cross 50 ft."
+                    ],
+                    [
+                      "Brace bridge",
+                      "Spend action and succeed DC 13 Athletics or appropriate tools: extend deadline by one round; only once."
+                    ],
+                    [
+                      "Failed wave check",
+                      "Lead loses footing, remains on bridge; DC 12 Dexterity save catches ropes, otherwise drops 20 ft to shelf for 2d6 damage."
+                    ],
+                    [
+                      "Bridge collapses",
+                      "Any PC still crossing makes DC 13 Dexterity save; success catches rope/ledge, failure falls 20 ft onto shelf for 2d6 bludgeoning."
+                    ]
+                  ]
+                },
+                "Teleport, Fly, Spider Climb, spare rope, or other effective approaches work normally. Avoid extra rolls beyond those specified."
+              ],
+              "id": "303"
+            },
+            {
+              "type": "entries",
+              "name": "Three Territorial Giant Goats",
+              "entries": [
+                "\"As you reach a wider switchback, three enormous goats look up from a patch of mineral salt. One stamps a hoof and lowers its horns.\"",
+                "Three {@creature Giant Goat|XMM}; AC 11, HP 19 each, 40-ft speed and 30-ft climb. Ram +5 to hit, 1d6+3 bludgeoning; on 20-ft straight charge add 2d4 and potentially knock Large or smaller Prone. Use the published 2024 creature entry. Total 300 XP.",
+                "One goat retreats after two fall unless cornered. These are ordinary territorial animals unrelated to Agnes. Players may use bait, magic, or other approaches to avoid combat."
+              ],
+              "id": "304"
+            },
+            {
+              "type": "entries",
+              "name": "Approach to the Summit",
+              "entries": [
+                "\"Beyond the final rise sits a crooked cottage, an immaculate flower garden, and the town bell upside down in the yard. Birds splash happily inside it. Someone has planted flowers around its rim.\"",
+                "Bell approx. 2,080 lb and four feet across; a winch, timbers and rollers lie nearby.",
+                "GUILTY version: fixed belfry and cottage pads and labor from two bugbears moved bell. NOT GUILTY: a consumed one-use shrinking charm let Bram and Odo carry the bell up; charm expired at summit and there is NO teleport pad."
+              ],
+              "id": "305"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Chapter 4: The Summit Map",
+          "id": "400",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "DM Tactical Map",
+              "entries": [
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/a-minor-noise-complaint/img/summit-map.png"
+                      },
+                      "imageType": "map",
+                      "title": "Agnes Grist’s Summit — DM Map, 20 × 16 squares",
+                      "width": 1360,
+                      "height": 1088,
+                      "grid": {
+                        "type": "none"
+                      }
+                    }
+                  ]
+                },
+                "{@link Open Summit Map|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/a-minor-noise-complaint/img/summit-map.png}"
+              ],
+              "id": "401"
+            },
+            {
+              "type": "entries",
+              "name": "Battlefield Features",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "One map for both finales: 20 x 16 squares; 5 ft per square",
+                  "colLabels": [
+                    "Map area",
+                    "Rules"
+                  ],
+                  "rows": [
+                    [
+                      "Cottage (columns L–R / rows 2–7)",
+                      "Door AC 15, 18 HP. Walls grant total cover when closed; open window half cover."
+                    ],
+                    [
+                      "Bell near J10",
+                      "Stolen 2,080-pound upside-down bronze bell with water, birds, and surrounding flowers."
+                    ],
+                    [
+                      "Low walls / herb garden",
+                      "Low walls half cover (+2 AC / relevant Dex saves); planted garden difficult terrain."
+                    ],
+                    [
+                      "Stone pad near N12",
+                      "Fixed teleport pad in guilty version; unremarkable stone paving if not guilty."
+                    ],
+                    [
+                      "Eastern edge R–T",
+                      "Drop 15 ft to lower terrace, 1d6 bludgeoning; can climb back."
+                    ],
+                    [
+                      "Southwest trail",
+                      "Player approach for guilty; available defense approach for not guilty."
+                    ],
+                    [
+                      "North/west courtyard",
+                      "Guard landing zone in not-guilty branch."
+                    ]
+                  ]
+                },
+                "Do not create an airship-interior map. The dirigible is only the guard-delivery device; it departs before combat."
+              ],
+              "id": "402"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Chapter 5A: Guilty — Recover the Bell",
+          "id": "500",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Finale Opening",
+              "entries": [
+                "Agnes: \"You brought five armed strangers up my mountain to make more noise. That rather proves my point.\"",
+                "Agnes resists because she is an evil, selfish hag who wants to keep the birdbath. Victory means the bell is recovered; killing the hag is not required."
+              ],
+              "id": "501"
+            },
+            {
+              "type": "entries",
+              "name": "Hostile Roster and Combat Tactics",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Guilty branch — 1,600 encounter XP",
+                  "colLabels": [
+                    "Enemy",
+                    "Stat reference",
+                    "Position / behavior",
+                    "Arcknight #"
+                  ],
+                  "rows": [
+                    [
+                      "Agnes Grist",
+                      "Green Hag CR 3, AC 17, HP 82",
+                      "Starts at cottage, casts or hides and fights if threatened. Invisibility, Disguise Self, Ray of Sickness, Claws.",
+                      "010"
+                    ],
+                    [
+                      "Bram",
+                      "Bugbear Stalker CR 3, AC 15, HP 65",
+                      "Near birdbath. Morningstar Multiattack (reach 10 ft), Quick Grapple and Abduct, isolates PCs.",
+                      "070"
+                    ],
+                    [
+                      "Odo",
+                      "Bugbear Warrior CR 1, AC 14, HP 33",
+                      "Near cottage. One attack/grapple, protects Agnes and bell.",
+                      "069"
+                    ]
+                  ]
+                },
+                "Use full published 2024/2025 monster actions without added legendary actions. Bram and Odo may surrender if Agnes is subdued or flees."
+              ],
+              "id": "502"
+            },
+            {
+              "type": "entries",
+              "name": "Fixed-Point Teleportation and Bell Recovery",
+              "entries": [
+                "Only this branch has teleportation. A 10-foot stone pad outside cottage connects solely to a corresponding city belfry pad. Pressing the stone is one action. Willing creatures and unattended objects wholly on one pad move to the other.",
+                "Winch and rollers: two workers can shift bell onto pad in roughly ten minutes outside initiative. Players can exploit a discovered city pad earlier.",
+                "Agnes may retreat through pad to city if cornered and able to reach it, conceding the bell. Players can also win by bargaining for a genuinely lasting reduction in bell noise.",
+                "Agnes during battle: \"I asked you TWICE not to hit people near the hydrangeas!\""
+              ],
+              "id": "503"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Chapter 5B: Not Guilty — Defend the Hag",
+          "id": "600",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Airship Arrival",
+              "entries": [
+                "Hindenburg-style municipal dirigible approaches the summit, deploys Captain Vale, two sergeants and four guards onto north/west grounds, then leaves. No second map, airborne attacks, boarding or airship combat.",
+                "Agnes: \"That is what I pay you for. I am going to make biscuits.\" She retreats indoors and makes NO attacks, spells, healing, buffs, assistance or bodyguard contribution."
+              ],
+              "id": "601"
+            },
+            {
+              "type": "entries",
+              "name": "Guard Roster and Tactics",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Not-guilty branch — 1,700 encounter XP",
+                  "colLabels": [
+                    "Enemy",
+                    "Stat reference",
+                    "Objective / behavior",
+                    "Arcknight #"
+                  ],
+                  "rows": [
+                    [
+                      "Captain Vale",
+                      "Warrior Veteran CR 3, AC 17, HP 65",
+                      "Reads civil writ, directs team, Parry; can accept credible settlement.",
+                      "044"
+                    ],
+                    [
+                      "Sergeant 1",
+                      "Bandit Captain CR 2, AC 15, HP 52",
+                      "Presses the most disruptive PC, coordinated flank.",
+                      "038"
+                    ],
+                    [
+                      "Sergeant 2",
+                      "Bandit Captain CR 2, AC 15, HP 52",
+                      "Presses defenders from other side, not suicidal.",
+                      "026"
+                    ],
+                    [
+                      "Four Guards",
+                      "Guard CR 1/8, AC 16, HP 11 each",
+                      "Two hold approaches and two form cordon around bell.",
+                      "031–034"
+                    ]
+                  ]
+                },
+                "Vale needs control of summit after PCs retreat, surrender, or are defeated; guard cannot lift 2,080-pound bell during combat. Dirigible returns later with lifting gear. Civil seizure is not an assassination.",
+                "If Vale falls or both sergeants are defeated, remaining troops may withdraw or surrender. Agnes from the kitchen window: \"I CAN HEAR ALL OF THAT, CAPTAIN! SOME OF US HAVE FOOD IN THE OVEN!\""
+              ],
+              "id": "602"
+            },
+            {
+              "type": "entries",
+              "name": "Outcome",
+              "entries": [
+                "If defense succeeds, Agnes pays 150 gp per PC and offers biscuits. Bell stays birdbath unless PCs produce a different legitimate outcome."
+              ],
+              "id": "603"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Appendix A: DM Reference",
+          "id": "700",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Quick Rulings",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Common unexpected actions",
+                  "colLabels": [
+                    "Situation",
+                    "Ruling"
+                  ],
+                  "rows": [
+                    [
+                      "Hung jury",
+                      "Majority verdict after one final show of hands."
+                    ],
+                    [
+                      "Guilty: discover city pad",
+                      "It operates just like cottage pad; can bypass mountain."
+                    ],
+                    [
+                      "Not guilty: reject defense job",
+                      "Agnes cannot compel PCs; Vale proceeds with seizure."
+                    ],
+                    [
+                      "Cliff or bridge bypassed",
+                      "A legal spell/plan works, no replacement obstacle."
+                    ],
+                    [
+                      "Bell damaged deliberately",
+                      "Suggested custom object AC 19, HP 80, damage threshold 10. Destroyed bell is not successful restitution."
+                    ],
+                    [
+                      "Off summit edge",
+                      "15-ft fall, 1d6 damage; return by climb/help."
+                    ],
+                    [
+                      "Guards touch bell",
+                      "Control and cordon matter; they cannot lift it while fighting."
+                    ],
+                    [
+                      "Agnes flees",
+                      "May use existing pad; leaving bell concedes the claim."
+                    ],
+                    [
+                      "NPC leader falls",
+                      "Use stated morale; no replacement boss."
+                    ],
+                    [
+                      "Garden or birds harmed",
+                      "Agnes complains, loudly; no new subsystem."
+                    ]
+                  ]
+                },
+                "Five level-4 PCs encounter budgets: Low 1,250 XP, Moderate 1,875 XP, High 2,500 XP. Goat herd: 300 XP. Guilty finale: 1,600 XP. Not-guilty finale: 1,700 XP.",
+                "Look up Green Hag, Bugbear Stalker, Bugbear Warrior, Giant Goat, Warrior Veteran, Bandit Captain and Guard in official 2024/2025 monster material."
+              ],
+              "id": "701"
+            },
+            {
+              "type": "entries",
+              "name": "At-a-Glance Pacing",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Observed planning targets",
+                  "colLabels": [
+                    "Activity",
+                    "Approx. time"
+                  ],
+                  "rows": [
+                    [
+                      "Trial/verdict",
+                      "20–25 min"
+                    ],
+                    [
+                      "Municipal paperwork",
+                      "8–15 min"
+                    ],
+                    [
+                      "Cliff, bridge, goats",
+                      "25–40 min combined"
+                    ],
+                    [
+                      "Summit choices and preparation",
+                      "15–40 min"
+                    ],
+                    [
+                      "Final battle",
+                      "40–60 min"
+                    ],
+                    [
+                      "Resolution",
+                      "5–10 min"
+                    ]
+                  ]
+                },
+                "A decisive group may finish in about two hours; do not force padding."
+              ],
+              "id": "702"
+            },
+            {
+              "type": "entries",
+              "name": "Verified Arcknight Mini Pull List",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Permanent binder numbering",
+                  "colLabels": [
+                    "Role",
+                    "Mini # / printed figure",
+                    "Location"
+                  ],
+                  "rows": [
+                    [
+                      "Agnes",
+                      "#010 Crone",
+                      "P02 Front top right"
+                    ],
+                    [
+                      "Bram",
+                      "#070 Bugbear brute",
+                      "P09 Back top right"
+                    ],
+                    [
+                      "Odo",
+                      "#069 Half-orc warrior with axe",
+                      "P09 Back top left"
+                    ],
+                    [
+                      "Captain Vale",
+                      "#044 Lavender-armored officer",
+                      "P06 Front bottom right"
+                    ],
+                    [
+                      "Sergeant 1",
+                      "#038 Blue-armored paladin",
+                      "P05 Back top right"
+                    ],
+                    [
+                      "Sergeant 2",
+                      "#026 Blue-armored spear fighter",
+                      "P04 Front top right"
+                    ],
+                    [
+                      "Guards",
+                      "#031 Red-armored fighter, #032 Female sword fighter, #033 Shield-bearing swordsman, #034 Female armored swordswoman",
+                      "P04 Back bottom left/right; P05 Front top left/right"
+                    ],
+                    [
+                      "Three Giant Goats",
+                      "#102 Gray wolf, #105 Dark wolf, #106 Boar (stand-ins on Large 2x2 bases)",
+                      "P13 Back top right; P14 Front top left/right"
+                    ]
+                  ]
+                },
+                "Pull once, sorted: 010 / 026 / 031 / 032 / 033 / 034 / 038 / 044 / 069 / 070 / 102 / 105 / 106."
+              ],
+              "id": "703"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Appendix: Liv's Drink Table",
+          "entries": [
+            "Roll 1d100 when the DM calls for an unusual magical-drink effect. Unless the drink specifies another duration, the result lasts 10 minutes; a one-off event ends immediately. A new roll replaces the current result.",
+            "These are temporary magical gags, not changes to game statistics, size category, movement, senses, spellcasting, equipment, conditions, damage, hit points or actual possessions. No permanent creatures or objects are created. The drink itself may have separate rules. If an effect does not fit a creature, swap in a suitable feature or reroll.",
+            "Examples: Nightmare Fuel (fey-magic wine) and Salvagers Special (a magical tavern drink). Adapt the manifestation's flavor to the drink. The table does not determine when a given drink calls for a roll.",
+            {
+              "type": "entries",
+              "name": "Roll the table",
+              "entries": [
+                "{@table Liv's Drink Table|AMNCHall2026}",
+                {
+                  "caption": "Liv's Drink Table",
+                  "colLabels": [
+                    "d100",
+                    "Effect"
+                  ],
+                  "colStyles": [
+                    "col-2 text-center",
+                    "col-10"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "A leprechaun appears, punches you in the face, yells “That's for last time!” and disappears. The punch leaves no injury."
+                    ],
+                    [
+                      "2",
+                      "You look and move like a painted wooden marionette, complete with invisible strings. You retain complete control of your actions."
+                    ],
+                    [
+                      "3",
+                      "You speak in the voice of an extremely confident beaver. Your words remain perfectly intelligible."
+                    ],
+                    [
+                      "4",
+                      "Your entire body glows a lurid purple. The glow provides no usable illumination."
+                    ],
+                    [
+                      "5",
+                      "Two enormous balloon-animal horns sprout from your head and wobble indignantly."
+                    ],
+                    [
+                      "6",
+                      "Your head looks like a giant ham with your normal facial features."
+                    ],
+                    [
+                      "7",
+                      "A tiny illusory announcer introduces you by an increasingly inaccurate professional wrestling title whenever you enter a room."
+                    ],
+                    [
+                      "8",
+                      "Your eyebrows crawl about your forehead like two quarrelling caterpillars."
+                    ],
+                    [
+                      "9",
+                      "All your clothing looks as though it has been stitched together from raw sausages."
+                    ],
+                    [
+                      "10",
+                      "Your footsteps are accompanied by the sound of a distant, very determined marching band."
+                    ],
+                    [
+                      "11",
+                      "Your ears unfold into two enormous paper fans and periodically applaud."
+                    ],
+                    [
+                      "12",
+                      "You look like a three-foot-tall pink poodle with a spectacularly stern expression. Your actual size and abilities remain unchanged."
+                    ],
+                    [
+                      "13",
+                      "Every time you speak, a miniature version of your head appears beside your mouth and delivers the last word."
+                    ],
+                    [
+                      "14",
+                      "Your shadow develops a dance routine and performs it whenever you stand still."
+                    ],
+                    [
+                      "15",
+                      "The next frog you see clears its throat and insists that kissing it will restore a royal inheritance. Whether or not you oblige, it is still a frog."
+                    ],
+                    [
+                      "16",
+                      "Your voice sounds exactly like someone doing an appallingly bad impression of you."
+                    ],
+                    [
+                      "17",
+                      "You appear to have six additional arms, each making a different rude or dismissive gesture."
+                    ],
+                    [
+                      "18",
+                      "You develop a long, magnificent moustache that twists itself into particular shapes to express its opinions."
+                    ],
+                    [
+                      "19",
+                      "You resemble a chalk drawing that has escaped from a slate; your outline occasionally gets erased and redrawn."
+                    ],
+                    [
+                      "20",
+                      "Your teeth appear to orbit your head like a collection of tiny moons."
+                    ],
+                    [
+                      "21",
+                      "Every bite of food tastes like horribly overcooked, unseasoned chicken, even the drink you are washing it down with."
+                    ],
+                    [
+                      "22",
+                      "Your head resembles a floating balloon, bobbing just above your shoulders on a string."
+                    ],
+                    [
+                      "23",
+                      "Every time you blink, your facial features arrange themselves in a slightly different order."
+                    ],
+                    [
+                      "24",
+                      "An unseen voice announces “Incorrect!” immediately after you finish a sentence."
+                    ],
+                    [
+                      "25",
+                      "Your shoes appear to be giant rubber ducks, which squeak quietly with every step."
+                    ],
+                    [
+                      "26",
+                      "Everything you wear looks like it was knitted by a loving but catastrophically inept grandmother."
+                    ],
+                    [
+                      "27",
+                      "Your body appears to be inside an enormous fishbowl, with one bored goldfish swimming beside your head."
+                    ],
+                    [
+                      "28",
+                      "You look like a muscular pigeon in an absurdly elaborate suit of armour."
+                    ],
+                    [
+                      "29",
+                      "To you, every cat's meow sounds like a ferocious battle cry, and every dog's bark sounds like a magnificent operatic solo."
+                    ],
+                    [
+                      "30",
+                      "Whenever you open your mouth, a harmless puff of illusory confetti bursts out."
+                    ],
+                    [
+                      "31",
+                      "Your hands appear to be little wooden crocodile heads that occasionally snap at one another."
+                    ],
+                    [
+                      "32",
+                      "You look like a perfectly round version of yourself, with tiny apparent legs scurrying underneath."
+                    ],
+                    [
+                      "33",
+                      "An illusory frog wearing a judge's wig appears and solemnly bangs a gavel every time you disagree with someone."
+                    ],
+                    [
+                      "34",
+                      "Every time you turn around, a brief theatrical curtain appears and opens again."
+                    ],
+                    [
+                      "35",
+                      "Your eyebrows sprout a perfectly trimmed hedge. When someone compliments you, tiny topiary animals appear in it."
+                    ],
+                    [
+                      "36",
+                      "Your reflection insists on looking incredibly glamorous, regardless of your actual appearance."
+                    ],
+                    [
+                      "37",
+                      "Your hair, fur or head sprouts a little row of miniature flags, all inexplicably celebrating your birthday."
+                    ],
+                    [
+                      "38",
+                      "An illusory goose follows you, glaring at anyone who looks as if they might have bread."
+                    ],
+                    [
+                      "39",
+                      "Your voice is accompanied by a tiny choir singing a different note beneath each sentence."
+                    ],
+                    [
+                      "40",
+                      "Your face becomes a crudely painted portrait of itself, complete with visible brushstrokes."
+                    ],
+                    [
+                      "41",
+                      "Your head appears to vanish, leaving your neck and clothes perfectly visible. Everyone can still hear and understand you."
+                    ],
+                    [
+                      "42",
+                      "An illusory cat sits on your shoulder and continuously moves its mouth in apparent imitation of your speech."
+                    ],
+                    [
+                      "43",
+                      "Your clothing looks as though it is underwater, with imaginary seaweed drifting around your waist."
+                    ],
+                    [
+                      "44",
+                      "Your entire body appears upside down while you continue to move normally."
+                    ],
+                    [
+                      "45",
+                      "Your head appears the size of a grape, but your voice remains unchanged."
+                    ],
+                    [
+                      "46",
+                      "For no apparent reason, a banner unfurls above you declaring you the winner of the annual turnip contest."
+                    ],
+                    [
+                      "47",
+                      "Your face has the look of a badly inflated rubber mask. It squeaks whenever you make an expression."
+                    ],
+                    [
+                      "48",
+                      "Every time you sneeze, an illusory egg pops into existence, screams once, and vanishes."
+                    ],
+                    [
+                      "49",
+                      "An invisible tuba accompanies your every attempt at a dramatic entrance."
+                    ],
+                    [
+                      "50",
+                      "You seem to have a wobbling tower of tiny hats on your head, each wearing an even smaller hat."
+                    ],
+                    [
+                      "51",
+                      "A miniature chef appears on your shoulder, tastes your drink, recoils theatrically and writes a furious review."
+                    ],
+                    [
+                      "52",
+                      "You are seized by the conviction that ornamental bushes are the true local currency. You can still recognize and spend actual money."
+                    ],
+                    [
+                      "53",
+                      "You appear to be made of transparent jelly containing an entirely inaccurate cartoon skeleton."
+                    ],
+                    [
+                      "54",
+                      "A tiny illusory musician follows you and plays a sad tune every time you stop talking."
+                    ],
+                    [
+                      "55",
+                      "An illusory naturalist appears and narrates your ordinary movements as though observing a very strange animal in the wild."
+                    ],
+                    [
+                      "56",
+                      "An illusory pair of spectacles on your face keeps sliding down another illusory nose beneath it."
+                    ],
+                    [
+                      "57",
+                      "You look as though you are riding an invisible horse; imaginary coconut shells clop in the background."
+                    ],
+                    [
+                      "58",
+                      "Your fingers resemble ten miniature versions of your own face, each making a disapproving expression."
+                    ],
+                    [
+                      "59",
+                      "You grow two magnificent chicken wings made entirely of illusory cardboard."
+                    ],
+                    [
+                      "60",
+                      "An illusory paper crown appears and changes its inscription to a new, increasingly petty title every minute."
+                    ],
+                    [
+                      "61",
+                      "Your head seems to rotate gently like a weather vane, though you still look and see wherever you intend."
+                    ],
+                    [
+                      "62",
+                      "Your clothes appear to be a giant collection of loose tea bags, each labelled with your name."
+                    ],
+                    [
+                      "63",
+                      "A tiny mushroom with a monocle pops up beside your drink and asks absurd questions about the nature of existence."
+                    ],
+                    [
+                      "64",
+                      "Every time you laugh, a disembodied crowd gives a polite round of applause."
+                    ],
+                    [
+                      "65",
+                      "A tiny illusory door on your forehead opens and shuts; an irritated face peeks out and demands quiet."
+                    ],
+                    [
+                      "66",
+                      "A pet, familiar or nearby mundane object seems to be a celebrated philosopher. Its imaginary wisdom is just baffling nonsense."
+                    ],
+                    [
+                      "67",
+                      "Your tail, or an illusory substitute if you have none, wears a bow tie and conducts nearby conversation like an orchestra."
+                    ],
+                    [
+                      "68",
+                      "Your body appears covered in hundreds of googly eyes, all facing in different directions."
+                    ],
+                    [
+                      "69",
+                      "You are followed by an illusory applause sign that lights up at utterly inappropriate moments."
+                    ],
+                    [
+                      "70",
+                      "A pair of decorative horns detaches from your head and flutters around it like territorial gulls."
+                    ],
+                    [
+                      "71",
+                      "Your torso resembles a wooden barrel with your head awkwardly sticking out of the lid."
+                    ],
+                    [
+                      "72",
+                      "A tiny illusory horse gallops around your feet, periodically stopping to demand a toll."
+                    ],
+                    [
+                      "73",
+                      "Whenever you prepare for an especially heroic action, an illusory transformation sequence surrounds you with ribbons and sparkles and changes your apparent outfit."
+                    ],
+                    [
+                      "74",
+                      "Every time you raise your hand, an illusory puppet gestures a split second later, as if struggling to keep up."
+                    ],
+                    [
+                      "75",
+                      "A small cloud shaped like your face hovers above your head and mimics every expression with a much worse attitude."
+                    ],
+                    [
+                      "76",
+                      "Your clothes seem to be enormous playing cards held together by tiny clothes pegs."
+                    ],
+                    [
+                      "77",
+                      "An illusory skeleton wearing a bowler hat accompanies you and deeply regrets every decision you make."
+                    ],
+                    [
+                      "78",
+                      "When you hiccup, little illusory bubbles in the shape of lemons burst with the sound of a tiny service bell."
+                    ],
+                    [
+                      "79",
+                      "Your eyes grow enormous and cartoonishly expressive, complete with exaggerated blinking."
+                    ],
+                    [
+                      "80",
+                      "An illusory tiny oracle rolls out a scroll containing an absurdly precise prediction about your next sneeze, then runs away."
+                    ],
+                    [
+                      "81",
+                      "You resemble a gigantic walking birthday cake with candles that cannot burn anything."
+                    ],
+                    [
+                      "82",
+                      "A pair of invisible drummers produces a faint roll whenever you pause for emphasis, even when nothing important is happening."
+                    ],
+                    [
+                      "83",
+                      "Your voice becomes that of a gruff pirate accompanied by a second voice that keeps correcting your nautical terminology."
+                    ],
+                    [
+                      "84",
+                      "You appear to be wearing a large furry animal costume whose head is looking the wrong way."
+                    ],
+                    [
+                      "85",
+                      "Your silhouette resembles a scarecrow; imaginary crows periodically land in impossible positions around you."
+                    ],
+                    [
+                      "86",
+                      "Your speech is followed by a delayed echo that solemnly corrects your grammar, whether or not it needs correcting."
+                    ],
+                    [
+                      "87",
+                      "Every step causes a little illusory gravestone to rise behind you, depicting the death of your previous dignity."
+                    ],
+                    [
+                      "88",
+                      "You develop an impossibly tall hairstyle with a tiny illusory adventurer climbing up the side."
+                    ],
+                    [
+                      "89",
+                      "Your body appears made of living embroidery, with tiny stitches rearranging themselves whenever you change expression."
+                    ],
+                    [
+                      "90",
+                      "Your face appears on every nearby mug for a moment whenever someone raises a toast."
+                    ],
+                    [
+                      "91",
+                      "For some reason doors now strike you as a deeply suspicious invention. You can open them normally, but your reflection looks astonished each time."
+                    ],
+                    [
+                      "92",
+                      "You become an animated painting of yourself whose background refuses to match the room."
+                    ],
+                    [
+                      "93",
+                      "All your gestures seem to be performed in absurd slow motion, while your actual movements and actions occur at their normal speed."
+                    ],
+                    [
+                      "94",
+                      "Every time you draw a weapon, tool or other implement, a voice from it cries “NOT AGAIN!”"
+                    ],
+                    [
+                      "95",
+                      "An enormous illusory crab claw rises out of your glass and solemnly shakes your hand before retreating."
+                    ],
+                    [
+                      "96",
+                      "You appear to be a towering, elaborately crowned roast chicken, but your actual form and abilities are unchanged."
+                    ],
+                    [
+                      "97",
+                      "Three miniature copies of you appear and hold a frantic committee meeting about the wisdom of your decision to drink."
+                    ],
+                    [
+                      "98",
+                      "A tiny fey solicitor appears, waves a ludicrously long contract, declares your dignity forfeit and leaves you a vanishing receipt."
+                    ],
+                    [
+                      "99",
+                      "An illusory parade of tiny versions of your companions reenacts your entrance into the tavern, with scandalously exaggerated impressions."
+                    ],
+                    [
+                      "100",
+                      "An elaborate illusory door opens overhead. A formidable fey or fiendish grandmother leans out, takes you gently by the ear and tells mortifying childhood stories until the illusion disappears."
+                    ]
+                  ],
+                  "type": "table"
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Reference",
+              "entries": [
+                "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
+              ]
+            },
+            "{@adventure Go to the tavern brawl|AMNC-HALL-1|9}"
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Appendix: The Tavern Brawl",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "When to use",
+              "entries": [
+                "Drop this scene into any tavern, cantina, saloon or mess hall when players choose to get involved in a brewing dispute or start a fight. No fight is required. Adapt the people involved to the establishment; do not replace its established NPCs or set a plot-critical clue behind the brawl."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Opening",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A chair scrapes back. A broad-shouldered patron puts both palms on a table, staring at the person opposite.",
+                    "“That's the last time you call me a cheat.”",
+                    "The other patron rises, knocking their mug over. A third patron puts an arm between them. Behind the counter, the proprietor barks, “Take it outside, both of you.”",
+                    "If a player is already the cause of the trouble, skip the accusation and start with the proprietor's warning and the aggrieved patron's response. Ask what the players do."
+                  ]
+                },
+                null
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Before the first punch",
+              "entries": [
+                "The dispute is over a gambling debt or an insult. Either party will accept an apology, repayment, a clear explanation, or the chance to walk away without losing face. If the characters suggest a credible peaceful solution, take it. If the outcome is uncertain, one DC 12 Charisma (Persuasion or Intimidation) check settles it on success. On failure the argument continues; the patrons still let the crew leave. Roll Initiative only once someone actually attacks or tries to seize another creature by force."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Encounter at a glance",
+              "entries": [
+                "For four or five level 3–5 PCs, use three Tavern Brawlers and one Tavern Bruiser. For levels 1–2, start with two Brawlers and no Bruiser. For six or more PCs, add one Brawler. Higher-level characters are allowed to end an ordinary bar fight quickly; use local toughs or guards from the adventure only when the fiction warrants it, rather than inflating every patron's HP.",
+                "Pull three ordinary humanoid minis, one burly humanoid mini and one bartender/owner marker; bring a couple of spare patron tokens. Civilians are not opponents.",
+                "Roll one shared initiative for the Brawlers (+1) and one for the Bruiser (+2); PCs roll normally. The proprietor and fleeing patrons do not need their own turns."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Tactics and escalation",
+              "entries": [
+                "The aggressor swings at the target of the dispute. Other brawlers intervene or defend themselves against whoever attacks them; do not automatically make every patron hostile to the whole party. They prefer punches, grabs and shoves; they knock down furniture as they move. The Bruiser guards companions, tries to move opponents toward the exit, and calls it quits when reduced to half HP (11). A Brawler backs off at half HP (5 or fewer) unless cornered. No one attacks an unconscious creature.",
+                "At the end of round 1 the proprietor shouts for everyone to stop; by round 2 noncombatants have cleared to the walls or exits. If it continues after round 3, the proprietor calls for local help. Use the area's established law enforcement if appropriate; otherwise the proprietor locks up and orders the troublemakers out once safe. No extra stat blocks enter automatically.",
+                "If the PCs introduce blades, destructive magic, or deadly force, describe the room recoiling and patrons seeking safety. Opponents retreat rather than fight to the death unless their specific motives justify it. The proprietor may report the incident afterward."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Interactive terrain",
+              "entries": [
+                "Use the local tavern map where one exists. For a blank grid, use the 14 × 10 reference: each square is 5 feet. West entrance A5–A6; east service exit N8–N9. Bar counter C2–L2; behind-bar lane C1–L1. Four 2 × 2 tables D4–E5, H4–I5, D8–E9 and H8–I9. Leave F–G as a clear north–south aisle. The bartender begins G1, the instigator D3, their rival D6, the third patron H6, and Bruiser J5 if used. Place PCs where they were actually sitting or standing.",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/appendices/tavern_brawl_floor_plan.png"
+                  },
+                  "title": "Tavern Brawl — DM Floor Plan",
+                  "width": 1440,
+                  "height": 1150,
+                  "maxWidth": 650
+                },
+                "Overturned table: a creature adjacent to a table may use its action to tip it toward an empty adjacent square. It grants half cover when intervening; its square is difficult terrain. No extra damage.",
+                "Chair, tankard or serving tray: use the normal improvised-weapon rules. If the object is not weapon-equivalent, no proficiency unless a feature grants it; 1d4 damage plus appropriate ability modifier. A thrown improvised weapon has 20/60-foot range. The NPCs use the attacks in their own stat blocks instead of changing their damage case by case.",
+                "Spilled ale: mark one 5-foot square where a substantial spill occurs. A creature crossing it can slow down and treat it as difficult terrain; if it chooses to move through at normal speed, DC 10 Dexterity saving throw or fall Prone. This is an optional encounter hazard.",
+                "Counter: 5 feet of movement plus 5 extra feet to clamber across; no check for an unobstructed counter. The side door remains a clear route out."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Opponents and quick rules",
+              "entries": [
+                "{@creature Tavern Brawler|AMNCHall2026} — AC 12; HP 11; Initiative +1; Speed 30 ft. Bar-room punch +4, 1d4+2 bludgeoning; Grab/Shove DC 12 Strength or Dexterity (target chooses).",
+                "{@creature Tavern Bruiser|AMNCHall2026} — AC 13; HP 22; Initiative +2; Speed 30 ft. Heavy swing +5, 1d6+3 bludgeoning; Grab/Shove DC 13 Strength or Dexterity (target chooses).",
+                "Knocking someone out (2024 rules): a melee attack that would drop a creature to 0 HP can instead leave it at 1 HP and Unconscious, starting a Short Rest. It wakes if it regains HP or another creature uses an action and succeeds on a DC 10 Wisdom (Medicine) check to administer first aid. Do not apply this option to purely ranged damage.",
+                "A grappled creature can use its action to attempt Strength (Athletics) or Dexterity (Acrobatics) against the listed escape DC. The normal grapple/shove size and free-hand restrictions apply."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Ending the scene",
+              "entries": [
+                "The brawl ends when the aggressors surrender, separate, withdraw, or are knocked out; it can end immediately if the players talk it down. Allow reasonable apologies and payment for actual damage to restore the proprietor's goodwill. For minor broken mugs and a chair, a few gold pieces total is usually sufficient; assess more only for actual destruction.",
+                "No automatic arrest, reward, or plot clue. Use the local consequences already established in the adventure. A willing character can exit through either door as normal. If it suits the fiction, a patron can offer information, a new friendship, or a grudge after the dust settles."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Optional tie-in: Liv's Drink Table",
+              "entries": [
+                "If a magically unstable drink was already ordered, roll on {@table Liv's Drink Table|AMNCHall2026} when its effect triggers. The result is cosmetic and doesn't replace or complicate the brawl's combat rules."
+              ]
+            },
+            "{@adventure Go to Liv's Drink Table|AMNC-HALL-1|8}"
+          ]
+        }
+      ]
+    }
+  ],
+  "table": [
+    {
+      "name": "Liv's Drink Table",
+      "source": "AMNCHall2026",
+      "type": "table",
+      "caption": "Liv's Drink Table",
+      "colLabels": [
+        "d100",
+        "Effect"
+      ],
+      "colStyles": [
+        "col-2 text-center",
+        "col-10"
+      ],
+      "intro": [
+        "Roll 1d100 when the DM calls for an unusual magical-drink effect. Unless the drink specifies another duration, the result lasts 10 minutes; a one-off event ends immediately. A new roll replaces the current result.",
+        "These are temporary magical gags, not changes to game statistics, size category, movement, senses, spellcasting, equipment, conditions, damage, hit points or actual possessions. No permanent creatures or objects are created. The drink itself may have separate rules. If an effect does not fit a creature, swap in a suitable feature or reroll.",
+        "Examples: Nightmare Fuel (fey-magic wine) and Salvagers Special (a magical tavern drink). Adapt the manifestation's flavor to the drink. The table does not determine when a given drink calls for a roll."
+      ],
+      "rows": [
+        [
+          "1",
+          "A leprechaun appears, punches you in the face, yells “That's for last time!” and disappears. The punch leaves no injury."
+        ],
+        [
+          "2",
+          "You look and move like a painted wooden marionette, complete with invisible strings. You retain complete control of your actions."
+        ],
+        [
+          "3",
+          "You speak in the voice of an extremely confident beaver. Your words remain perfectly intelligible."
+        ],
+        [
+          "4",
+          "Your entire body glows a lurid purple. The glow provides no usable illumination."
+        ],
+        [
+          "5",
+          "Two enormous balloon-animal horns sprout from your head and wobble indignantly."
+        ],
+        [
+          "6",
+          "Your head looks like a giant ham with your normal facial features."
+        ],
+        [
+          "7",
+          "A tiny illusory announcer introduces you by an increasingly inaccurate professional wrestling title whenever you enter a room."
+        ],
+        [
+          "8",
+          "Your eyebrows crawl about your forehead like two quarrelling caterpillars."
+        ],
+        [
+          "9",
+          "All your clothing looks as though it has been stitched together from raw sausages."
+        ],
+        [
+          "10",
+          "Your footsteps are accompanied by the sound of a distant, very determined marching band."
+        ],
+        [
+          "11",
+          "Your ears unfold into two enormous paper fans and periodically applaud."
+        ],
+        [
+          "12",
+          "You look like a three-foot-tall pink poodle with a spectacularly stern expression. Your actual size and abilities remain unchanged."
+        ],
+        [
+          "13",
+          "Every time you speak, a miniature version of your head appears beside your mouth and delivers the last word."
+        ],
+        [
+          "14",
+          "Your shadow develops a dance routine and performs it whenever you stand still."
+        ],
+        [
+          "15",
+          "The next frog you see clears its throat and insists that kissing it will restore a royal inheritance. Whether or not you oblige, it is still a frog."
+        ],
+        [
+          "16",
+          "Your voice sounds exactly like someone doing an appallingly bad impression of you."
+        ],
+        [
+          "17",
+          "You appear to have six additional arms, each making a different rude or dismissive gesture."
+        ],
+        [
+          "18",
+          "You develop a long, magnificent moustache that twists itself into particular shapes to express its opinions."
+        ],
+        [
+          "19",
+          "You resemble a chalk drawing that has escaped from a slate; your outline occasionally gets erased and redrawn."
+        ],
+        [
+          "20",
+          "Your teeth appear to orbit your head like a collection of tiny moons."
+        ],
+        [
+          "21",
+          "Every bite of food tastes like horribly overcooked, unseasoned chicken, even the drink you are washing it down with."
+        ],
+        [
+          "22",
+          "Your head resembles a floating balloon, bobbing just above your shoulders on a string."
+        ],
+        [
+          "23",
+          "Every time you blink, your facial features arrange themselves in a slightly different order."
+        ],
+        [
+          "24",
+          "An unseen voice announces “Incorrect!” immediately after you finish a sentence."
+        ],
+        [
+          "25",
+          "Your shoes appear to be giant rubber ducks, which squeak quietly with every step."
+        ],
+        [
+          "26",
+          "Everything you wear looks like it was knitted by a loving but catastrophically inept grandmother."
+        ],
+        [
+          "27",
+          "Your body appears to be inside an enormous fishbowl, with one bored goldfish swimming beside your head."
+        ],
+        [
+          "28",
+          "You look like a muscular pigeon in an absurdly elaborate suit of armour."
+        ],
+        [
+          "29",
+          "To you, every cat's meow sounds like a ferocious battle cry, and every dog's bark sounds like a magnificent operatic solo."
+        ],
+        [
+          "30",
+          "Whenever you open your mouth, a harmless puff of illusory confetti bursts out."
+        ],
+        [
+          "31",
+          "Your hands appear to be little wooden crocodile heads that occasionally snap at one another."
+        ],
+        [
+          "32",
+          "You look like a perfectly round version of yourself, with tiny apparent legs scurrying underneath."
+        ],
+        [
+          "33",
+          "An illusory frog wearing a judge's wig appears and solemnly bangs a gavel every time you disagree with someone."
+        ],
+        [
+          "34",
+          "Every time you turn around, a brief theatrical curtain appears and opens again."
+        ],
+        [
+          "35",
+          "Your eyebrows sprout a perfectly trimmed hedge. When someone compliments you, tiny topiary animals appear in it."
+        ],
+        [
+          "36",
+          "Your reflection insists on looking incredibly glamorous, regardless of your actual appearance."
+        ],
+        [
+          "37",
+          "Your hair, fur or head sprouts a little row of miniature flags, all inexplicably celebrating your birthday."
+        ],
+        [
+          "38",
+          "An illusory goose follows you, glaring at anyone who looks as if they might have bread."
+        ],
+        [
+          "39",
+          "Your voice is accompanied by a tiny choir singing a different note beneath each sentence."
+        ],
+        [
+          "40",
+          "Your face becomes a crudely painted portrait of itself, complete with visible brushstrokes."
+        ],
+        [
+          "41",
+          "Your head appears to vanish, leaving your neck and clothes perfectly visible. Everyone can still hear and understand you."
+        ],
+        [
+          "42",
+          "An illusory cat sits on your shoulder and continuously moves its mouth in apparent imitation of your speech."
+        ],
+        [
+          "43",
+          "Your clothing looks as though it is underwater, with imaginary seaweed drifting around your waist."
+        ],
+        [
+          "44",
+          "Your entire body appears upside down while you continue to move normally."
+        ],
+        [
+          "45",
+          "Your head appears the size of a grape, but your voice remains unchanged."
+        ],
+        [
+          "46",
+          "For no apparent reason, a banner unfurls above you declaring you the winner of the annual turnip contest."
+        ],
+        [
+          "47",
+          "Your face has the look of a badly inflated rubber mask. It squeaks whenever you make an expression."
+        ],
+        [
+          "48",
+          "Every time you sneeze, an illusory egg pops into existence, screams once, and vanishes."
+        ],
+        [
+          "49",
+          "An invisible tuba accompanies your every attempt at a dramatic entrance."
+        ],
+        [
+          "50",
+          "You seem to have a wobbling tower of tiny hats on your head, each wearing an even smaller hat."
+        ],
+        [
+          "51",
+          "A miniature chef appears on your shoulder, tastes your drink, recoils theatrically and writes a furious review."
+        ],
+        [
+          "52",
+          "You are seized by the conviction that ornamental bushes are the true local currency. You can still recognize and spend actual money."
+        ],
+        [
+          "53",
+          "You appear to be made of transparent jelly containing an entirely inaccurate cartoon skeleton."
+        ],
+        [
+          "54",
+          "A tiny illusory musician follows you and plays a sad tune every time you stop talking."
+        ],
+        [
+          "55",
+          "An illusory naturalist appears and narrates your ordinary movements as though observing a very strange animal in the wild."
+        ],
+        [
+          "56",
+          "An illusory pair of spectacles on your face keeps sliding down another illusory nose beneath it."
+        ],
+        [
+          "57",
+          "You look as though you are riding an invisible horse; imaginary coconut shells clop in the background."
+        ],
+        [
+          "58",
+          "Your fingers resemble ten miniature versions of your own face, each making a disapproving expression."
+        ],
+        [
+          "59",
+          "You grow two magnificent chicken wings made entirely of illusory cardboard."
+        ],
+        [
+          "60",
+          "An illusory paper crown appears and changes its inscription to a new, increasingly petty title every minute."
+        ],
+        [
+          "61",
+          "Your head seems to rotate gently like a weather vane, though you still look and see wherever you intend."
+        ],
+        [
+          "62",
+          "Your clothes appear to be a giant collection of loose tea bags, each labelled with your name."
+        ],
+        [
+          "63",
+          "A tiny mushroom with a monocle pops up beside your drink and asks absurd questions about the nature of existence."
+        ],
+        [
+          "64",
+          "Every time you laugh, a disembodied crowd gives a polite round of applause."
+        ],
+        [
+          "65",
+          "A tiny illusory door on your forehead opens and shuts; an irritated face peeks out and demands quiet."
+        ],
+        [
+          "66",
+          "A pet, familiar or nearby mundane object seems to be a celebrated philosopher. Its imaginary wisdom is just baffling nonsense."
+        ],
+        [
+          "67",
+          "Your tail, or an illusory substitute if you have none, wears a bow tie and conducts nearby conversation like an orchestra."
+        ],
+        [
+          "68",
+          "Your body appears covered in hundreds of googly eyes, all facing in different directions."
+        ],
+        [
+          "69",
+          "You are followed by an illusory applause sign that lights up at utterly inappropriate moments."
+        ],
+        [
+          "70",
+          "A pair of decorative horns detaches from your head and flutters around it like territorial gulls."
+        ],
+        [
+          "71",
+          "Your torso resembles a wooden barrel with your head awkwardly sticking out of the lid."
+        ],
+        [
+          "72",
+          "A tiny illusory horse gallops around your feet, periodically stopping to demand a toll."
+        ],
+        [
+          "73",
+          "Whenever you prepare for an especially heroic action, an illusory transformation sequence surrounds you with ribbons and sparkles and changes your apparent outfit."
+        ],
+        [
+          "74",
+          "Every time you raise your hand, an illusory puppet gestures a split second later, as if struggling to keep up."
+        ],
+        [
+          "75",
+          "A small cloud shaped like your face hovers above your head and mimics every expression with a much worse attitude."
+        ],
+        [
+          "76",
+          "Your clothes seem to be enormous playing cards held together by tiny clothes pegs."
+        ],
+        [
+          "77",
+          "An illusory skeleton wearing a bowler hat accompanies you and deeply regrets every decision you make."
+        ],
+        [
+          "78",
+          "When you hiccup, little illusory bubbles in the shape of lemons burst with the sound of a tiny service bell."
+        ],
+        [
+          "79",
+          "Your eyes grow enormous and cartoonishly expressive, complete with exaggerated blinking."
+        ],
+        [
+          "80",
+          "An illusory tiny oracle rolls out a scroll containing an absurdly precise prediction about your next sneeze, then runs away."
+        ],
+        [
+          "81",
+          "You resemble a gigantic walking birthday cake with candles that cannot burn anything."
+        ],
+        [
+          "82",
+          "A pair of invisible drummers produces a faint roll whenever you pause for emphasis, even when nothing important is happening."
+        ],
+        [
+          "83",
+          "Your voice becomes that of a gruff pirate accompanied by a second voice that keeps correcting your nautical terminology."
+        ],
+        [
+          "84",
+          "You appear to be wearing a large furry animal costume whose head is looking the wrong way."
+        ],
+        [
+          "85",
+          "Your silhouette resembles a scarecrow; imaginary crows periodically land in impossible positions around you."
+        ],
+        [
+          "86",
+          "Your speech is followed by a delayed echo that solemnly corrects your grammar, whether or not it needs correcting."
+        ],
+        [
+          "87",
+          "Every step causes a little illusory gravestone to rise behind you, depicting the death of your previous dignity."
+        ],
+        [
+          "88",
+          "You develop an impossibly tall hairstyle with a tiny illusory adventurer climbing up the side."
+        ],
+        [
+          "89",
+          "Your body appears made of living embroidery, with tiny stitches rearranging themselves whenever you change expression."
+        ],
+        [
+          "90",
+          "Your face appears on every nearby mug for a moment whenever someone raises a toast."
+        ],
+        [
+          "91",
+          "For some reason doors now strike you as a deeply suspicious invention. You can open them normally, but your reflection looks astonished each time."
+        ],
+        [
+          "92",
+          "You become an animated painting of yourself whose background refuses to match the room."
+        ],
+        [
+          "93",
+          "All your gestures seem to be performed in absurd slow motion, while your actual movements and actions occur at their normal speed."
+        ],
+        [
+          "94",
+          "Every time you draw a weapon, tool or other implement, a voice from it cries “NOT AGAIN!”"
+        ],
+        [
+          "95",
+          "An enormous illusory crab claw rises out of your glass and solemnly shakes your hand before retreating."
+        ],
+        [
+          "96",
+          "You appear to be a towering, elaborately crowned roast chicken, but your actual form and abilities are unchanged."
+        ],
+        [
+          "97",
+          "Three miniature copies of you appear and hold a frantic committee meeting about the wisdom of your decision to drink."
+        ],
+        [
+          "98",
+          "A tiny fey solicitor appears, waves a ludicrously long contract, declares your dignity forfeit and leaves you a vanishing receipt."
+        ],
+        [
+          "99",
+          "An illusory parade of tiny versions of your companions reenacts your entrance into the tavern, with scandalously exaggerated impressions."
+        ],
+        [
+          "100",
+          "An elaborate illusory door opens overhead. A formidable fey or fiendish grandmother leans out, takes you gently by the ear and tells mortifying childhood stories until the illusion disappears."
+        ]
+      ],
+      "outro": [
+        "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
+      ]
+    }
+  ],
+  "monster": [
+    {
+      "name": "Tavern Brawler",
+      "source": "AMNCHall2026",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "U"
+      ],
+      "ac": [
+        {
+          "ac": 12,
+          "from": [
+            "{@item Leather Armor|XPHB}"
+          ]
+        }
+      ],
+      "hp": {
+        "average": 11,
+        "formula": "2d8 + 2"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 14,
+      "dex": 12,
+      "con": 12,
+      "int": 10,
+      "wis": 10,
+      "cha": 10,
+      "passive": 10,
+      "languages": [
+        "Common"
+      ],
+      "cr": "1/8",
+      "action": [
+        {
+          "name": "Bar-room Punch",
+          "entries": [
+            "{@atk mw} {@hit 4} to hit, reach 5 feet, one target. {@h}4 ({@damage 1d4 + 2}) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Grab or Shove",
+          "entries": [
+            "One creature within 5 feet that is no more than one size larger must succeed on a {@dc 12} Strength or Dexterity saving throw (target's choice) or be {@condition Grappled} (escape DC 12; one free hand required), pushed 5 feet away, or knocked {@condition Prone}, as the brawler chooses."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tavern Bruiser",
+      "source": "AMNCHall2026",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "U"
+      ],
+      "ac": [
+        {
+          "ac": 13,
+          "from": [
+            "{@item Leather Armor|XPHB}"
+          ]
+        }
+      ],
+      "hp": {
+        "average": 22,
+        "formula": "4d8 + 4"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 16,
+      "dex": 14,
+      "con": 12,
+      "int": 10,
+      "wis": 10,
+      "cha": 10,
+      "passive": 10,
+      "languages": [
+        "Common"
+      ],
+      "cr": "1/4",
+      "action": [
+        {
+          "name": "Heavy Swing",
+          "entries": [
+            "{@atk mw} {@hit 5} to hit, reach 5 feet, one target. {@h}6 ({@damage 1d6 + 3}) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Grab or Shove",
+          "entries": [
+            "One creature within 5 feet that is no more than one size larger must succeed on a {@dc 13} Strength or Dexterity saving throw (target's choice) or be {@condition Grappled} (escape DC 13; one free hand required), pushed 5 feet away, or knocked {@condition Prone}, as the brawler chooses."
+          ]
+        }
+      ]
+    }
+  ]
+}

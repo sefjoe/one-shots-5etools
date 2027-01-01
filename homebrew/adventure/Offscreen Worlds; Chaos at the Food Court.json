@@ -1,0 +1,1986 @@
+{
+  "$schema": "https://raw.githubusercontent.com/TheGiddyLimit/5etools-utils/master/schema/brew-fast/homebrew.json",
+  "_meta": {
+    "sources": [
+      {
+        "json": "CFCE2026",
+        "abbreviation": "CFCE",
+        "full": "Chaos at the Food Court",
+        "authors": [
+          "Offscreen Worlds"
+        ],
+        "version": "1.8.4-appendices"
+      }
+    ],
+    "edition": "one",
+    "dateAdded": 1795300000,
+    "dateLastModified": 1798811254
+  },
+  "adventure": [
+    {
+      "name": "Chaos at the Food Court",
+      "id": "CF-2026-1",
+      "source": "CFCE2026",
+      "group": "homebrew",
+      "published": "2026-11-21",
+      "author": "Offscreen Worlds, adapted from the 2019 C2E2 premise",
+      "storyline": "One-Shots",
+      "level": {
+        "start": 8,
+        "end": 8
+      },
+      "contents": [
+        {
+          "name": "00 - Adventure Overview",
+          "headers": [
+            "Adventure in Brief",
+            "What Happened",
+            "Table Coordinates and Pieces",
+            "Target Session Flow",
+            "Miniature Pull List - Numbered Catalog"
+          ]
+        },
+        {
+          "name": "01 - Maps",
+          "headers": [
+            "Player and DM PNG Images",
+            "Build WEST - Cinema and Fountain",
+            "Build EAST - Food Court and Coronet",
+            "Movement, Elevation and Scenery"
+          ]
+        },
+        {
+          "name": "02 - Thornwatch, Cinema and Hydra",
+          "headers": [
+            "Thornwatch",
+            "The Thornwatch Contract",
+            "The Cinema",
+            "Projector - What Characters Can Learn",
+            "Encounter 1: Hydra"
+          ]
+        },
+        {
+          "name": "03 - Concourse, Looking Glass Games and Food Court",
+          "headers": [
+            "Dana Torres and the Concourse",
+            "Looking Glass Games",
+            "Encounter 2: Food-Court Menagerie",
+            "Spectator Negotiation and Other Options"
+          ]
+        },
+        {
+          "name": "04 - Red Dragon Finale",
+          "headers": [
+            "East Mall Between Battles",
+            "Encounter 3: Owlbears and Dragon",
+            "Finale: Practical Triggers and Positions"
+          ]
+        },
+        {
+          "name": "05 - Close the Portal",
+          "headers": [
+            "The Projector and the Return",
+            "Resolution",
+            "Endings and Fast Rulings",
+            "Actual Table Result — Played November 22, 2026"
+          ]
+        },
+        {
+          "name": "Appendix: Liv's Drink Table",
+          "headers": [
+            "Roll the table",
+            "Reference"
+          ]
+        },
+        {
+          "name": "Appendix: The Tavern Brawl",
+          "headers": [
+            "When to use",
+            "Opening",
+            "Before the first punch",
+            "Encounter at a glance",
+            "Tactics and escalation",
+            "Interactive terrain",
+            "Opponents and quick rules",
+            "Ending the scene",
+            "Optional tie-in: Liv's Drink Table"
+          ]
+        }
+      ]
+    }
+  ],
+  "adventureData": [
+    {
+      "id": "CF-2026-1",
+      "source": "CFCE2026",
+      "data": [
+        {
+          "type": "section",
+          "name": "00 - Adventure Overview",
+          "id": "CH-00",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Adventure in Brief",
+              "id": "000",
+              "entries": [
+                "Four level-8 adventurers investigating strange lights at Thornwatch enter a modern shopping mall through a cinema screen. Elias's crystal projector opened secondary rifts, releasing eight monsters. Each living escaped monster inside the building sustains a strand of arcane energy; the screen cannot become a stable doorway home until all active strands end.",
+                "WEST contains the cinema, Hydra and security. The 450-foot connecting concourse passes Looking Glass Games before reaching EAST: food court, Owlbear stockrooms, and the Young Red Dragon's hoard in Coronet Jewelers. Eddie Vale's attempted theft may bring the dragon out of the shop."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "What Happened",
+              "id": "001A",
+              "entries": [
+                "Elias Trask owns Looking Glass Games midway along the main mall concourse. He bought an antique crystal projector at an estate sale; earlier tests produced strange light and humming near Thornwatch's arch. During a promotional fantasy-film screening at the West cinema, he switched it on, saw it overload and fled to his shop.",
+                "The projector connected the cinema screen to Thornwatch, bringing the party through its primary doorway. Secondary tears released eight creatures: one Hydra, two Displacer Beasts, one Gelatinous Cube, one Spectator, two Owlbears, and one Young Red Dragon. All eight arrived before the party, with no later monster arrivals.",
+                "Each living escaped creature maintains a planar strand while inside the mall building, including its roof. Dying, going off-plane, or exiting the building disconnects it; returning alive inside the mall reconnects it. An unconscious creature remains linked. The adventurers crossed by the primary screen and carry no strand.",
+                "Eight violet strands glow inside the projector crystal. A strand dims when its creature disconnects. Rotating the crystal reveals the general direction of each surviving strand. DC 13 Intelligence (Arcana) identifies their planar resonance.",
+                "STOP halts the electrical motor but the crystal beam continues while any strand remains. With no active strands, STOP opens the cinema screen to Thornwatch for one minute (immediately if already stopped). An intact projector can be cycled for later openings; a shattered crystal cannot.",
+                "The dragon has claimed Coronet Jewelers as its hoard and is not allied to the others. Two Owlbears forage in separate kitchen/service stockrooms, trapped behind security shutters lowered during evacuation. Two Displacer Beasts, a Spectator and a Gelatinous Cube roam the East food court independently.",
+                "Eddie Vale hides beside Coronet's shattered storefront. He attempts to steal a tray of watches after the immediate food-court predators are no longer attacking nearby. If he escapes with it, the dragon pursues the treasure; if he is intercepted, the dragon stays with its hoard unless otherwise threatened."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Table Coordinates and Pieces",
+              "id": "001",
+              "entries": [
+                "WEST folding mat: 22×26 squares; cinema booth C3–E4, security P3–U9, fountain I12–O18. EAST rolled mat: 34×22 squares; Coronet X2–AG8, food court and service kitchens. A1 is upper left; 5 feet per square. Looking Glass Games stands halfway along the 450-foot connecting concourse.",
+                {
+                  "type": "table",
+                  "caption": "Creature placements by map",
+                  "colLabels": [
+                    "Creature",
+                    "Position",
+                    "Arrival"
+                  ],
+                  "rows": [
+                    [
+                      "Hydra H",
+                      "WEST L13-N15; fountain",
+                      "Hydra fight start"
+                    ],
+                    [
+                      "Spectator S",
+                      "EAST M10; 15 ft aloft",
+                      "Food court round 1"
+                    ],
+                    [
+                      "Displacer D1",
+                      "EAST N12-O13",
+                      "Food court round 1"
+                    ],
+                    [
+                      "Displacer D2",
+                      "EAST U10-V11",
+                      "Food court round 1"
+                    ],
+                    [
+                      "Gelatinous Cube C",
+                      "EAST M19-N20 (outside west kitchen)",
+                      "Food court round 1"
+                    ],
+                    [
+                      "Owlbear O1",
+                      "EAST G19-H20; west kitchen",
+                      "At food-service shutter until triggered"
+                    ],
+                    [
+                      "Owlbear O2",
+                      "EAST AC19-AD20; east service area",
+                      "At food-service shutter until triggered"
+                    ],
+                    [
+                      "Young Red Dragon R",
+                      "EAST Z4-AA5; Coronet Jeweler's",
+                      "In hoard; reacts to robbery or intrusion"
+                    ],
+                    [
+                      "Eddie Vale",
+                      "EAST AE10; outside Coronet",
+                      "After nearby food-court threats subside"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Target Session Flow",
+              "id": "000B",
+              "entries": [
+                "Session target: about 3–4 hours, including changing maps and player decisions. Suggested time ranges, NOT mandatory timers: Thornwatch/cinema 10–20 minutes, Hydra 20–35, security and Looking Glass Games 15–25, food court 30–45, east-mall finale 35–60, ending 5–15. Actual timing varies.",
+                "Eight escaped monsters in three encounter opportunities: Hydra; two Displacer Beasts, Gelatinous Cube and Spectator; then two Owlbears and Young Red Dragon. Creatures are independently motivated, not a coordinated team. No Bulette, Mimics, or automatic monster reinforcements.",
+                "DM controls dramatic entrances consistent with the scene. A shutter can crash open when repeated blows finally buckle it, including during the dragon scene, without counting each Owlbear swing. Player efforts to brace, repair, open or magically hold it must still matter. The DM controls events, not player outcomes."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Miniature Pull List - Numbered Catalog",
+              "id": "000C",
+              "entries": [
+                "PACK EIGHT MONSTER FIGURES TOTAL, taken from your numbered Arcknight 161-figure catalog. The catalog numbers are personal inventory IDs, not Monster Manual numbers. Each row names its exact binder pocket. Proxy figures represent the monster using the correct rules footprint; an exact creature-type match may still have an oversized physical model.",
+                {
+                  "type": "table",
+                  "caption": "Eight monster figures and binder locations",
+                  "colLabels": [
+                    "Creature",
+                    "Qty",
+                    "Catalog # / figure",
+                    "Binder location",
+                    "Board footprint"
+                  ],
+                  "rows": [
+                    [
+                      "Hydra",
+                      "1",
+                      "#145 Chimera (proxy)",
+                      "P19 Front TL",
+                      "Huge 3×3 marker"
+                    ],
+                    [
+                      "Displacer D1",
+                      "1",
+                      "#140 Displacer Beast (exact)",
+                      "P18 Front BR",
+                      "Large 2×2"
+                    ],
+                    [
+                      "Displacer D2",
+                      "1",
+                      "#105 Dark Wolf (proxy)",
+                      "P14 Front TL",
+                      "Large 2×2 marker"
+                    ],
+                    [
+                      "Gelatinous Cube",
+                      "1",
+                      "#139 Gelatinous Cube (exact)",
+                      "P18 Front BL",
+                      "Large 2×2"
+                    ],
+                    [
+                      "Spectator",
+                      "1",
+                      "#119 Nothic (one-eyed proxy)",
+                      "P15 Back BL",
+                      "Medium 1×1"
+                    ],
+                    [
+                      "Owlbear O1",
+                      "1",
+                      "#141 Owlbear (exact)",
+                      "P18 Back TL",
+                      "Large 2×2"
+                    ],
+                    [
+                      "Owlbear O2",
+                      "1",
+                      "#135 Dire Bear (proxy)",
+                      "P17 Back BL",
+                      "Large 2×2"
+                    ],
+                    [
+                      "Young Red Dragon",
+                      "1",
+                      "#159 Red Dragon (exact creature type; oversized figure)",
+                      "P21 Back Right",
+                      "Large 2×2 marker; place physical figure nearby if overhangs"
+                    ]
+                  ]
+                },
+                "OPTIONAL: Eddie Vale is catalog #069 Red-coated Bandit/NPC, P09 Back TL, Medium 1×1, only if you need to track his position in initiative. The catalog description is provisional. No miniatures are needed for security guard Dana Torres, usher Mel Ruiz, shopkeeper Elias Trask, or fleeing civilians.",
+                "Players bring their own player-character miniatures. None are part of your preparation inventory. The DM brings eight monster figures, and at most one optional NPC figure.",
+                "Footprint plates/markers: one Huge 3×3 (Hydra), six Large 2×2 (both Displacers, Cube, two Owlbears, Dragon), and one Medium 1×1 (Spectator), using existing bases where possible. The large #159 Red Dragon figure must occupy only a 2×2 battle footprint despite the oversized plastic."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "01 - Maps",
+          "id": "CH-01",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Player and DM PNG Images",
+              "entries": [
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/chaos-at-the-food-court/west_fountain_player.png"
+                      },
+                      "imageType": "mapPlayer",
+                      "title": "West Concourse & Fountain - Players",
+                      "width": 528,
+                      "height": 624,
+                      "grid": {
+                        "type": "square",
+                        "size": 24
+                      },
+                      "mapRegions": [
+                        {
+                          "area": "200",
+                          "points": [
+                            [
+                              26,
+                              50
+                            ],
+                            [
+                              212,
+                              50
+                            ],
+                            [
+                              212,
+                              238
+                            ],
+                            [
+                              26,
+                              238
+                            ]
+                          ]
+                        },
+                        {
+                          "area": "201",
+                          "points": [
+                            [
+                              192,
+                              264
+                            ],
+                            [
+                              359,
+                              264
+                            ],
+                            [
+                              359,
+                              430
+                            ],
+                            [
+                              192,
+                              430
+                            ]
+                          ]
+                        },
+                        {
+                          "area": "300",
+                          "points": [
+                            [
+                              362,
+                              50
+                            ],
+                            [
+                              500,
+                              50
+                            ],
+                            [
+                              500,
+                              214
+                            ],
+                            [
+                              362,
+                              214
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/chaos-at-the-food-court/west_fountain_dm.png"
+                      },
+                      "imageType": "map",
+                      "title": "West Concourse & Fountain - DM",
+                      "width": 528,
+                      "height": 624,
+                      "grid": {
+                        "type": "square",
+                        "size": 24
+                      },
+                      "mapRegions": [
+                        {
+                          "area": "200",
+                          "points": [
+                            [
+                              26,
+                              50
+                            ],
+                            [
+                              212,
+                              50
+                            ],
+                            [
+                              212,
+                              238
+                            ],
+                            [
+                              26,
+                              238
+                            ]
+                          ]
+                        },
+                        {
+                          "area": "201",
+                          "points": [
+                            [
+                              192,
+                              264
+                            ],
+                            [
+                              359,
+                              264
+                            ],
+                            [
+                              359,
+                              430
+                            ],
+                            [
+                              192,
+                              430
+                            ]
+                          ]
+                        },
+                        {
+                          "area": "300",
+                          "points": [
+                            [
+                              362,
+                              50
+                            ],
+                            [
+                              500,
+                              50
+                            ],
+                            [
+                              500,
+                              214
+                            ],
+                            [
+                              362,
+                              214
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/chaos-at-the-food-court/east_foodcourt_player.png"
+                      },
+                      "imageType": "mapPlayer",
+                      "title": "East Food Court & Coronet - Players",
+                      "width": 816,
+                      "height": 528,
+                      "grid": {
+                        "type": "square",
+                        "size": 24
+                      },
+                      "mapRegions": [
+                        {
+                          "area": "401",
+                          "points": [
+                            [
+                              554,
+                              26
+                            ],
+                            [
+                              789,
+                              26
+                            ],
+                            [
+                              789,
+                              190
+                            ],
+                            [
+                              554,
+                              190
+                            ]
+                          ]
+                        },
+                        {
+                          "area": "301",
+                          "points": [
+                            [
+                              230,
+                              196
+                            ],
+                            [
+                              549,
+                              196
+                            ],
+                            [
+                              549,
+                              480
+                            ],
+                            [
+                              230,
+                              480
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "gallery",
+                  "images": [
+                    {
+                      "type": "image",
+                      "href": {
+                        "type": "external",
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/chaos-at-the-food-court/east_foodcourt_dm.png"
+                      },
+                      "imageType": "map",
+                      "title": "East Food Court & Coronet - DM",
+                      "width": 816,
+                      "height": 528,
+                      "grid": {
+                        "type": "square",
+                        "size": 24
+                      },
+                      "mapRegions": [
+                        {
+                          "area": "401",
+                          "points": [
+                            [
+                              554,
+                              26
+                            ],
+                            [
+                              789,
+                              26
+                            ],
+                            [
+                              789,
+                              190
+                            ],
+                            [
+                              554,
+                              190
+                            ]
+                          ]
+                        },
+                        {
+                          "area": "301",
+                          "points": [
+                            [
+                              230,
+                              196
+                            ],
+                            [
+                              549,
+                              196
+                            ],
+                            [
+                              549,
+                              480
+                            ],
+                            [
+                              230,
+                              480
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "WEST and EAST are connected by a 450-foot, 30-foot-wide enclosed shopping concourse with ordinary fire doors and turns. Looking Glass Games is on its north wall, 225 feet from either end. West connects at V12–V16 to East at A10–C14.",
+                "WEST: Cinema east entrance, booth door into theater, and west-side security door are marked. Fountain water is shallow difficult terrain for creatures without Swim Speed; its rim may grant cover.",
+                "EAST: Eye Express and ThunderCube are ordinary retail stores. The Cube begins outside the west kitchen doorway (M19–N20); Owlbear O1 starts behind a jammed service shutter (G19–H20). Coronet's broken south frontage at AB8–AD8 opens into the food court. The atrium ceiling is 35 feet; balconies are 15 feet high.",
+                "EAST SHUTTERS (now drawn on both map images): the west kitchen's east-side opening at the L/M boundary, rows 19–22, is entirely blocked by a 20-foot-wide jammed rolling security shutter. The east service room's 10-foot north opening along AB16–AC16 is blocked by a second jammed shutter. These are real barriers; there is no open side passage bypassing either shutter. Each is AC 19, 100 HP, and can be opened or destroyed."
+              ],
+              "id": "100"
+            },
+            {
+              "type": "entries",
+              "name": "Build WEST - Cinema and Fountain",
+              "id": "110",
+              "entries": [
+                "Build WEST on the 22-column × 26-row folding dry-erase mat. A1 is upper-left, 1 square = 5 feet. Use the linked WEST player PNG for all walls/doors and the DM PNG for hidden locations. Cinema B3–I9, projector booth C3–E4, security office P3–U9, shallow fountain I12–O18, concourse exit V12–V16.",
+                "Draw/place the 7×7 fountain and rim, two overturned kiosk/counter areas at approximately C16–F17 and Q15–S16, theater seats/aisles, the booth door and security room. Fountain water is difficult terrain for creatures without Swim Speed; rim provides half cover when it blocks a line of attack.",
+                "Hydra #145 stand-in starts L13–N15 on a 3×3 Huge footprint in fountain. The four arriving characters appear in the cinema near E7–H8 unless their approach changes it. Players provide their own figures; you do not pack those figures. No security guard or usher figure is needed.",
+                "West shop walls can be drawn, not constructed as separate 3D terrain. Shoppers flee off-map rather than needing tokens."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Build EAST - Food Court and Coronet",
+              "id": "111",
+              "entries": [
+                "Build EAST on the 34-column × 22-row ENHANCE dry-erase mat. A1 is upper-left, 1 square = 5 feet. West approach A10–C14; ThunderCube and Eye Express on north side; west kitchen approximately C16–L22; east service room approximately Z16–AG22; Coronet Jewelers X2–AG8; east public exit AF12–AG13.",
+                "Place or draw four 2×1 food-court table/counter rectangles at M15–N15, S14–T14, W16–X16, S20–T20. Draw the closed 20-foot west-kitchen shutter along the L/M boundary for rows 19–22, and the 10-foot east-service shutter across AB–AC at the boundary between rows 15 and 16. Both shutters are already pictured on the revised player and DM PNGs.",
+                "EAST monster starts: Spectator #119 M10 at 15 feet elevation (1×1), Displacer #140 N12–O13 (2×2), Displacer #105 proxy U10–V11 (2×2), Cube #139 M19–N20 outside west kitchen (2×2), Owlbear #141 G19–H20 inside west kitchen (2×2), Owlbear #135 proxy AC19–AD20 in east service (2×2), Dragon #159 Z4–AA5 inside Coronet (2×2 even if miniature itself is oversized).",
+                "Eddie starts AE10; exposed tray of watches at AD8–AD9 outside Coronet's broken front. Broken storefront AB8–AD8. Correct east exit: AF12–AG13, NOT the earlier AG12–AH13. Eddie #069 is optional for tactical tracking.",
+                "Construct/draw: room outlines, counter/table blocks, two shutter segments, broken jewelry frontage, watch tray and the two exits. Put height markers beside the Spectator or flying dragon. No third mat is needed to represent the connecting concourse."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Movement, Elevation and Scenery",
+              "id": "112",
+              "entries": [
+                "The WEST V12–V16 passage meets a 450-foot long, 30-foot wide enclosed shopping concourse ending at EAST A10–C14. Looking Glass Games is on the north side, exactly halfway along, 225 feet from each end. Narrate normal travel; sketch a six-square-wide corridor only if tactical combat begins there.",
+                "EAST atrium ceiling: 35 feet. Two upper display/maintenance gallery lips stand 15 feet above floor along the north shop fronts: ThunderCube D7–K7 and Eye Express M7–U7. Each is 5 feet deep. They can be reached by a staff stair inside the corresponding shop or by climbing (DC 13 Strength [Athletics] when uncertain). Use an elevation marker on the same mapped squares rather than a third battle map.",
+                "Shop glass: AC 13 and 10 HP per 5-foot pane, if intentionally broken. Food tables/counters are movable terrain and give half cover only where they actually obstruct attacks. No automatic cover through open areas."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "02 - Thornwatch, Cinema and Hydra",
+          "id": "CH-02",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Thornwatch",
+              "id": "200A",
+              "entries": [
+                "The reeve hired the party to investigate violet lights, low humming, and odd reflections around the old stone waystation near Thornwatch.",
+                "READ ALOUD: The road to Thornwatch winds through dark pines. For three nights, locals have reported violet lights and a low hum near the abandoned waystation. Ahead, an old stone arch gleams faintly in the still air.",
+                "Faint scorch lines cross the arch; puddles sometimes reflect an unfamiliar ceiling. DC 13 Arcana reveals planar instability.",
+                "READ ALOUD: A deep note hums through the stones. Violet light fills the arch. Your reflections lag a heartbeat. The ground drops away, and the smell of pine becomes butter, sugar, and popcorn. Your boots strike red carpet before an enormous moving picture.",
+                "The pulse draws the nearby party through to the West cinema together."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Thornwatch Contract",
+              "id": "200C",
+              "entries": [
+                "PLAYER-FACING CONTRACT (contained here, no external handout needed): 'By order of the Reeve of Thornwatch: investigate the violet flashes, humming and unnatural reflections at the abandoned road arch. Determine the cause and end the disturbance. Reward: 400 gold pieces to the party upon satisfactory return and report. Signed, the Reeve of Thornwatch.'",
+                "This commission does not require the adventurers to kill monsters. If they never return, the payment may be lost; being stranded on modern Earth is a valid ending."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Cinema",
+              "id": "200",
+              "entries": [
+                "READ ALOUD: Rows of padded chairs face a wall-sized moving image. A child points at your weapons and asks, 'Are you in the movie?' A crash shakes the building; screams follow from the concourse.",
+                "Mel Ruiz, a cinema usher, is pinned under a fallen curtain bar (DC 13 Athletics, two people lifting, or suitable magic). Mel saw Elias install the projector and heard a many-headed creature outside.",
+                "Projector in CINEMA BOOTH C3–E4, reached through the door at rear of theater. STOP halts electric motor but the violet beam persists while monster links remain. Eight strands glow in the crystal; close inspection suggests each follows a living moving creature. DC 13 Intelligence (Arcana) reveals they are tethers to the escaped creatures and can be cut by death, leaving the plane, or leaving the building (including its roof). Rotating the crystal gives the general direction of each still-connected creature. The Hydra's death visibly extinguishes one strand; this also establishes the rule without requiring an Arcana success."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Projector - What Characters Can Learn",
+              "id": "200B",
+              "entries": [
+                "The crystal's eight violet strands correspond to eight escaped monsters. While a monster is alive and inside the mall (including its roof), its strand stays lit. Death, exiting the mall or departure from the plane disconnects it. An unconscious creature stays connected. When a disconnected living monster returns inside, its strand reignites. The adventurers entered through the primary doorway and have no strands.",
+                "STOP only turns off the motor until no strands remain. An intact crystal with zero strands permits STOP to open the cinema screen to Thornwatch for one minute; subsequent RUN/STOP cycles can reopen it. Switching the projector off or unplugging it never kills, banishes, or weakens a monster.",
+                "CRYSTAL OBJECT: treat the magic crystal as a resilient Small glass object: AC 13, 10 HP, immune to Poison and Psychic damage. Smashing it destroys this portal's means of reopening; the characters can be stranded on Earth, and all monsters remain wherever they are. The motor can be disabled independently without breaking the crystal; doing so does not end the violet magic.",
+                "DISPEL MAGIC (2024): the crystal's dimensional resonance is an innate magic-item property, not an ongoing spell. Dispel Magic does not shut the device down, sever strands or remove escaped creatures.",
+                "BANISHMENT (2024): a banished creature's strand goes dark while it is away. A creature returning inside the mall reconnects. If the spell lasts a full minute, only an Aberration, Celestial, Elemental, Fey or Fiend stays banished under the 2024 spell. In this roster the Spectator is an Aberration and may be permanently banished; the others return after the spell ends. Apply the spell's normal save and Concentration requirements.",
+                "The eight threads are visible from the first scene, and the Hydra provides the first demonstration. Never make Elias or a successful check the sole source of the explanation. The characters may elect to stay on Earth even if the screen reopens."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Encounter 1: Hydra",
+              "id": "201",
+              "entries": [
+                "READ ALOUD: Five reptilian heads sweep above a shattered fountain rim. The enormous creature thrashes in the water as shoppers flee between overturned kiosks.",
+                "WEST L13–N15: Hydra (184 HP), already at the fountain I12–O18. It snaps at nearby movement and pursues armed threats past the overturned kiosks. On death, a violet arc fades and one projector strand goes dark.",
+                "DM PHYSICAL SETUP: Hydra mini catalog #145 (Chimera proxy) on 3×3 marker at L13–N15, fountain I12–O18. Use linked 2024 Hydra stat block for heads and Fire; its death turns off one projector strand visibly.",
+                "{@creature Hydra|XMM}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "03 - Concourse, Looking Glass Games and Food Court",
+          "id": "CH-03",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Dana Torres and the Concourse",
+              "id": "300",
+              "entries": [
+                "Dana Torres manages mall security and coordinates the evacuation from WEST security (P3–U9). Her cameras recorded the violet flash at the cinema, creatures appearing in separate areas and a large red reptile crashing into Coronet Jewelers in EAST.",
+                "She knows Elias Trask brought the projector for the Looking Glass Games screening and fled toward his shop halfway along the concourse. She can show her footage, identify evacuation routes and provide a service-pass key.",
+                "Police and firefighters arrive roughly ten minutes after the initial alarm and secure the outside approaches. They keep shoppers away from the mall and do not attempt to clear the monster-filled interior. If living monsters run into the parking lot, responders retreat and expand the perimeter; after an hour, the exterior is cordoned off."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Looking Glass Games",
+              "id": "300A",
+              "entries": [
+                "Halfway along the 450-foot connecting concourse, 225 feet from West Mall, Looking Glass Games occupies a north-side storefront. Its glass displays hold painted miniature dragons, fantasy heroes, polyhedral dice, and books filled with pictures of creatures the adventurers know. The shop doors are open.",
+                "READ ALOUD: Behind a shop window, tiny warriors face a painted dragon on a miniature battlefield. Shelves of oddly familiar monsters and illustrated spellcasters stand beside glittering many-sided stones. A man at the door sees your equipment and calls, 'Wait! Are you the ones who came through the movie screen?'",
+                "Elias Trask owns Looking Glass Games. He bought the antique crystal projector at an estate sale and installed it for a promotional fantasy-film screening in the West cinema booth. The machine began throwing violet light, people panicked, and Elias fled here. He thinks he caused the disaster and wants it stopped.",
+                "Elias installed the projector in WEST cinema booth C3–E4 and knows its RUN/STOP controls. He tried cutting the power after the surge, but its violet light persisted. His phone video from the booth shows eight narrow violet threads leaving the crystal in separate directions, apart from the beam aimed at the screen. He does not understand the threads. He is afraid to return alone but will accompany an escort to the booth.",
+                "The window display of painted dragons, fantasy heroes and rulebooks resembles the adventurers' own world. Elias spots their armor and calls from the shop doorway.",
+                "SHOP CHARACTER: Looking Glass Games is a modern Alice-inspired hobby shop. Its chessboard display floor, oversized backward-turning clock, 'CURIOUSER AND CURIOUSER' sign and shelves of painted monsters are ordinary props, not new magical clues or puzzles. It sits midway through the connecting concourse; no additional battle map is required."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Encounter 2: Food-Court Menagerie",
+              "id": "301",
+              "entries": [
+                "READ ALOUD: Two six-legged black panthers stalk between overturned tables. Above an abandoned prize kiosk floats a single enormous eye, warning anyone nearby to keep away. A nearly invisible cube of jelly slides out of a kitchen doorway, carrying trays and wrappers in its body. Somewhere behind the food counters, a heavy animal pounds against metal.",
+                "EAST placements: Spectator M10, hovering 15 feet above the floor; Displacer Beasts N12–O13 and U10–V11; Gelatinous Cube M19–N20 outside the kitchen doorway. All four were already loose when the characters arrived.",
+                "FOOD COURT MINI PULLS: Displacer D1 #140 P18 Front BR; Displacer D2 #105 Dark Wolf proxy P14 Front TL; Spectator #119 Nothic proxy P15 Back BL; Gelatinous Cube #139 P18 Front BL. The two Owlbears (#141 and #135 proxy) remain behind their shutters until they emerge.",
+                "The Displacer Beasts stalk fleeing shoppers and armed intruders; they compete for prey rather than acting as a team. The Spectator has claimed the shiny contents of a prize kiosk as its treasure, orders everyone to stay away, and attacks if threatened or robbed. It can be reasoned with. The Cube glides toward movement and anything edible, without tactics. None of these creatures obeys the dragon.",
+                "Owlbear O1 is trapped in west kitchen G19–H20 behind a 20-foot security shutter across L/M, rows 19–22. O2 is inside east service AC19–AD20 behind a 10-foot shutter across AB–AC on the boundary of rows 15 and 16. Both are drawn closed on EAST DM/player PNGs, with no side passages to bypass them. AC 19, 100 HP per shutter applies when characters intentionally damage it. The DM narrates repeated pounding and buckling, choosing the moment the metal gives way when dramatic timing and established damage support it; do NOT track a mandatory Owlbear damage-per-round counter. An interrupted or reinforced shutter remains closed if players meaningfully prevented its failure. To open a jammed shutter, Dana's service-pass key releases an emergency control and DC 15 Strength (Athletics) lifts it as an action; without the key, DC 17 Dexterity (Thieves' Tools) bypasses the release first. Other reasonable methods work. The Owlbears act independently rather than on a scripted combat schedule.",
+                "Food-court tables and counters provide half cover when they obstruct an attack. The Cube starts outside O1's kitchen, not inside the sealed room.",
+                "{@creature Displacer Beast|XMM}; {@creature Spectator|XMM}; {@creature Gelatinous Cube|XMM}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Spectator Negotiation and Other Options",
+              "id": "301A",
+              "entries": [
+                "The Spectator is possessive of a prize kiosk full of glittering tokens. It wants a defined domain where nobody touches its shiny things. It can be reasoned with, bribed with equally interesting objects, or persuaded that a better secure display exists elsewhere. A specific appealing offer plus DC 13 Charisma (Persuasion) normally calms it, but a clever convincing solution can work without a roll. It is not allied to the dragon.",
+                "Leading the Spectator outside with its prizes, offering it a shiny cart it can escort outdoors, or using Banishment can disconnect its strand without killing it. Negotiation only within the mall ends hostility but keeps its strand connected until it leaves.",
+                "The Gelatinous Cube starts M19–N20 outside the west kitchen. Its slow speed may let players bypass it; the strand stays active until it leaves or dies. It can be contained, lured, fought, or forced outdoors. Do not teleport it toward characters just to create combat.",
+                "Tables, shop windows, lights, alarms and sprinklers are ordinary mall fixtures. Sprinkler water is not Fire damage and does not stop the Hydra's head regrowth. Counters provide half cover only when they obstruct attack lines."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "04 - Red Dragon Finale",
+          "id": "CH-04",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "East Mall Between Battles",
+              "id": "400",
+              "entries": [
+                "Coronet Jewelers X2–AG8: Young Red Dragon at Z4–AA5 among the wrecked displays. A tray of watches lies exposed on the food-court side at AD8–AD9, outside broken frontage AB8–AD8. Eddie waits at AE10 for a chance to snatch it. East public exit is AF12–AG13 (correcting the earlier AG12–AH13 mistake). Elias remains at Looking Glass Games halfway along the main concourse.",
+                "The Owlbears claw at their jammed shutters until they escape, then scavenge food. A service corridor offers a defensible place for a one-hour short rest, during which the remaining creatures continue their activities.",
+                {
+                  "type": "table",
+                  "caption": "Eddie's robbery",
+                  "colLabels": [
+                    "Party present in food court",
+                    "Party leaves or rests"
+                  ],
+                  "rows": [
+                    [
+                      "Eddie hides while the Displacer Beasts, Spectator or Cube are attacking in the open food court. Once they stop, the Owlbears' noise masks his approach. If the characters engage Owlbears, he acts on his own initiative.",
+                      "After the immediate food-court predators stop fighting nearby, Eddie waits a few minutes, enters Coronet and steals a tray of watches. The dragon pursues him into the food court; Eddie drops the tray and flees toward an outside exit."
+                    ],
+                    [
+                      "Characters can intercept Eddie, confront the dragon early, or take the treasure themselves. The dragon responds to the threat to its hoard.",
+                      "Within ten minutes the dragon recovers its watches and returns to Coronet. After an hour, Owlbears may be loose and scavenging; the police have secured the outside approaches."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Encounter 3: Owlbears and Dragon",
+              "id": "401",
+              "entries": [
+                "Owlbear O1 begins G19–H20 inside the west kitchen behind the L/M shutter and O2 starts AC19–AD20 inside east service behind the AB–AC north shutter. They pound and rattle the metal until a shutter gives way or a player opens it. Their entrance can coincide with the dragon confrontation when the scene justifies it; there is no mandatory round counter. Honor attempts by players to repair, reinforce, block or open either shutter. Once released, each Owlbear seeks food, defends itself and acts independently of the dragon.",
+                "Eddie Vale is a Commoner (AC 10, 4 HP, Speed 30 feet), initially EAST AE10. A watch tray lies at AD8–AD9 just outside Coronet's broken frontage. After nearby threats settle down, Eddie moves to AD9, takes the tray as an object interaction, and runs toward the east exit at AF12–AG13, all using normal speed and actions. The dragon notices the theft and moves from the store through the broken frontage; Eddie has no protected turn, guaranteed escape or free Dash. It may catch, hurt, frighten or kill him. If threatened or frightened, he drops the tray. Optional #069 P09 Back TL represents Eddie in initiative only.",
+                "READ ALOUD (when the tray is snatched and the dragon reacts): A man darts from the wrecked jewelry display with a tray of watches. From inside the store comes an enormous roar: 'THIEF!' Glass shatters again as a red dragon surges toward the food court.",
+                "The Young Red Dragon (178 HP; Fire immunity; Fire Breath DC 17 Dexterity, 16d6 Fire) begins Z4–AA5 inside Coronet. If Eddie snatches the watch tray, the dragon pursues him through the real broken storefront at AB8–AD8. It may attack and catch Eddie normally. It treats armed intruders who threaten its hoard as rival thieves. If the watches are returned, it might negotiate, attack, or retreat to guard its hoard. No outcomes are forced.",
+                "Stopping Eddie before he steals leaves the dragon in Coronet unless another action provokes it. The crystal still points to the dragon. Players can face it, negotiate over its hoard, lure it outside, avoid it, or leave the mall without solving every problem. During a one-hour rest, shutters may buckle and Eddie may attempt theft, but do not guarantee that he survives, escapes or succeeds. Owlbears are never teleported into a fight.",
+                "{@creature Young Red Dragon|XMM}; {@creature Owlbear|XMM}; {@creature Commoner|XMM}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Finale: Practical Triggers and Positions",
+              "id": "401A",
+              "entries": [
+                "OPTIONAL ENTRANCE NARRATION after established pounding: 'Metal tears overhead. With a double crash, both service shutters give way, and two owlbears burst into the food court.' This is an available DM beat when justified, not a mandatory scripted event. It does not override player efforts to keep a shutter closed.",
+                "FINAL TACTICAL POSITIONS: Red Dragon #159 Z4–AA5 inside Coronet on Large 2×2 footprint (physical catalog figure is oversized, use 2×2 marker); Owlbear #141 G19–H20 and proxy Owlbear #135 AC19–AD20, each Large 2×2. Coronet's broken south frontage AB8–AD8 allows a direct exit. Spectator is 15 feet aloft at encounter start and atrium ceiling is 35 feet; apply actual line of sight and movement.",
+                "The Young Red Dragon has 178 HP, Fire immunity, Fire Breath (30-foot cone, DC 17 Dex, 16d6 Fire, recharge 5–6) and otherwise uses its linked 2024 Monster Manual block. It may recover watches and retreat, threaten intruders, negotiate, pursue Eddie outdoors or fight. Outside the mall its strand disconnects, but the dragon remains alive on Earth.",
+                "FINAL MINI PULLS: #141 Owlbear P18 Back TL; #135 Dire Bear proxy P17 Back BL; #159 Red Dragon P21 Back Right (keep to 2×2 game footprint). Eddie #069 P09 Back TL only when tactical tracking is useful. Do not bring figures for noncombat NPCs."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "05 - Close the Portal",
+          "id": "CH-05",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "The Projector and the Return",
+              "id": "500",
+              "entries": [
+                "Projector in WEST cinema booth C3–E4. Motor and STOP lever function normally, but its crystal projects while linked living monsters remain inside the mall. Eight glowing strands show active links; rotating the crystal gives a direction to each remaining creature.",
+                {
+                  "type": "table",
+                  "caption": "Crystal feedback",
+                  "colLabels": [
+                    "Condition",
+                    "Effect"
+                  ],
+                  "rows": [
+                    [
+                      "Linked monster alive inside the building or on its roof",
+                      "Its link glows. STOP halts only the motor; the screen remains unstable."
+                    ],
+                    [
+                      "Linked monster dies, travels off-plane, or exits the exterior walls",
+                      "Its link darkens. Reentering alive, or returning from banishment inside the mall, immediately reconnects."
+                    ],
+                    [
+                      "Final active link ends with STOP already selected",
+                      "A doorway back to Thornwatch opens in the cinema screen for 60 seconds, even if the party is in East Mall."
+                    ],
+                    [
+                      "Final link ends while motor is RUNNING",
+                      "Pull STOP to open the screen portal for 60 seconds."
+                    ],
+                    [
+                      "The party arrives after the one-minute window",
+                      "With no links active, cycle RUN then STOP again to reopen the doorway for another minute."
+                    ],
+                    [
+                      "A linked creature reenters while portal is open",
+                      "The returning link collapses the portal. The doorway can be reopened once all links are inactive."
+                    ],
+                    [
+                      "The crystal is shattered",
+                      "No controlled doorway. Independent planar travel remains possible; motor or housing damage can be repaired."
+                    ]
+                  ]
+                },
+                "RETURN READ ALOUD: The screen flickers behind you. A moment later the air smells of pine again, and the Thornwatch arch stands beside the road. Its violet marks fade to ordinary gray stone."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Resolution",
+              "id": "501",
+              "entries": [
+                "With all eight strands inactive, STOP opens the cinema passage to Thornwatch for one minute. With no active strands, another RUN/STOP cycle opens a new window if the first closes.",
+                "Returning to Thornwatch ends the lights and humming at the old arch. The reeve accepts the account and pays the reward promised in the contract.",
+                "Living monsters outside the mall remain dangerous on modern Earth even after their links disconnect. Emergency responders maintain the perimeter whether the party returns to Thornwatch or stays to help."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Endings and Fast Rulings",
+              "id": "500B",
+              "entries": [
+                "VALID ENDINGS: (A) All strands disconnected, crystal intact and STOP used: screen opens home for one minute; (B) crystal destroyed: no return using this projector, party can be permanently stranded on Earth; (C) some monsters are lured outside: those monsters still exist on Earth, even though their strands go dark; (D) adventurers decline to return: Earth is their new setting. None demands a forced escape or rescue.",
+                "QUICK LOCATIONS: booth WEST C3–E4; Hydra WEST L13–N15 (3×3); Spectator EAST M10 at 15 ft; Displacers EAST N12–O13 and U10–V11; Cube EAST M19–N20; Owlbears EAST G19–H20 and AC19–AD20 behind shutters; dragon EAST Z4–AA5; Eddie EAST AE10; watch tray AD8–AD9; east exit AF12–AG13; Looking Glass Games midway down 450-foot link.",
+                "QUICK OBJECT / SKILL ANSWERS: Arcana DC 13 explains living strands; crystal AC 13/10 HP; shutters AC 19/100 HP when actively attacked, with DM-directed narrative break timing otherwise; Dana's service-pass unlocks emergency release, DC 15 Athletics to lift; without key, DC 17 Thieves' Tools first. Spectator negotiates for territory and shiny prizes. Thornwatch contract offers 400 gp total for reporting back.",
+                "NO MINIATURES FOR PLAYERS OR NONCOMBAT NPCS: DM pulls eight numbered monster minis/proxies only; Eddie #069 is optional for combat movement. The security guard Dana, usher Mel, and Elias do not need minis.",
+                "The world's physical rules still apply when players improvise: creatures act on motivations and react to choices. You decide when a believable escalation occurs; you never have to roll invisible shutter damage every round merely to justify a dramatic entrance."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Actual Table Result — Played November 22, 2026",
+              "id": "PLAYED-CFC-20261122",
+              "entries": [
+                "PLAYED TABLE RECORD, separate from prepared encounter instructions. Four-player level-8 adventure ran about four hours, including approximately 45 minutes exploring and interacting with shops.",
+                "During negotiation with the Young Red Dragon, the DM introduced the two Owlbears earlier than their prepared entrance. The players convinced the dragon that an Owlbear was trying to steal from its hoard. The dragon breathed on that Owlbear and reduced it to 10 HP.",
+                "The party successfully persuaded the dragon that they did not seek its hoard, so it returned peacefully to Coronet Jewelers. Only afterward did the party examine the projector and notice the final violet tether to the dragon.",
+                "The party returned intending to use Banishment on the dragon to permit their return to Faerûn. That attempt triggered the final battle. After approximately seven rounds, with the spellcasters depleted of slots, the party defeated the dragon.",
+                "PLAYED CROSS-SETTING CONTINUITY: Characters carried Polaroid instant cameras and film back from 1988 Earth to Faerûn. Separate NCFA merchant continuity has Polaroid OneStep 600 cameras and sealed 600 film packs newly available as finite curiosities in Jord's Odds & Ends. The precise route by which Jord acquires those particular items is not established."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Appendix: Liv's Drink Table",
+          "entries": [
+            "Roll 1d100 when the DM calls for an unusual magical-drink effect. Unless the drink specifies another duration, the result lasts 10 minutes; a one-off event ends immediately. A new roll replaces the current result.",
+            "These are temporary magical gags, not changes to game statistics, size category, movement, senses, spellcasting, equipment, conditions, damage, hit points or actual possessions. No permanent creatures or objects are created. The drink itself may have separate rules. If an effect does not fit a creature, swap in a suitable feature or reroll.",
+            "Examples: Nightmare Fuel (fey-magic wine) and Salvagers Special (a magical tavern drink). Adapt the manifestation's flavor to the drink. The table does not determine when a given drink calls for a roll.",
+            {
+              "type": "entries",
+              "name": "Roll the table",
+              "entries": [
+                "{@table Liv's Drink Table|CFCE2026}",
+                {
+                  "caption": "Liv's Drink Table",
+                  "colLabels": [
+                    "d100",
+                    "Effect"
+                  ],
+                  "colStyles": [
+                    "col-2 text-center",
+                    "col-10"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "A leprechaun appears, punches you in the face, yells “That's for last time!” and disappears. The punch leaves no injury."
+                    ],
+                    [
+                      "2",
+                      "You look and move like a painted wooden marionette, complete with invisible strings. You retain complete control of your actions."
+                    ],
+                    [
+                      "3",
+                      "You speak in the voice of an extremely confident beaver. Your words remain perfectly intelligible."
+                    ],
+                    [
+                      "4",
+                      "Your entire body glows a lurid purple. The glow provides no usable illumination."
+                    ],
+                    [
+                      "5",
+                      "Two enormous balloon-animal horns sprout from your head and wobble indignantly."
+                    ],
+                    [
+                      "6",
+                      "Your head looks like a giant ham with your normal facial features."
+                    ],
+                    [
+                      "7",
+                      "A tiny illusory announcer introduces you by an increasingly inaccurate professional wrestling title whenever you enter a room."
+                    ],
+                    [
+                      "8",
+                      "Your eyebrows crawl about your forehead like two quarrelling caterpillars."
+                    ],
+                    [
+                      "9",
+                      "All your clothing looks as though it has been stitched together from raw sausages."
+                    ],
+                    [
+                      "10",
+                      "Your footsteps are accompanied by the sound of a distant, very determined marching band."
+                    ],
+                    [
+                      "11",
+                      "Your ears unfold into two enormous paper fans and periodically applaud."
+                    ],
+                    [
+                      "12",
+                      "You look like a three-foot-tall pink poodle with a spectacularly stern expression. Your actual size and abilities remain unchanged."
+                    ],
+                    [
+                      "13",
+                      "Every time you speak, a miniature version of your head appears beside your mouth and delivers the last word."
+                    ],
+                    [
+                      "14",
+                      "Your shadow develops a dance routine and performs it whenever you stand still."
+                    ],
+                    [
+                      "15",
+                      "The next frog you see clears its throat and insists that kissing it will restore a royal inheritance. Whether or not you oblige, it is still a frog."
+                    ],
+                    [
+                      "16",
+                      "Your voice sounds exactly like someone doing an appallingly bad impression of you."
+                    ],
+                    [
+                      "17",
+                      "You appear to have six additional arms, each making a different rude or dismissive gesture."
+                    ],
+                    [
+                      "18",
+                      "You develop a long, magnificent moustache that twists itself into particular shapes to express its opinions."
+                    ],
+                    [
+                      "19",
+                      "You resemble a chalk drawing that has escaped from a slate; your outline occasionally gets erased and redrawn."
+                    ],
+                    [
+                      "20",
+                      "Your teeth appear to orbit your head like a collection of tiny moons."
+                    ],
+                    [
+                      "21",
+                      "Every bite of food tastes like horribly overcooked, unseasoned chicken, even the drink you are washing it down with."
+                    ],
+                    [
+                      "22",
+                      "Your head resembles a floating balloon, bobbing just above your shoulders on a string."
+                    ],
+                    [
+                      "23",
+                      "Every time you blink, your facial features arrange themselves in a slightly different order."
+                    ],
+                    [
+                      "24",
+                      "An unseen voice announces “Incorrect!” immediately after you finish a sentence."
+                    ],
+                    [
+                      "25",
+                      "Your shoes appear to be giant rubber ducks, which squeak quietly with every step."
+                    ],
+                    [
+                      "26",
+                      "Everything you wear looks like it was knitted by a loving but catastrophically inept grandmother."
+                    ],
+                    [
+                      "27",
+                      "Your body appears to be inside an enormous fishbowl, with one bored goldfish swimming beside your head."
+                    ],
+                    [
+                      "28",
+                      "You look like a muscular pigeon in an absurdly elaborate suit of armour."
+                    ],
+                    [
+                      "29",
+                      "To you, every cat's meow sounds like a ferocious battle cry, and every dog's bark sounds like a magnificent operatic solo."
+                    ],
+                    [
+                      "30",
+                      "Whenever you open your mouth, a harmless puff of illusory confetti bursts out."
+                    ],
+                    [
+                      "31",
+                      "Your hands appear to be little wooden crocodile heads that occasionally snap at one another."
+                    ],
+                    [
+                      "32",
+                      "You look like a perfectly round version of yourself, with tiny apparent legs scurrying underneath."
+                    ],
+                    [
+                      "33",
+                      "An illusory frog wearing a judge's wig appears and solemnly bangs a gavel every time you disagree with someone."
+                    ],
+                    [
+                      "34",
+                      "Every time you turn around, a brief theatrical curtain appears and opens again."
+                    ],
+                    [
+                      "35",
+                      "Your eyebrows sprout a perfectly trimmed hedge. When someone compliments you, tiny topiary animals appear in it."
+                    ],
+                    [
+                      "36",
+                      "Your reflection insists on looking incredibly glamorous, regardless of your actual appearance."
+                    ],
+                    [
+                      "37",
+                      "Your hair, fur or head sprouts a little row of miniature flags, all inexplicably celebrating your birthday."
+                    ],
+                    [
+                      "38",
+                      "An illusory goose follows you, glaring at anyone who looks as if they might have bread."
+                    ],
+                    [
+                      "39",
+                      "Your voice is accompanied by a tiny choir singing a different note beneath each sentence."
+                    ],
+                    [
+                      "40",
+                      "Your face becomes a crudely painted portrait of itself, complete with visible brushstrokes."
+                    ],
+                    [
+                      "41",
+                      "Your head appears to vanish, leaving your neck and clothes perfectly visible. Everyone can still hear and understand you."
+                    ],
+                    [
+                      "42",
+                      "An illusory cat sits on your shoulder and continuously moves its mouth in apparent imitation of your speech."
+                    ],
+                    [
+                      "43",
+                      "Your clothing looks as though it is underwater, with imaginary seaweed drifting around your waist."
+                    ],
+                    [
+                      "44",
+                      "Your entire body appears upside down while you continue to move normally."
+                    ],
+                    [
+                      "45",
+                      "Your head appears the size of a grape, but your voice remains unchanged."
+                    ],
+                    [
+                      "46",
+                      "For no apparent reason, a banner unfurls above you declaring you the winner of the annual turnip contest."
+                    ],
+                    [
+                      "47",
+                      "Your face has the look of a badly inflated rubber mask. It squeaks whenever you make an expression."
+                    ],
+                    [
+                      "48",
+                      "Every time you sneeze, an illusory egg pops into existence, screams once, and vanishes."
+                    ],
+                    [
+                      "49",
+                      "An invisible tuba accompanies your every attempt at a dramatic entrance."
+                    ],
+                    [
+                      "50",
+                      "You seem to have a wobbling tower of tiny hats on your head, each wearing an even smaller hat."
+                    ],
+                    [
+                      "51",
+                      "A miniature chef appears on your shoulder, tastes your drink, recoils theatrically and writes a furious review."
+                    ],
+                    [
+                      "52",
+                      "You are seized by the conviction that ornamental bushes are the true local currency. You can still recognize and spend actual money."
+                    ],
+                    [
+                      "53",
+                      "You appear to be made of transparent jelly containing an entirely inaccurate cartoon skeleton."
+                    ],
+                    [
+                      "54",
+                      "A tiny illusory musician follows you and plays a sad tune every time you stop talking."
+                    ],
+                    [
+                      "55",
+                      "An illusory naturalist appears and narrates your ordinary movements as though observing a very strange animal in the wild."
+                    ],
+                    [
+                      "56",
+                      "An illusory pair of spectacles on your face keeps sliding down another illusory nose beneath it."
+                    ],
+                    [
+                      "57",
+                      "You look as though you are riding an invisible horse; imaginary coconut shells clop in the background."
+                    ],
+                    [
+                      "58",
+                      "Your fingers resemble ten miniature versions of your own face, each making a disapproving expression."
+                    ],
+                    [
+                      "59",
+                      "You grow two magnificent chicken wings made entirely of illusory cardboard."
+                    ],
+                    [
+                      "60",
+                      "An illusory paper crown appears and changes its inscription to a new, increasingly petty title every minute."
+                    ],
+                    [
+                      "61",
+                      "Your head seems to rotate gently like a weather vane, though you still look and see wherever you intend."
+                    ],
+                    [
+                      "62",
+                      "Your clothes appear to be a giant collection of loose tea bags, each labelled with your name."
+                    ],
+                    [
+                      "63",
+                      "A tiny mushroom with a monocle pops up beside your drink and asks absurd questions about the nature of existence."
+                    ],
+                    [
+                      "64",
+                      "Every time you laugh, a disembodied crowd gives a polite round of applause."
+                    ],
+                    [
+                      "65",
+                      "A tiny illusory door on your forehead opens and shuts; an irritated face peeks out and demands quiet."
+                    ],
+                    [
+                      "66",
+                      "A pet, familiar or nearby mundane object seems to be a celebrated philosopher. Its imaginary wisdom is just baffling nonsense."
+                    ],
+                    [
+                      "67",
+                      "Your tail, or an illusory substitute if you have none, wears a bow tie and conducts nearby conversation like an orchestra."
+                    ],
+                    [
+                      "68",
+                      "Your body appears covered in hundreds of googly eyes, all facing in different directions."
+                    ],
+                    [
+                      "69",
+                      "You are followed by an illusory applause sign that lights up at utterly inappropriate moments."
+                    ],
+                    [
+                      "70",
+                      "A pair of decorative horns detaches from your head and flutters around it like territorial gulls."
+                    ],
+                    [
+                      "71",
+                      "Your torso resembles a wooden barrel with your head awkwardly sticking out of the lid."
+                    ],
+                    [
+                      "72",
+                      "A tiny illusory horse gallops around your feet, periodically stopping to demand a toll."
+                    ],
+                    [
+                      "73",
+                      "Whenever you prepare for an especially heroic action, an illusory transformation sequence surrounds you with ribbons and sparkles and changes your apparent outfit."
+                    ],
+                    [
+                      "74",
+                      "Every time you raise your hand, an illusory puppet gestures a split second later, as if struggling to keep up."
+                    ],
+                    [
+                      "75",
+                      "A small cloud shaped like your face hovers above your head and mimics every expression with a much worse attitude."
+                    ],
+                    [
+                      "76",
+                      "Your clothes seem to be enormous playing cards held together by tiny clothes pegs."
+                    ],
+                    [
+                      "77",
+                      "An illusory skeleton wearing a bowler hat accompanies you and deeply regrets every decision you make."
+                    ],
+                    [
+                      "78",
+                      "When you hiccup, little illusory bubbles in the shape of lemons burst with the sound of a tiny service bell."
+                    ],
+                    [
+                      "79",
+                      "Your eyes grow enormous and cartoonishly expressive, complete with exaggerated blinking."
+                    ],
+                    [
+                      "80",
+                      "An illusory tiny oracle rolls out a scroll containing an absurdly precise prediction about your next sneeze, then runs away."
+                    ],
+                    [
+                      "81",
+                      "You resemble a gigantic walking birthday cake with candles that cannot burn anything."
+                    ],
+                    [
+                      "82",
+                      "A pair of invisible drummers produces a faint roll whenever you pause for emphasis, even when nothing important is happening."
+                    ],
+                    [
+                      "83",
+                      "Your voice becomes that of a gruff pirate accompanied by a second voice that keeps correcting your nautical terminology."
+                    ],
+                    [
+                      "84",
+                      "You appear to be wearing a large furry animal costume whose head is looking the wrong way."
+                    ],
+                    [
+                      "85",
+                      "Your silhouette resembles a scarecrow; imaginary crows periodically land in impossible positions around you."
+                    ],
+                    [
+                      "86",
+                      "Your speech is followed by a delayed echo that solemnly corrects your grammar, whether or not it needs correcting."
+                    ],
+                    [
+                      "87",
+                      "Every step causes a little illusory gravestone to rise behind you, depicting the death of your previous dignity."
+                    ],
+                    [
+                      "88",
+                      "You develop an impossibly tall hairstyle with a tiny illusory adventurer climbing up the side."
+                    ],
+                    [
+                      "89",
+                      "Your body appears made of living embroidery, with tiny stitches rearranging themselves whenever you change expression."
+                    ],
+                    [
+                      "90",
+                      "Your face appears on every nearby mug for a moment whenever someone raises a toast."
+                    ],
+                    [
+                      "91",
+                      "For some reason doors now strike you as a deeply suspicious invention. You can open them normally, but your reflection looks astonished each time."
+                    ],
+                    [
+                      "92",
+                      "You become an animated painting of yourself whose background refuses to match the room."
+                    ],
+                    [
+                      "93",
+                      "All your gestures seem to be performed in absurd slow motion, while your actual movements and actions occur at their normal speed."
+                    ],
+                    [
+                      "94",
+                      "Every time you draw a weapon, tool or other implement, a voice from it cries “NOT AGAIN!”"
+                    ],
+                    [
+                      "95",
+                      "An enormous illusory crab claw rises out of your glass and solemnly shakes your hand before retreating."
+                    ],
+                    [
+                      "96",
+                      "You appear to be a towering, elaborately crowned roast chicken, but your actual form and abilities are unchanged."
+                    ],
+                    [
+                      "97",
+                      "Three miniature copies of you appear and hold a frantic committee meeting about the wisdom of your decision to drink."
+                    ],
+                    [
+                      "98",
+                      "A tiny fey solicitor appears, waves a ludicrously long contract, declares your dignity forfeit and leaves you a vanishing receipt."
+                    ],
+                    [
+                      "99",
+                      "An illusory parade of tiny versions of your companions reenacts your entrance into the tavern, with scandalously exaggerated impressions."
+                    ],
+                    [
+                      "100",
+                      "An elaborate illusory door opens overhead. A formidable fey or fiendish grandmother leans out, takes you gently by the ear and tells mortifying childhood stories until the illusion disappears."
+                    ]
+                  ],
+                  "type": "table"
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Reference",
+              "entries": [
+                "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
+              ]
+            },
+            "{@adventure Go to the tavern brawl|CF-2026-1|7}"
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Appendix: The Tavern Brawl",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "When to use",
+              "entries": [
+                "Drop this scene into any tavern, cantina, saloon or mess hall when players choose to get involved in a brewing dispute or start a fight. No fight is required. Adapt the people involved to the establishment; do not replace its established NPCs or set a plot-critical clue behind the brawl."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Opening",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A chair scrapes back. A broad-shouldered patron puts both palms on a table, staring at the person opposite.",
+                    "“That's the last time you call me a cheat.”",
+                    "The other patron rises, knocking their mug over. A third patron puts an arm between them. Behind the counter, the proprietor barks, “Take it outside, both of you.”",
+                    "If a player is already the cause of the trouble, skip the accusation and start with the proprietor's warning and the aggrieved patron's response. Ask what the players do."
+                  ]
+                },
+                null
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Before the first punch",
+              "entries": [
+                "The dispute is over a gambling debt or an insult. Either party will accept an apology, repayment, a clear explanation, or the chance to walk away without losing face. If the characters suggest a credible peaceful solution, take it. If the outcome is uncertain, one DC 12 Charisma (Persuasion or Intimidation) check settles it on success. On failure the argument continues; the patrons still let the crew leave. Roll Initiative only once someone actually attacks or tries to seize another creature by force."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Encounter at a glance",
+              "entries": [
+                "For four or five level 3–5 PCs, use three Tavern Brawlers and one Tavern Bruiser. For levels 1–2, start with two Brawlers and no Bruiser. For six or more PCs, add one Brawler. Higher-level characters are allowed to end an ordinary bar fight quickly; use local toughs or guards from the adventure only when the fiction warrants it, rather than inflating every patron's HP.",
+                "Pull three ordinary humanoid minis, one burly humanoid mini and one bartender/owner marker; bring a couple of spare patron tokens. Civilians are not opponents.",
+                "Roll one shared initiative for the Brawlers (+1) and one for the Bruiser (+2); PCs roll normally. The proprietor and fleeing patrons do not need their own turns."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Tactics and escalation",
+              "entries": [
+                "The aggressor swings at the target of the dispute. Other brawlers intervene or defend themselves against whoever attacks them; do not automatically make every patron hostile to the whole party. They prefer punches, grabs and shoves; they knock down furniture as they move. The Bruiser guards companions, tries to move opponents toward the exit, and calls it quits when reduced to half HP (11). A Brawler backs off at half HP (5 or fewer) unless cornered. No one attacks an unconscious creature.",
+                "At the end of round 1 the proprietor shouts for everyone to stop; by round 2 noncombatants have cleared to the walls or exits. If it continues after round 3, the proprietor calls for local help. Use the area's established law enforcement if appropriate; otherwise the proprietor locks up and orders the troublemakers out once safe. No extra stat blocks enter automatically.",
+                "If the PCs introduce blades, destructive magic, or deadly force, describe the room recoiling and patrons seeking safety. Opponents retreat rather than fight to the death unless their specific motives justify it. The proprietor may report the incident afterward."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Interactive terrain",
+              "entries": [
+                "Use the local tavern map where one exists. For a blank grid, use the 14 × 10 reference: each square is 5 feet. West entrance A5–A6; east service exit N8–N9. Bar counter C2–L2; behind-bar lane C1–L1. Four 2 × 2 tables D4–E5, H4–I5, D8–E9 and H8–I9. Leave F–G as a clear north–south aisle. The bartender begins G1, the instigator D3, their rival D6, the third patron H6, and Bruiser J5 if used. Place PCs where they were actually sitting or standing.",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/appendices/tavern_brawl_floor_plan.png"
+                  },
+                  "title": "Tavern Brawl — DM Floor Plan",
+                  "width": 1440,
+                  "height": 1150,
+                  "maxWidth": 650
+                },
+                "Overturned table: a creature adjacent to a table may use its action to tip it toward an empty adjacent square. It grants half cover when intervening; its square is difficult terrain. No extra damage.",
+                "Chair, tankard or serving tray: use the normal improvised-weapon rules. If the object is not weapon-equivalent, no proficiency unless a feature grants it; 1d4 damage plus appropriate ability modifier. A thrown improvised weapon has 20/60-foot range. The NPCs use the attacks in their own stat blocks instead of changing their damage case by case.",
+                "Spilled ale: mark one 5-foot square where a substantial spill occurs. A creature crossing it can slow down and treat it as difficult terrain; if it chooses to move through at normal speed, DC 10 Dexterity saving throw or fall Prone. This is an optional encounter hazard.",
+                "Counter: 5 feet of movement plus 5 extra feet to clamber across; no check for an unobstructed counter. The side door remains a clear route out."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Opponents and quick rules",
+              "entries": [
+                "{@creature Tavern Brawler|CFCE2026} — AC 12; HP 11; Initiative +1; Speed 30 ft. Bar-room punch +4, 1d4+2 bludgeoning; Grab/Shove DC 12 Strength or Dexterity (target chooses).",
+                "{@creature Tavern Bruiser|CFCE2026} — AC 13; HP 22; Initiative +2; Speed 30 ft. Heavy swing +5, 1d6+3 bludgeoning; Grab/Shove DC 13 Strength or Dexterity (target chooses).",
+                "Knocking someone out (2024 rules): a melee attack that would drop a creature to 0 HP can instead leave it at 1 HP and Unconscious, starting a Short Rest. It wakes if it regains HP or another creature uses an action and succeeds on a DC 10 Wisdom (Medicine) check to administer first aid. Do not apply this option to purely ranged damage.",
+                "A grappled creature can use its action to attempt Strength (Athletics) or Dexterity (Acrobatics) against the listed escape DC. The normal grapple/shove size and free-hand restrictions apply."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Ending the scene",
+              "entries": [
+                "The brawl ends when the aggressors surrender, separate, withdraw, or are knocked out; it can end immediately if the players talk it down. Allow reasonable apologies and payment for actual damage to restore the proprietor's goodwill. For minor broken mugs and a chair, a few gold pieces total is usually sufficient; assess more only for actual destruction.",
+                "No automatic arrest, reward, or plot clue. Use the local consequences already established in the adventure. A willing character can exit through either door as normal. If it suits the fiction, a patron can offer information, a new friendship, or a grudge after the dust settles."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Optional tie-in: Liv's Drink Table",
+              "entries": [
+                "If a magically unstable drink was already ordered, roll on {@table Liv's Drink Table|CFCE2026} when its effect triggers. The result is cosmetic and doesn't replace or complicate the brawl's combat rules."
+              ]
+            },
+            "{@adventure Go to Liv's Drink Table|CF-2026-1|6}"
+          ]
+        }
+      ]
+    }
+  ],
+  "table": [
+    {
+      "name": "Liv's Drink Table",
+      "source": "CFCE2026",
+      "type": "table",
+      "caption": "Liv's Drink Table",
+      "colLabels": [
+        "d100",
+        "Effect"
+      ],
+      "colStyles": [
+        "col-2 text-center",
+        "col-10"
+      ],
+      "intro": [
+        "Roll 1d100 when the DM calls for an unusual magical-drink effect. Unless the drink specifies another duration, the result lasts 10 minutes; a one-off event ends immediately. A new roll replaces the current result.",
+        "These are temporary magical gags, not changes to game statistics, size category, movement, senses, spellcasting, equipment, conditions, damage, hit points or actual possessions. No permanent creatures or objects are created. The drink itself may have separate rules. If an effect does not fit a creature, swap in a suitable feature or reroll.",
+        "Examples: Nightmare Fuel (fey-magic wine) and Salvagers Special (a magical tavern drink). Adapt the manifestation's flavor to the drink. The table does not determine when a given drink calls for a roll."
+      ],
+      "rows": [
+        [
+          "1",
+          "A leprechaun appears, punches you in the face, yells “That's for last time!” and disappears. The punch leaves no injury."
+        ],
+        [
+          "2",
+          "You look and move like a painted wooden marionette, complete with invisible strings. You retain complete control of your actions."
+        ],
+        [
+          "3",
+          "You speak in the voice of an extremely confident beaver. Your words remain perfectly intelligible."
+        ],
+        [
+          "4",
+          "Your entire body glows a lurid purple. The glow provides no usable illumination."
+        ],
+        [
+          "5",
+          "Two enormous balloon-animal horns sprout from your head and wobble indignantly."
+        ],
+        [
+          "6",
+          "Your head looks like a giant ham with your normal facial features."
+        ],
+        [
+          "7",
+          "A tiny illusory announcer introduces you by an increasingly inaccurate professional wrestling title whenever you enter a room."
+        ],
+        [
+          "8",
+          "Your eyebrows crawl about your forehead like two quarrelling caterpillars."
+        ],
+        [
+          "9",
+          "All your clothing looks as though it has been stitched together from raw sausages."
+        ],
+        [
+          "10",
+          "Your footsteps are accompanied by the sound of a distant, very determined marching band."
+        ],
+        [
+          "11",
+          "Your ears unfold into two enormous paper fans and periodically applaud."
+        ],
+        [
+          "12",
+          "You look like a three-foot-tall pink poodle with a spectacularly stern expression. Your actual size and abilities remain unchanged."
+        ],
+        [
+          "13",
+          "Every time you speak, a miniature version of your head appears beside your mouth and delivers the last word."
+        ],
+        [
+          "14",
+          "Your shadow develops a dance routine and performs it whenever you stand still."
+        ],
+        [
+          "15",
+          "The next frog you see clears its throat and insists that kissing it will restore a royal inheritance. Whether or not you oblige, it is still a frog."
+        ],
+        [
+          "16",
+          "Your voice sounds exactly like someone doing an appallingly bad impression of you."
+        ],
+        [
+          "17",
+          "You appear to have six additional arms, each making a different rude or dismissive gesture."
+        ],
+        [
+          "18",
+          "You develop a long, magnificent moustache that twists itself into particular shapes to express its opinions."
+        ],
+        [
+          "19",
+          "You resemble a chalk drawing that has escaped from a slate; your outline occasionally gets erased and redrawn."
+        ],
+        [
+          "20",
+          "Your teeth appear to orbit your head like a collection of tiny moons."
+        ],
+        [
+          "21",
+          "Every bite of food tastes like horribly overcooked, unseasoned chicken, even the drink you are washing it down with."
+        ],
+        [
+          "22",
+          "Your head resembles a floating balloon, bobbing just above your shoulders on a string."
+        ],
+        [
+          "23",
+          "Every time you blink, your facial features arrange themselves in a slightly different order."
+        ],
+        [
+          "24",
+          "An unseen voice announces “Incorrect!” immediately after you finish a sentence."
+        ],
+        [
+          "25",
+          "Your shoes appear to be giant rubber ducks, which squeak quietly with every step."
+        ],
+        [
+          "26",
+          "Everything you wear looks like it was knitted by a loving but catastrophically inept grandmother."
+        ],
+        [
+          "27",
+          "Your body appears to be inside an enormous fishbowl, with one bored goldfish swimming beside your head."
+        ],
+        [
+          "28",
+          "You look like a muscular pigeon in an absurdly elaborate suit of armour."
+        ],
+        [
+          "29",
+          "To you, every cat's meow sounds like a ferocious battle cry, and every dog's bark sounds like a magnificent operatic solo."
+        ],
+        [
+          "30",
+          "Whenever you open your mouth, a harmless puff of illusory confetti bursts out."
+        ],
+        [
+          "31",
+          "Your hands appear to be little wooden crocodile heads that occasionally snap at one another."
+        ],
+        [
+          "32",
+          "You look like a perfectly round version of yourself, with tiny apparent legs scurrying underneath."
+        ],
+        [
+          "33",
+          "An illusory frog wearing a judge's wig appears and solemnly bangs a gavel every time you disagree with someone."
+        ],
+        [
+          "34",
+          "Every time you turn around, a brief theatrical curtain appears and opens again."
+        ],
+        [
+          "35",
+          "Your eyebrows sprout a perfectly trimmed hedge. When someone compliments you, tiny topiary animals appear in it."
+        ],
+        [
+          "36",
+          "Your reflection insists on looking incredibly glamorous, regardless of your actual appearance."
+        ],
+        [
+          "37",
+          "Your hair, fur or head sprouts a little row of miniature flags, all inexplicably celebrating your birthday."
+        ],
+        [
+          "38",
+          "An illusory goose follows you, glaring at anyone who looks as if they might have bread."
+        ],
+        [
+          "39",
+          "Your voice is accompanied by a tiny choir singing a different note beneath each sentence."
+        ],
+        [
+          "40",
+          "Your face becomes a crudely painted portrait of itself, complete with visible brushstrokes."
+        ],
+        [
+          "41",
+          "Your head appears to vanish, leaving your neck and clothes perfectly visible. Everyone can still hear and understand you."
+        ],
+        [
+          "42",
+          "An illusory cat sits on your shoulder and continuously moves its mouth in apparent imitation of your speech."
+        ],
+        [
+          "43",
+          "Your clothing looks as though it is underwater, with imaginary seaweed drifting around your waist."
+        ],
+        [
+          "44",
+          "Your entire body appears upside down while you continue to move normally."
+        ],
+        [
+          "45",
+          "Your head appears the size of a grape, but your voice remains unchanged."
+        ],
+        [
+          "46",
+          "For no apparent reason, a banner unfurls above you declaring you the winner of the annual turnip contest."
+        ],
+        [
+          "47",
+          "Your face has the look of a badly inflated rubber mask. It squeaks whenever you make an expression."
+        ],
+        [
+          "48",
+          "Every time you sneeze, an illusory egg pops into existence, screams once, and vanishes."
+        ],
+        [
+          "49",
+          "An invisible tuba accompanies your every attempt at a dramatic entrance."
+        ],
+        [
+          "50",
+          "You seem to have a wobbling tower of tiny hats on your head, each wearing an even smaller hat."
+        ],
+        [
+          "51",
+          "A miniature chef appears on your shoulder, tastes your drink, recoils theatrically and writes a furious review."
+        ],
+        [
+          "52",
+          "You are seized by the conviction that ornamental bushes are the true local currency. You can still recognize and spend actual money."
+        ],
+        [
+          "53",
+          "You appear to be made of transparent jelly containing an entirely inaccurate cartoon skeleton."
+        ],
+        [
+          "54",
+          "A tiny illusory musician follows you and plays a sad tune every time you stop talking."
+        ],
+        [
+          "55",
+          "An illusory naturalist appears and narrates your ordinary movements as though observing a very strange animal in the wild."
+        ],
+        [
+          "56",
+          "An illusory pair of spectacles on your face keeps sliding down another illusory nose beneath it."
+        ],
+        [
+          "57",
+          "You look as though you are riding an invisible horse; imaginary coconut shells clop in the background."
+        ],
+        [
+          "58",
+          "Your fingers resemble ten miniature versions of your own face, each making a disapproving expression."
+        ],
+        [
+          "59",
+          "You grow two magnificent chicken wings made entirely of illusory cardboard."
+        ],
+        [
+          "60",
+          "An illusory paper crown appears and changes its inscription to a new, increasingly petty title every minute."
+        ],
+        [
+          "61",
+          "Your head seems to rotate gently like a weather vane, though you still look and see wherever you intend."
+        ],
+        [
+          "62",
+          "Your clothes appear to be a giant collection of loose tea bags, each labelled with your name."
+        ],
+        [
+          "63",
+          "A tiny mushroom with a monocle pops up beside your drink and asks absurd questions about the nature of existence."
+        ],
+        [
+          "64",
+          "Every time you laugh, a disembodied crowd gives a polite round of applause."
+        ],
+        [
+          "65",
+          "A tiny illusory door on your forehead opens and shuts; an irritated face peeks out and demands quiet."
+        ],
+        [
+          "66",
+          "A pet, familiar or nearby mundane object seems to be a celebrated philosopher. Its imaginary wisdom is just baffling nonsense."
+        ],
+        [
+          "67",
+          "Your tail, or an illusory substitute if you have none, wears a bow tie and conducts nearby conversation like an orchestra."
+        ],
+        [
+          "68",
+          "Your body appears covered in hundreds of googly eyes, all facing in different directions."
+        ],
+        [
+          "69",
+          "You are followed by an illusory applause sign that lights up at utterly inappropriate moments."
+        ],
+        [
+          "70",
+          "A pair of decorative horns detaches from your head and flutters around it like territorial gulls."
+        ],
+        [
+          "71",
+          "Your torso resembles a wooden barrel with your head awkwardly sticking out of the lid."
+        ],
+        [
+          "72",
+          "A tiny illusory horse gallops around your feet, periodically stopping to demand a toll."
+        ],
+        [
+          "73",
+          "Whenever you prepare for an especially heroic action, an illusory transformation sequence surrounds you with ribbons and sparkles and changes your apparent outfit."
+        ],
+        [
+          "74",
+          "Every time you raise your hand, an illusory puppet gestures a split second later, as if struggling to keep up."
+        ],
+        [
+          "75",
+          "A small cloud shaped like your face hovers above your head and mimics every expression with a much worse attitude."
+        ],
+        [
+          "76",
+          "Your clothes seem to be enormous playing cards held together by tiny clothes pegs."
+        ],
+        [
+          "77",
+          "An illusory skeleton wearing a bowler hat accompanies you and deeply regrets every decision you make."
+        ],
+        [
+          "78",
+          "When you hiccup, little illusory bubbles in the shape of lemons burst with the sound of a tiny service bell."
+        ],
+        [
+          "79",
+          "Your eyes grow enormous and cartoonishly expressive, complete with exaggerated blinking."
+        ],
+        [
+          "80",
+          "An illusory tiny oracle rolls out a scroll containing an absurdly precise prediction about your next sneeze, then runs away."
+        ],
+        [
+          "81",
+          "You resemble a gigantic walking birthday cake with candles that cannot burn anything."
+        ],
+        [
+          "82",
+          "A pair of invisible drummers produces a faint roll whenever you pause for emphasis, even when nothing important is happening."
+        ],
+        [
+          "83",
+          "Your voice becomes that of a gruff pirate accompanied by a second voice that keeps correcting your nautical terminology."
+        ],
+        [
+          "84",
+          "You appear to be wearing a large furry animal costume whose head is looking the wrong way."
+        ],
+        [
+          "85",
+          "Your silhouette resembles a scarecrow; imaginary crows periodically land in impossible positions around you."
+        ],
+        [
+          "86",
+          "Your speech is followed by a delayed echo that solemnly corrects your grammar, whether or not it needs correcting."
+        ],
+        [
+          "87",
+          "Every step causes a little illusory gravestone to rise behind you, depicting the death of your previous dignity."
+        ],
+        [
+          "88",
+          "You develop an impossibly tall hairstyle with a tiny illusory adventurer climbing up the side."
+        ],
+        [
+          "89",
+          "Your body appears made of living embroidery, with tiny stitches rearranging themselves whenever you change expression."
+        ],
+        [
+          "90",
+          "Your face appears on every nearby mug for a moment whenever someone raises a toast."
+        ],
+        [
+          "91",
+          "For some reason doors now strike you as a deeply suspicious invention. You can open them normally, but your reflection looks astonished each time."
+        ],
+        [
+          "92",
+          "You become an animated painting of yourself whose background refuses to match the room."
+        ],
+        [
+          "93",
+          "All your gestures seem to be performed in absurd slow motion, while your actual movements and actions occur at their normal speed."
+        ],
+        [
+          "94",
+          "Every time you draw a weapon, tool or other implement, a voice from it cries “NOT AGAIN!”"
+        ],
+        [
+          "95",
+          "An enormous illusory crab claw rises out of your glass and solemnly shakes your hand before retreating."
+        ],
+        [
+          "96",
+          "You appear to be a towering, elaborately crowned roast chicken, but your actual form and abilities are unchanged."
+        ],
+        [
+          "97",
+          "Three miniature copies of you appear and hold a frantic committee meeting about the wisdom of your decision to drink."
+        ],
+        [
+          "98",
+          "A tiny fey solicitor appears, waves a ludicrously long contract, declares your dignity forfeit and leaves you a vanishing receipt."
+        ],
+        [
+          "99",
+          "An illusory parade of tiny versions of your companions reenacts your entrance into the tavern, with scandalously exaggerated impressions."
+        ],
+        [
+          "100",
+          "An elaborate illusory door opens overhead. A formidable fey or fiendish grandmother leans out, takes you gently by the ear and tells mortifying childhood stories until the illusion disappears."
+        ]
+      ],
+      "outro": [
+        "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
+      ]
+    }
+  ],
+  "monster": [
+    {
+      "name": "Tavern Brawler",
+      "source": "CFCE2026",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "U"
+      ],
+      "ac": [
+        {
+          "ac": 12,
+          "from": [
+            "{@item Leather Armor|XPHB}"
+          ]
+        }
+      ],
+      "hp": {
+        "average": 11,
+        "formula": "2d8 + 2"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 14,
+      "dex": 12,
+      "con": 12,
+      "int": 10,
+      "wis": 10,
+      "cha": 10,
+      "passive": 10,
+      "languages": [
+        "Common"
+      ],
+      "cr": "1/8",
+      "action": [
+        {
+          "name": "Bar-room Punch",
+          "entries": [
+            "{@atk mw} {@hit 4} to hit, reach 5 feet, one target. {@h}4 ({@damage 1d4 + 2}) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Grab or Shove",
+          "entries": [
+            "One creature within 5 feet that is no more than one size larger must succeed on a {@dc 12} Strength or Dexterity saving throw (target's choice) or be {@condition Grappled} (escape DC 12; one free hand required), pushed 5 feet away, or knocked {@condition Prone}, as the brawler chooses."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tavern Bruiser",
+      "source": "CFCE2026",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "U"
+      ],
+      "ac": [
+        {
+          "ac": 13,
+          "from": [
+            "{@item Leather Armor|XPHB}"
+          ]
+        }
+      ],
+      "hp": {
+        "average": 22,
+        "formula": "4d8 + 4"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 16,
+      "dex": 14,
+      "con": 12,
+      "int": 10,
+      "wis": 10,
+      "cha": 10,
+      "passive": 10,
+      "languages": [
+        "Common"
+      ],
+      "cr": "1/4",
+      "action": [
+        {
+          "name": "Heavy Swing",
+          "entries": [
+            "{@atk mw} {@hit 5} to hit, reach 5 feet, one target. {@h}6 ({@damage 1d6 + 3}) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Grab or Shove",
+          "entries": [
+            "One creature within 5 feet that is no more than one size larger must succeed on a {@dc 13} Strength or Dexterity saving throw (target's choice) or be {@condition Grappled} (escape DC 13; one free hand required), pushed 5 feet away, or knocked {@condition Prone}, as the brawler chooses."
+          ]
+        }
+      ]
+    }
+  ]
+}

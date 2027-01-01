@@ -1,0 +1,2350 @@
+{
+  "$schema": "https://raw.githubusercontent.com/TheGiddyLimit/5etools-utils/master/schema/brew-fast/homebrew.json",
+  "_meta": {
+    "sources": [
+      {
+        "json": "HDP2026",
+        "abbreviation": "AMH",
+        "full": "A Matter of Hospitality",
+        "version": "13.5",
+        "authors": [
+          "Offscreen Worlds"
+        ]
+      }
+    ],
+    "edition": "one",
+    "dateAdded": 1793056800,
+    "dateLastModified": 1798811503
+  },
+  "adventure": [
+    {
+      "name": "A Matter of Hospitality",
+      "id": "HDP-1",
+      "source": "HDP2026",
+      "group": "homebrew",
+      "published": "2026-10-26",
+      "storyline": "Hall One-Shots",
+      "level": {
+        "start": 2,
+        "end": 3
+      },
+      "contents": [
+        {
+          "name": "A Matter of Hospitality",
+          "headers": [
+            "Adventure Overview",
+            "At a Glance",
+            "Maps",
+            "Session Clock",
+            "The Hag's Ritual",
+            "The Hall Outpost",
+            "Hag's Door Warden",
+            "Ground Floor",
+            "The Upstairs Demiplane",
+            "Guest Bedroom",
+            "Dressing Room",
+            "Music Room",
+            "Playroom: Mira",
+            "The Staircase",
+            "The Dinner Party",
+            "Combat Reference",
+            "Breaking the Ritual",
+            "Special Rulings",
+            "Terrain and Miniatures"
+          ]
+        },
+        {
+          "name": "Appendix: Liv's Drink Table",
+          "headers": [
+            "Roll the table",
+            "Reference"
+          ]
+        },
+        {
+          "name": "Appendix: The Tavern Brawl",
+          "headers": [
+            "When to use",
+            "Opening",
+            "Before the first punch",
+            "Encounter at a glance",
+            "Tactics and escalation",
+            "Interactive terrain",
+            "Opponents and quick rules",
+            "Ending the scene",
+            "Optional tie-in: Liv's Drink Table"
+          ]
+        }
+      ]
+    }
+  ],
+  "adventureData": [
+    {
+      "id": "HDP-1",
+      "source": "HDP2026",
+      "data": [
+        {
+          "type": "section",
+          "name": "A Matter of Hospitality",
+          "id": "000",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Adventure Overview",
+              "id": "001",
+              "entries": [
+                "{@i HALL OF HEROES • HALLOWEEN • THREE-HOUR ONE-SHOT}",
+                "A missing child. Three trapped guests. A house preparing a dinner that never begins.",
+                "Levels 2–3 • 3–6 players • one 36×24-inch mat • one combat",
+                "The old hag's enchanted household continues its hospitality ritual: rest, dress, music, play, and dinner. Find Mira, free the imprisoned guests, and end the ritual.",
+                "The upstairs rooms appear in discovery order: Guest Bedroom → Dressing Room → Music Room → Playroom. Their physical doors are interchangeable; once revealed, each room remains in place."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "At a Glance",
+              "id": "002",
+              "entries": [
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Element",
+                    "At the table"
+                  ],
+                  "rows": [
+                    [
+                      "Mat",
+                      "Draw four empty 7×7 rooms and a separate dining island on the single 36×24 mat. Add furnishings as each room is revealed; leave them in place."
+                    ],
+                    [
+                      "Room order",
+                      "Guest Bedroom → Dressing Room → Music Room → Playroom with Mira, regardless of which unopened door is chosen."
+                    ],
+                    [
+                      "New doorway",
+                      "Opening an unexplored upstairs door folds everyone currently upstairs into the next room, just inside its entrance. The doorway closes."
+                    ],
+                    [
+                      "Haunting",
+                      "Doors and boundary breaches loop back into the active room until its haunting is resolved. Afterward, that room becomes safely accessible."
+                    ],
+                    [
+                      "Pacing",
+                      "After an unusually long room, the next unopened door may reveal Mira's Playroom instead of the next haunting."
+                    ],
+                    [
+                      "After Mira",
+                      "All unrevealed rooms are empty and harmless. Previously opened rooms retain their furnishings."
+                    ],
+                    [
+                      "Windows",
+                      "Upstairs windows show an endless demiplane void. Breaching a boundary during an active haunting returns the character to that room."
+                    ],
+                    [
+                      "Dinner",
+                      "The stairway leads directly to the newly prepared dining room. Fight one custom Dinner Golem and two Skeletons; two Dinner Specters are optional."
+                    ],
+                    [
+                      "End",
+                      "Defeating or permanently neutralizing all three original guardians breaks the ritual. Any remaining Specters vanish; the house is cleansed."
+                    ]
+                  ],
+                  "colStyles": [
+                    "col-6",
+                    "col-6"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Maps",
+              "id": "020",
+              "entries": [
+                "Map images are hosted alongside this adventure on GitHub. Each depicts a 36×24-square layout for the ENHANCE mat; they are not printable full-size one-inch grids.",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/the-hags-dinner-party/The_Hags_Dinner_Party_V13_4_DM_36x24.png"
+                  },
+                  "title": "DM one-mat layout (36 × 24 squares)",
+                  "width": 1820,
+                  "height": 1271,
+                  "altText": "DM one-mat layout (36 × 24 squares)",
+                  "imageType": "map",
+                  "id": "hdp-map-dm"
+                },
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/the-hags-dinner-party/The_Hags_Dinner_Party_V13_4_Player_36x24.png"
+                  },
+                  "title": "Player one-mat layout (36 × 24 squares)",
+                  "width": 1820,
+                  "height": 1271,
+                  "altText": "Player one-mat layout (36 × 24 squares)",
+                  "imageType": "mapPlayer",
+                  "id": "hdp-map-player"
+                },
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/the-hags-dinner-party/The_Hags_Dinner_Party_V13_4_Terrain_Overlay.png"
+                  },
+                  "title": "STAHLHAMMERS terrain positioning overlay",
+                  "width": 1820,
+                  "height": 1271,
+                  "altText": "STAHLHAMMERS terrain positioning overlay",
+                  "imageType": "map",
+                  "id": "hdp-terrain-overlay"
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Session Clock",
+              "id": "003",
+              "entries": [
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Segment",
+                    "Planning range"
+                  ],
+                  "rows": [
+                    [
+                      "Hall / arrival / exterior ward",
+                      "20–35 min"
+                    ],
+                    [
+                      "Guest Bedroom",
+                      "20–30 min"
+                    ],
+                    [
+                      "Dressing Room",
+                      "15–25 min"
+                    ],
+                    [
+                      "Music Room",
+                      "15–25 min"
+                    ],
+                    [
+                      "Playroom + Mira",
+                      "5–15 min"
+                    ],
+                    [
+                      "Stair transition",
+                      "2–5 min"
+                    ],
+                    [
+                      "Dinner roleplay + combat",
+                      "35–55 min"
+                    ],
+                    [
+                      "Cleansing + resolution",
+                      "5–10 min"
+                    ],
+                    [
+                      "Bathroom / real interruptions",
+                      "10–20 min"
+                    ]
+                  ],
+                  "colStyles": [
+                    "col-6",
+                    "col-6"
+                  ]
+                },
+                "Ranges include roleplay, investigation, decisions, and moving miniatures. The last row covers breaks and other interruptions."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Hag's Ritual",
+              "id": "004",
+              "entries": [
+                "Old Mother Vale died decades ago, but her hospitality ritual continues: guests must rest, dress, perform, play, and attend dinner. The ordinary ground floor exists on the Material Plane. The staircase crosses into an upstairs demiplane, where doors assign rooms when opened and the house's enchantment loops exits until each haunting is resolved.",
+                "Three former guests remain bound to the ritual. A Flesh Golem and two Skeleton servants enforce dinner preparations. The golem carried Mira upstairs after she entered the house. Destroying or permanently neutralizing the three guardians ends the dinner ritual and releases every remaining spirit. Two spectral echoes may briefly appear during the finale if needed. The other heroes' undead outbreak is unrelated."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Hall Outpost",
+              "id": "005",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Rain rattles against the Hall outpost shutters. Two children stand dripping at the door. “Our friend is missing. Mira went into the old witch’s house. We saw her go inside, and the door wouldn’t open!”"
+                  ]
+                },
+                "Tob admits Mira accepted a dare. Nell saw the door slam after her. They know nothing of the upstairs. The experienced Hall heroes are occupied by an unrelated undead outbreak. The house is ten minutes away.",
+                "Take the skeleton key from your belt and hand it to the players.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“The town left this with us after the hag died. Bring Mira home.”"
+                  ]
+                },
+                "The Hall has ordinary rope, lanterns, blankets, chalk, and crowbars available."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Hag's Door Warden",
+              "id": "006",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A stone face above the front door draws a long, hollow breath. Leaves lie in a perfect circle beneath it."
+                  ]
+                },
+                "Mira passed the ward because the house treats children as invited guests. The door latched behind her. The enchanted key allows its holder to approach safely; other bypasses are possible.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Feature",
+                    "Rule"
+                  ],
+                  "rows": [
+                    [
+                      "Charges",
+                      "20; each activation consumes one charge and creates a Gust of Wind effect lasting up to 1 minute. No recharge or simultaneous stacking."
+                    ],
+                    [
+                      "Trigger",
+                      "An approaching creature within 20 feet without the key triggers the ward, except an invited child."
+                    ],
+                    [
+                      "Effect",
+                      "Fixed line outward from the stone face; 2024 Gust of Wind, save DC 12, no damage."
+                    ],
+                    [
+                      "Key",
+                      "The creature holding the key is exempt. It may be handed between adventurers."
+                    ],
+                    [
+                      "Disable",
+                      "Stone face AC 13, 15 HP; tools, damage, exhausting charges, side approach, or an effective magical method."
+                    ]
+                  ],
+                  "colStyles": [
+                    "col-6",
+                    "col-6"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Ground Floor",
+              "id": "007",
+              "entries": [
+                "The foyer, parlor, kitchen, study, and dining room occupy the ordinary ground floor. Thumping and crying can be heard from upstairs. Before Mira's rescue the dining room is empty and unset. The household prepares it for dinner when the party returns via the staircase portal.",
+                "A character waiting on the ground floor stays there when an upstairs door folds the party. If that character later ascends during an active haunting, the stairs deliver them into the current room."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Upstairs Demiplane",
+              "id": "008",
+              "entries": [
+                "The staircase crosses into an impossibly long upper hallway. Four ordinary-looking doors can be opened in any order; crying can be heard beyond them. The first unexplored door opened reveals the Guest Bedroom, the second the Dressing Room, the third the Music Room, and the fourth the Playroom. Once revealed, each door retains that room permanently. Every upstairs window overlooks endless void.",
+                "When a new upstairs door opens far enough to reveal its interior, the hallway folds everyone currently upstairs into that room, placing them safely just inside the threshold. The door shuts. The room's exit and any breaches through its walls, windows, floor, or ceiling loop into that same room until its haunting ends. Clearing the haunting restores access to the hallway. Characters can freely act inside the room; teleportation within the room works where its spell permits. The loop provides no hallway destination for a local teleport, but an actual planar-travel effect may cross planes according to its spell.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The door swings open. Before anyone can step through, the hallway lurches beneath you. For a heartbeat its walls seem to fold like paper—and suddenly you are all standing inside the room. Behind you, the door slams shut."
+                  ]
+                },
+                "If two unopened doors are opened simultaneously, the first exposed room becomes active and interrupts the second opening. A character arriving from the ground floor during an active haunting appears in that room. Previously cleared rooms remain accessible whenever no haunting is active.",
+                "PACE ADJUSTMENT: If a room consumes so much session time that the dinner finale is at risk, finish that room normally, then have the next unexplored doorway reveal Mira's Playroom. Once Mira agrees to leave, every still-unrevealed room is empty: no guest, trap, or door loop. The ritual releases the guests from skipped hauntings when it breaks."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Guest Bedroom",
+              "id": "009",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A man sits on the edge of a bed, crying. At first he looks perfectly ordinary. An old bearskin rug lies between you and him."
+                  ]
+                },
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“Please! I’ve been in this room for ages! Every time I leave, it’s like I’m wrapped back up! Will you free me?”"
+                  ]
+                },
+                "The guest has no idea that the bearskin rug traps him. He appears ordinary until distressed, when his features grow spectral. The rug remains still until someone steps onto it.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "When",
+                    "Run this"
+                  ],
+                  "rows": [
+                    [
+                      "Trigger",
+                      "First creature stepping onto the real bear rug: DC 12 Dexterity saving throw to spring clear; failure means Restrained by the magical rug."
+                    ],
+                    [
+                      "Rescue",
+                      "A restrained character or adjacent helper may use an action for DC 12 Strength (Athletics) to pull it off; damaging, severing or pinning it also works."
+                    ],
+                    [
+                      "Durability",
+                      "Custom environmental object, AC 12, 12 HP. No extra creature, attacks or separate initiative encounter. No automatic damage."
+                    ],
+                    [
+                      "Freedom",
+                      "As soon as the rug is neutralized the ghost is freed, even if the PCs used an unexpected but reasonable method."
+                    ]
+                  ],
+                  "colStyles": [
+                    "col-6",
+                    "col-6"
+                  ]
+                },
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“Find the girl you seek before she’s trapped as I was.”"
+                  ]
+                },
+                "On release he fades peacefully, the loop ends, and the bedroom remains furnished and safe."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Dressing Room",
+              "id": "010",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A crying woman sits at a vanity among overflowing wardrobes. “Do you know where my friends have gone? Everyone must look their best, I’m told! That’s all I’m told!”"
+                  ]
+                },
+                "Her enchanted shoes drag her back to the vanity when she tries to leave. Removing them causes other garments to intervene: shirts pull over heads, hats settle onto helmets, and brushes tug at hair. Attempts to flee through the looping doorway lead back into the room. The clothing causes no damage or restraints.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Action",
+                    "Effect"
+                  ],
+                  "rows": [
+                    [
+                      "Initial swarm",
+                      "Once per PC, DC 12 Dexterity (Acrobatics) check. On a failure the character acquires an unwanted shirt, hat, hairdo or other absurd clothing; no loss of speed, actions or agency."
+                    ],
+                    [
+                      "Fight the wardrobe",
+                      "Players may tear garments, dodge, barricade wardrobes or otherwise improvise. The swarm persists until the haunting is broken."
+                    ],
+                    [
+                      "Clue, if needed",
+                      "She asks: “Don’t I look ready yet?”"
+                    ],
+                    [
+                      "Solution",
+                      "Someone assures her that she IS ready and invites her to leave. The clothing goes still; any equally persuasive break of the impossible dress code succeeds."
+                    ]
+                  ],
+                  "colStyles": [
+                    "col-6",
+                    "col-6"
+                  ]
+                },
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“Thank you for freeing me, now hurry before the girl’s place at the table is set!”"
+                  ]
+                },
+                "When she accepts that she is ready to leave, or another effective method breaks the dress-code enchantment, the clothes fall still, the guest is freed, and the doorway opens. Furnishings remain."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Music Room",
+              "id": "011",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Three instruments play together: a piano, a violin and a cello, all without musicians. Beside them a crying man struggles to keep pace on his lute. A few notes clash; the music breaks, and the entire performance begins again."
+                  ]
+                },
+                "The lute player is a trapped guest who failed the room's DC 13 Wisdom save long ago. He is genuinely enthralled, compulsively replaying his CORRECT lute part while the piano, violin, and cello follow an INCORRECT master score. He cannot identify the mismatch, and the ritual continually returns him to his chair. Unlike living characters, his binding has no repeat saving throw.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“I know this piece! I’ve played it a thousand times! Why can’t I ever get it right?”"
+                  ]
+                },
+                "Enthralling music: anyone who hears it on arrival makes a DC 13 Wisdom save. On a failure, the listener cannot take purposeful actions while entranced. Repeat the save at the end of each turn; success ends the effect. An ally who uses an action to shake or shield the listener from the music grants an immediate repeat save with Advantage. If everyone fails, the end-of-turn saves continue. Use initiative if tracking turns becomes necessary.",
+                "The WRONG master score stands in the center of the room. The CORRECT complete quartet score is in a leather folio beside the lute player's chair. Comparing them reveals the difference without a check. The characters can retrieve the folio.",
+                "All three accompanying instruments are wooden objects (AC 15): violin 3 HP, cello 4 HP, piano 27 HP. A destroyed or disabled instrument stops playing. The instruments take no creature turns; ordinary object-damage rules apply.",
+                "Shatter damages nonmagical unattended objects in its area, but the three enchanted instruments are magical objects. Shatter's object-damage clause does not automatically damage them. Ordinary attacks and other effective methods can still disable them.",
+                "Any one of these solutions ends the haunting:",
+                {
+                  "type": "list",
+                  "items": [
+                    "Destroy or permanently disable ALL THREE enchanted accompanying instruments (piano, violin, cello). Use the object AC/HP above; destroying one or two does not by itself end the repeating piece.",
+                    "Replace the incorrect master score on the central stand with the correct full quartet score from the lute player’s folio. This uses an ordinary interaction once the characters decide to do it; no Performance check or music literacy required.",
+                    "Join or redirect the piece with ONE successful DC 13 Charisma (Performance) check to bring the accompaniment into harmony with his lute. No separate check for each instrument.",
+                    "Cast Silence so the lute player can no longer hear the compulsory accompaniment. This interrupts the enthralling performance and frees him without destroying the instruments. The silent area must actually block the music reaching him."
+                  ]
+                },
+                "Other effective interventions can resolve the performance. When the music ends, the ghost and any entranced adventurers are freed.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“The table is set, and dinner begins soon. Find the girl before she becomes a permanent dinner guest.”"
+                  ]
+                },
+                "The door opens to the hallway. The instruments and furnishings remain in place."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Playroom: Mira",
+              "id": "012",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The room is full of old toys. A small Halfling girl sits crying on the floor. Dolls line the shelves and carpet. Every doll is looking directly at her. As you enter, their heads slowly turn toward you."
+                  ]
+                },
+                "Mira is alive and frightened. The dolls follow the characters with their eyes but do not attack. Credible reassurance is sufficient for her to leave.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“That big thing grabbed me when I came in. It carried me up here. It said, ‘Here. Stay. Eat. Soon.’ Then it left. I thought it would come back if I tried to go.”"
+                  ]
+                },
+                "Mira can hold a hero's hand or be carried. She has no combat role.",
+                "When she agrees to leave, the door loop ends. Every upstairs room not yet revealed is empty from that point forward; furnishings in the revealed rooms stay."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Staircase",
+              "id": "013",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The moment Mira steps out of the Playroom, all the doors behind you swing shut. The staircase, once impossibly distant, stands only twenty feet away."
+                  ]
+                },
+                "When the adventurers descend:",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Warm light spills through an open doorway where the foyer should be. Beyond it waits a dining room, prepared for guests."
+                  ]
+                },
+                "The staircase portal leads directly to the ground-floor dining room. Any unopened upstairs rooms explored before descending are empty."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Dinner Party",
+              "id": "014",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The dining room is now set for two. A stitched giant sits at one end of the table. One chair stands empty. Two skeleton servants wait nearby. The giant looks at you—and at Mira."
+                  ]
+                },
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“You not sleep, clothes bad, music not ready!”"
+                  ]
+                },
+                "The golem pounds its fist against the table.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“NO DINNER YET! MUST BE READY!”"
+                  ]
+                },
+                "The golem overturns the table and charges. The two Skeleton servants defend it. Roll initiative.",
+                {
+                  "type": "entries",
+                  "name": "Optional: Spectral Dinner Guests",
+                  "entries": [
+                    "During a quick finale with meaningful time remaining, two {@creature Dinner Specter|HDP2026} creatures can emerge from the dining room. Each has AC 12, 11 HP, and Spectral Touch +4 (1d6 Necrotic, no maximum-HP reduction). They are echoes of the ritual, not the guests freed upstairs.",
+                    "Bring in the pair together, normally around round two. They act at the Skeletons' initiative count but take their own turns. They attack adventurers, never Mira. When the golem and both Skeletons are defeated or permanently neutralized, any remaining Specters dissipate."
+                  ]
+                },
+                "The golem fights to kill the intruding adventurers; the Skeletons protect it. None of the guardians or optional Specters target Mira."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Combat Reference",
+              "id": "015",
+              "entries": [
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Party",
+                    "Open this custom 5etools monster",
+                    "Fixed HP",
+                    "Slams / turn"
+                  ],
+                  "rows": [
+                    [
+                      "3 PCs, mostly level 2",
+                      "{@creature Dinner Golem (3 PCs)|HDP2026}",
+                      "55",
+                      "1"
+                    ],
+                    [
+                      "4 PCs, mixed level 2–3",
+                      "{@creature Dinner Golem (4 PCs)|HDP2026}",
+                      "65",
+                      "1"
+                    ],
+                    [
+                      "5 PCs, mixed level 2–3",
+                      "{@creature Dinner Golem (5 PCs)|HDP2026}",
+                      "85",
+                      "1"
+                    ],
+                    [
+                      "6 PCs, mostly level 3",
+                      "{@creature Dinner Golem (6 PCs)|HDP2026}",
+                      "100",
+                      "2"
+                    ]
+                  ],
+                  "colStyles": [
+                    "col-3",
+                    "col-5",
+                    "col-2",
+                    "col-2"
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Creature / miniature",
+                    "Quick reference"
+                  ],
+                  "rows": [
+                    [
+                      "{@creature Skeleton|XMM} #079 and #080",
+                      "AC 14, 13 HP; Shortsword +5 (1d6+3). Vulnerable to bludgeoning. Use normal Skeleton statistics for both miniatures."
+                    ],
+                    [
+                      "Dinner Golem / #142 Ogre miniature",
+                      "AC 9; Slam +7, 2d8+4 Bludgeoning plus 1d8 Lightning. Fire aversion, lightning absorption, immutable form, and magic resistance are on its linked stat block."
+                    ],
+                    [
+                      "2 × {@creature Dinner Specter|HDP2026} / spare tokens",
+                      "Optional; AC 12, 11 HP each; Spectral Touch +4, 1d6 Necrotic, no maximum-HP reduction. Disperse when all three original guardians fall."
+                    ]
+                  ],
+                  "colStyles": [
+                    "col-4",
+                    "col-8"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Breaking the Ritual",
+              "id": "016",
+              "entries": [
+                "Defeating or permanently neutralizing the Dinner Golem and both Skeletons ends the dinner ritual. All remaining trapped guests are released, including those in skipped rooms. Any optional Specters dissipate immediately.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The last guardian falls. The house becomes completely still. From somewhere deep in its timbers comes a long, low sigh. A bell rings once upstairs. Warm golden light creeps along the walls, through the doorframes, and over the ceiling. The cold lifts. A faint scent of flowers replaces the stale air. Doors swing open upstairs; distant voices sound relieved, then fade. Through the dining-room windows, you can see the village again. For the first time in decades, the house is simply a house."
+                  ]
+                },
+                "The demiplane prison dissolves and the house becomes permanently safe. The party can return Mira to the Hall or explore the now-harmless house.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Mira takes the nearest hero’s hand. “Can we go home now?”"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Special Rulings",
+              "id": "017",
+              "entries": [
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Situation",
+                    "Ruling"
+                  ],
+                  "rows": [
+                    [
+                      "The party splits across floors",
+                      "Characters already upstairs fold into the revealed room. Anyone remaining downstairs joins the active room when they ascend."
+                    ],
+                    [
+                      "Two doors opened at once",
+                      "The first threshold exposed establishes the active room; the second opening is interrupted."
+                    ],
+                    [
+                      "Misty Step / local teleportation",
+                      "Misty Step can move its caster to a legal unoccupied space within range and line of sight inside the active room; it cannot bring Mira as a passenger or bypass the active room's looping boundary to reach the hallway or Material Plane. Other local teleportation follows the same room geometry; genuine planar travel follows its own rules."
+                    ],
+                    [
+                      "Trapped guests / Turn Undead",
+                      "The trapped guests are ritual-bound apparitions, not separate Undead creatures with monster stat blocks. Attacking or turning them does not resolve their hauntings. In the finale, Turn Undead works on the two Skeletons and any optional Dinner Specters (all Undead), subject to the normal Wisdom save and conditions, but does not affect the Dinner Golem (Construct)."
+                    ],
+                    [
+                      "Everyone fails Music Room save",
+                      "Repeat the Wisdom save at the end of each turn. An ally's action to interrupt the music grants an immediate save with Advantage."
+                    ],
+                    [
+                      "Command on Dinner Golem",
+                      "2024 Command can target the Dinner Golem: it is a Construct, and the spell does not impose the Charmed condition. Its immunity to Charmed does not negate Command. Roll its Wisdom saving throw with Advantage from Magic Resistance; if it fails, apply the chosen listed command on its next turn."
+                    ],
+                    [
+                      "Dispel Magic and standing magic",
+                      "Dispel Magic can end an active Gust of Wind spell effect from the Door Warden if targeted properly, but does not destroy the device or remove its remaining charges. It does not automatically erase the upstairs demiplane, its standing portal, or the room loops, which are not specified as ongoing spells."
+                    ]
+                  ],
+                  "colStyles": [
+                    "col-6",
+                    "col-6"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Terrain and Miniatures",
+              "id": "018",
+              "entries": [
+                "36 columns × 24 rows at one inch per square. Coordinates identify gridlines measured from the mat's upper-left corner. Draw the fixed room and corridor walls before play and mark thresholds with STAHLHAMMERS pieces.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Zone",
+                    "Gridline coordinates",
+                    "Initial state"
+                  ],
+                  "rows": [
+                    [
+                      "Room A",
+                      "x 4–11, y 2–9",
+                      "Empty; window onto void"
+                    ],
+                    [
+                      "Room B",
+                      "x 12–19, y 2–9",
+                      "Empty; window onto void"
+                    ],
+                    [
+                      "Room C",
+                      "x 20–27, y 2–9",
+                      "Empty; window onto void"
+                    ],
+                    [
+                      "Room D",
+                      "x 17–24, y 15–22",
+                      "Empty; window onto void"
+                    ],
+                    [
+                      "Landing",
+                      "x 1–4, y 9–13",
+                      "Drawn stairs"
+                    ],
+                    [
+                      "Main hall",
+                      "x 4–28, y 9–13",
+                      "Open, long, impossible"
+                    ],
+                    [
+                      "South turn",
+                      "x 24–28, y 13–22",
+                      "Connects to Door D"
+                    ],
+                    [
+                      "Dining island",
+                      "x 29–36, y 8–22",
+                      "EMPTY until finale; cover if visible"
+                    ]
+                  ],
+                  "colStyles": [
+                    "col-4",
+                    "col-4",
+                    "col-4"
+                  ]
+                },
+                "Rooms A–D are 7×7 squares (35×35 feet) and interchangeable. Doors A–C face the main hallway; Door D opens westward from the south passage. The dining island is downstairs on the Material Plane and cannot be crossed from the upstairs grid.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Reveal",
+                    "Terrain kit",
+                    "Placement"
+                  ],
+                  "rows": [
+                    [
+                      "Guest Bedroom",
+                      "Bear rug, AUSPDICE small cabinet #1, drawn bed",
+                      "Rug lies between entrance and guest."
+                    ],
+                    [
+                      "Dressing Room",
+                      "AUSPDICE large bookcase #1, acrylic mirror, clothing markers",
+                      "Wardrobe and vanity around the guest."
+                    ],
+                    [
+                      "Music Room",
+                      "AF634A cabinet/piano, AUSPDICE bookcase #2, paper violin/cello and music markers",
+                      "Wrong master score on central stand; correct folio beside lute player's chair."
+                    ],
+                    [
+                      "Playroom",
+                      "AUSPDICE bookcase #3, chest, paper dolls, Mira #017",
+                      "Mira seated on floor among watching dolls."
+                    ],
+                    [
+                      "Dinner",
+                      "AF634A round table, two chairs, fireplace, #142, #079, #080, optional two Specter markers",
+                      "Set table for two; add finale furnishings when the party arrives."
+                    ]
+                  ],
+                  "colStyles": [
+                    "col-4",
+                    "col-4",
+                    "col-4"
+                  ]
+                },
+                "Furnish each room as it is revealed. Place characters safely inside the doorway, before the rug or other hazard. Keep all walls and previously placed furnishings fixed. Unrevealed rooms remain unfurnished after Mira's rescue."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Appendix: Liv's Drink Table",
+          "entries": [
+            "Roll 1d100 when the DM calls for an unusual magical-drink effect. Unless the drink specifies another duration, the result lasts 10 minutes; a one-off event ends immediately. A new roll replaces the current result.",
+            "These are temporary magical gags, not changes to game statistics, size category, movement, senses, spellcasting, equipment, conditions, damage, hit points or actual possessions. No permanent creatures or objects are created. The drink itself may have separate rules. If an effect does not fit a creature, swap in a suitable feature or reroll.",
+            "Examples: Nightmare Fuel (fey-magic wine) and Salvagers Special (a magical tavern drink). Adapt the manifestation's flavor to the drink. The table does not determine when a given drink calls for a roll.",
+            {
+              "type": "entries",
+              "name": "Roll the table",
+              "entries": [
+                "{@table Liv's Drink Table|HDP2026}",
+                {
+                  "caption": "Liv's Drink Table",
+                  "colLabels": [
+                    "d100",
+                    "Effect"
+                  ],
+                  "colStyles": [
+                    "col-2 text-center",
+                    "col-10"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "A leprechaun appears, punches you in the face, yells “That's for last time!” and disappears. The punch leaves no injury."
+                    ],
+                    [
+                      "2",
+                      "You look and move like a painted wooden marionette, complete with invisible strings. You retain complete control of your actions."
+                    ],
+                    [
+                      "3",
+                      "You speak in the voice of an extremely confident beaver. Your words remain perfectly intelligible."
+                    ],
+                    [
+                      "4",
+                      "Your entire body glows a lurid purple. The glow provides no usable illumination."
+                    ],
+                    [
+                      "5",
+                      "Two enormous balloon-animal horns sprout from your head and wobble indignantly."
+                    ],
+                    [
+                      "6",
+                      "Your head looks like a giant ham with your normal facial features."
+                    ],
+                    [
+                      "7",
+                      "A tiny illusory announcer introduces you by an increasingly inaccurate professional wrestling title whenever you enter a room."
+                    ],
+                    [
+                      "8",
+                      "Your eyebrows crawl about your forehead like two quarrelling caterpillars."
+                    ],
+                    [
+                      "9",
+                      "All your clothing looks as though it has been stitched together from raw sausages."
+                    ],
+                    [
+                      "10",
+                      "Your footsteps are accompanied by the sound of a distant, very determined marching band."
+                    ],
+                    [
+                      "11",
+                      "Your ears unfold into two enormous paper fans and periodically applaud."
+                    ],
+                    [
+                      "12",
+                      "You look like a three-foot-tall pink poodle with a spectacularly stern expression. Your actual size and abilities remain unchanged."
+                    ],
+                    [
+                      "13",
+                      "Every time you speak, a miniature version of your head appears beside your mouth and delivers the last word."
+                    ],
+                    [
+                      "14",
+                      "Your shadow develops a dance routine and performs it whenever you stand still."
+                    ],
+                    [
+                      "15",
+                      "The next frog you see clears its throat and insists that kissing it will restore a royal inheritance. Whether or not you oblige, it is still a frog."
+                    ],
+                    [
+                      "16",
+                      "Your voice sounds exactly like someone doing an appallingly bad impression of you."
+                    ],
+                    [
+                      "17",
+                      "You appear to have six additional arms, each making a different rude or dismissive gesture."
+                    ],
+                    [
+                      "18",
+                      "You develop a long, magnificent moustache that twists itself into particular shapes to express its opinions."
+                    ],
+                    [
+                      "19",
+                      "You resemble a chalk drawing that has escaped from a slate; your outline occasionally gets erased and redrawn."
+                    ],
+                    [
+                      "20",
+                      "Your teeth appear to orbit your head like a collection of tiny moons."
+                    ],
+                    [
+                      "21",
+                      "Every bite of food tastes like horribly overcooked, unseasoned chicken, even the drink you are washing it down with."
+                    ],
+                    [
+                      "22",
+                      "Your head resembles a floating balloon, bobbing just above your shoulders on a string."
+                    ],
+                    [
+                      "23",
+                      "Every time you blink, your facial features arrange themselves in a slightly different order."
+                    ],
+                    [
+                      "24",
+                      "An unseen voice announces “Incorrect!” immediately after you finish a sentence."
+                    ],
+                    [
+                      "25",
+                      "Your shoes appear to be giant rubber ducks, which squeak quietly with every step."
+                    ],
+                    [
+                      "26",
+                      "Everything you wear looks like it was knitted by a loving but catastrophically inept grandmother."
+                    ],
+                    [
+                      "27",
+                      "Your body appears to be inside an enormous fishbowl, with one bored goldfish swimming beside your head."
+                    ],
+                    [
+                      "28",
+                      "You look like a muscular pigeon in an absurdly elaborate suit of armour."
+                    ],
+                    [
+                      "29",
+                      "To you, every cat's meow sounds like a ferocious battle cry, and every dog's bark sounds like a magnificent operatic solo."
+                    ],
+                    [
+                      "30",
+                      "Whenever you open your mouth, a harmless puff of illusory confetti bursts out."
+                    ],
+                    [
+                      "31",
+                      "Your hands appear to be little wooden crocodile heads that occasionally snap at one another."
+                    ],
+                    [
+                      "32",
+                      "You look like a perfectly round version of yourself, with tiny apparent legs scurrying underneath."
+                    ],
+                    [
+                      "33",
+                      "An illusory frog wearing a judge's wig appears and solemnly bangs a gavel every time you disagree with someone."
+                    ],
+                    [
+                      "34",
+                      "Every time you turn around, a brief theatrical curtain appears and opens again."
+                    ],
+                    [
+                      "35",
+                      "Your eyebrows sprout a perfectly trimmed hedge. When someone compliments you, tiny topiary animals appear in it."
+                    ],
+                    [
+                      "36",
+                      "Your reflection insists on looking incredibly glamorous, regardless of your actual appearance."
+                    ],
+                    [
+                      "37",
+                      "Your hair, fur or head sprouts a little row of miniature flags, all inexplicably celebrating your birthday."
+                    ],
+                    [
+                      "38",
+                      "An illusory goose follows you, glaring at anyone who looks as if they might have bread."
+                    ],
+                    [
+                      "39",
+                      "Your voice is accompanied by a tiny choir singing a different note beneath each sentence."
+                    ],
+                    [
+                      "40",
+                      "Your face becomes a crudely painted portrait of itself, complete with visible brushstrokes."
+                    ],
+                    [
+                      "41",
+                      "Your head appears to vanish, leaving your neck and clothes perfectly visible. Everyone can still hear and understand you."
+                    ],
+                    [
+                      "42",
+                      "An illusory cat sits on your shoulder and continuously moves its mouth in apparent imitation of your speech."
+                    ],
+                    [
+                      "43",
+                      "Your clothing looks as though it is underwater, with imaginary seaweed drifting around your waist."
+                    ],
+                    [
+                      "44",
+                      "Your entire body appears upside down while you continue to move normally."
+                    ],
+                    [
+                      "45",
+                      "Your head appears the size of a grape, but your voice remains unchanged."
+                    ],
+                    [
+                      "46",
+                      "For no apparent reason, a banner unfurls above you declaring you the winner of the annual turnip contest."
+                    ],
+                    [
+                      "47",
+                      "Your face has the look of a badly inflated rubber mask. It squeaks whenever you make an expression."
+                    ],
+                    [
+                      "48",
+                      "Every time you sneeze, an illusory egg pops into existence, screams once, and vanishes."
+                    ],
+                    [
+                      "49",
+                      "An invisible tuba accompanies your every attempt at a dramatic entrance."
+                    ],
+                    [
+                      "50",
+                      "You seem to have a wobbling tower of tiny hats on your head, each wearing an even smaller hat."
+                    ],
+                    [
+                      "51",
+                      "A miniature chef appears on your shoulder, tastes your drink, recoils theatrically and writes a furious review."
+                    ],
+                    [
+                      "52",
+                      "You are seized by the conviction that ornamental bushes are the true local currency. You can still recognize and spend actual money."
+                    ],
+                    [
+                      "53",
+                      "You appear to be made of transparent jelly containing an entirely inaccurate cartoon skeleton."
+                    ],
+                    [
+                      "54",
+                      "A tiny illusory musician follows you and plays a sad tune every time you stop talking."
+                    ],
+                    [
+                      "55",
+                      "An illusory naturalist appears and narrates your ordinary movements as though observing a very strange animal in the wild."
+                    ],
+                    [
+                      "56",
+                      "An illusory pair of spectacles on your face keeps sliding down another illusory nose beneath it."
+                    ],
+                    [
+                      "57",
+                      "You look as though you are riding an invisible horse; imaginary coconut shells clop in the background."
+                    ],
+                    [
+                      "58",
+                      "Your fingers resemble ten miniature versions of your own face, each making a disapproving expression."
+                    ],
+                    [
+                      "59",
+                      "You grow two magnificent chicken wings made entirely of illusory cardboard."
+                    ],
+                    [
+                      "60",
+                      "An illusory paper crown appears and changes its inscription to a new, increasingly petty title every minute."
+                    ],
+                    [
+                      "61",
+                      "Your head seems to rotate gently like a weather vane, though you still look and see wherever you intend."
+                    ],
+                    [
+                      "62",
+                      "Your clothes appear to be a giant collection of loose tea bags, each labelled with your name."
+                    ],
+                    [
+                      "63",
+                      "A tiny mushroom with a monocle pops up beside your drink and asks absurd questions about the nature of existence."
+                    ],
+                    [
+                      "64",
+                      "Every time you laugh, a disembodied crowd gives a polite round of applause."
+                    ],
+                    [
+                      "65",
+                      "A tiny illusory door on your forehead opens and shuts; an irritated face peeks out and demands quiet."
+                    ],
+                    [
+                      "66",
+                      "A pet, familiar or nearby mundane object seems to be a celebrated philosopher. Its imaginary wisdom is just baffling nonsense."
+                    ],
+                    [
+                      "67",
+                      "Your tail, or an illusory substitute if you have none, wears a bow tie and conducts nearby conversation like an orchestra."
+                    ],
+                    [
+                      "68",
+                      "Your body appears covered in hundreds of googly eyes, all facing in different directions."
+                    ],
+                    [
+                      "69",
+                      "You are followed by an illusory applause sign that lights up at utterly inappropriate moments."
+                    ],
+                    [
+                      "70",
+                      "A pair of decorative horns detaches from your head and flutters around it like territorial gulls."
+                    ],
+                    [
+                      "71",
+                      "Your torso resembles a wooden barrel with your head awkwardly sticking out of the lid."
+                    ],
+                    [
+                      "72",
+                      "A tiny illusory horse gallops around your feet, periodically stopping to demand a toll."
+                    ],
+                    [
+                      "73",
+                      "Whenever you prepare for an especially heroic action, an illusory transformation sequence surrounds you with ribbons and sparkles and changes your apparent outfit."
+                    ],
+                    [
+                      "74",
+                      "Every time you raise your hand, an illusory puppet gestures a split second later, as if struggling to keep up."
+                    ],
+                    [
+                      "75",
+                      "A small cloud shaped like your face hovers above your head and mimics every expression with a much worse attitude."
+                    ],
+                    [
+                      "76",
+                      "Your clothes seem to be enormous playing cards held together by tiny clothes pegs."
+                    ],
+                    [
+                      "77",
+                      "An illusory skeleton wearing a bowler hat accompanies you and deeply regrets every decision you make."
+                    ],
+                    [
+                      "78",
+                      "When you hiccup, little illusory bubbles in the shape of lemons burst with the sound of a tiny service bell."
+                    ],
+                    [
+                      "79",
+                      "Your eyes grow enormous and cartoonishly expressive, complete with exaggerated blinking."
+                    ],
+                    [
+                      "80",
+                      "An illusory tiny oracle rolls out a scroll containing an absurdly precise prediction about your next sneeze, then runs away."
+                    ],
+                    [
+                      "81",
+                      "You resemble a gigantic walking birthday cake with candles that cannot burn anything."
+                    ],
+                    [
+                      "82",
+                      "A pair of invisible drummers produces a faint roll whenever you pause for emphasis, even when nothing important is happening."
+                    ],
+                    [
+                      "83",
+                      "Your voice becomes that of a gruff pirate accompanied by a second voice that keeps correcting your nautical terminology."
+                    ],
+                    [
+                      "84",
+                      "You appear to be wearing a large furry animal costume whose head is looking the wrong way."
+                    ],
+                    [
+                      "85",
+                      "Your silhouette resembles a scarecrow; imaginary crows periodically land in impossible positions around you."
+                    ],
+                    [
+                      "86",
+                      "Your speech is followed by a delayed echo that solemnly corrects your grammar, whether or not it needs correcting."
+                    ],
+                    [
+                      "87",
+                      "Every step causes a little illusory gravestone to rise behind you, depicting the death of your previous dignity."
+                    ],
+                    [
+                      "88",
+                      "You develop an impossibly tall hairstyle with a tiny illusory adventurer climbing up the side."
+                    ],
+                    [
+                      "89",
+                      "Your body appears made of living embroidery, with tiny stitches rearranging themselves whenever you change expression."
+                    ],
+                    [
+                      "90",
+                      "Your face appears on every nearby mug for a moment whenever someone raises a toast."
+                    ],
+                    [
+                      "91",
+                      "For some reason doors now strike you as a deeply suspicious invention. You can open them normally, but your reflection looks astonished each time."
+                    ],
+                    [
+                      "92",
+                      "You become an animated painting of yourself whose background refuses to match the room."
+                    ],
+                    [
+                      "93",
+                      "All your gestures seem to be performed in absurd slow motion, while your actual movements and actions occur at their normal speed."
+                    ],
+                    [
+                      "94",
+                      "Every time you draw a weapon, tool or other implement, a voice from it cries “NOT AGAIN!”"
+                    ],
+                    [
+                      "95",
+                      "An enormous illusory crab claw rises out of your glass and solemnly shakes your hand before retreating."
+                    ],
+                    [
+                      "96",
+                      "You appear to be a towering, elaborately crowned roast chicken, but your actual form and abilities are unchanged."
+                    ],
+                    [
+                      "97",
+                      "Three miniature copies of you appear and hold a frantic committee meeting about the wisdom of your decision to drink."
+                    ],
+                    [
+                      "98",
+                      "A tiny fey solicitor appears, waves a ludicrously long contract, declares your dignity forfeit and leaves you a vanishing receipt."
+                    ],
+                    [
+                      "99",
+                      "An illusory parade of tiny versions of your companions reenacts your entrance into the tavern, with scandalously exaggerated impressions."
+                    ],
+                    [
+                      "100",
+                      "An elaborate illusory door opens overhead. A formidable fey or fiendish grandmother leans out, takes you gently by the ear and tells mortifying childhood stories until the illusion disappears."
+                    ]
+                  ],
+                  "type": "table"
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Reference",
+              "entries": [
+                "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
+              ]
+            },
+            "{@adventure Go to the tavern brawl|HDP-1|2}"
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Appendix: The Tavern Brawl",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "When to use",
+              "entries": [
+                "Drop this scene into any tavern, cantina, saloon or mess hall when players choose to get involved in a brewing dispute or start a fight. No fight is required. Adapt the people involved to the establishment; do not replace its established NPCs or set a plot-critical clue behind the brawl."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Opening",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A chair scrapes back. A broad-shouldered patron puts both palms on a table, staring at the person opposite.",
+                    "“That's the last time you call me a cheat.”",
+                    "The other patron rises, knocking their mug over. A third patron puts an arm between them. Behind the counter, the proprietor barks, “Take it outside, both of you.”",
+                    "If a player is already the cause of the trouble, skip the accusation and start with the proprietor's warning and the aggrieved patron's response. Ask what the players do."
+                  ]
+                },
+                null
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Before the first punch",
+              "entries": [
+                "The dispute is over a gambling debt or an insult. Either party will accept an apology, repayment, a clear explanation, or the chance to walk away without losing face. If the characters suggest a credible peaceful solution, take it. If the outcome is uncertain, one DC 12 Charisma (Persuasion or Intimidation) check settles it on success. On failure the argument continues; the patrons still let the crew leave. Roll Initiative only once someone actually attacks or tries to seize another creature by force."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Encounter at a glance",
+              "entries": [
+                "For four or five level 3–5 PCs, use three Tavern Brawlers and one Tavern Bruiser. For levels 1–2, start with two Brawlers and no Bruiser. For six or more PCs, add one Brawler. Higher-level characters are allowed to end an ordinary bar fight quickly; use local toughs or guards from the adventure only when the fiction warrants it, rather than inflating every patron's HP.",
+                "Pull three ordinary humanoid minis, one burly humanoid mini and one bartender/owner marker; bring a couple of spare patron tokens. Civilians are not opponents.",
+                "Roll one shared initiative for the Brawlers (+1) and one for the Bruiser (+2); PCs roll normally. The proprietor and fleeing patrons do not need their own turns."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Tactics and escalation",
+              "entries": [
+                "The aggressor swings at the target of the dispute. Other brawlers intervene or defend themselves against whoever attacks them; do not automatically make every patron hostile to the whole party. They prefer punches, grabs and shoves; they knock down furniture as they move. The Bruiser guards companions, tries to move opponents toward the exit, and calls it quits when reduced to half HP (11). A Brawler backs off at half HP (5 or fewer) unless cornered. No one attacks an unconscious creature.",
+                "At the end of round 1 the proprietor shouts for everyone to stop; by round 2 noncombatants have cleared to the walls or exits. If it continues after round 3, the proprietor calls for local help. Use the area's established law enforcement if appropriate; otherwise the proprietor locks up and orders the troublemakers out once safe. No extra stat blocks enter automatically.",
+                "If the PCs introduce blades, destructive magic, or deadly force, describe the room recoiling and patrons seeking safety. Opponents retreat rather than fight to the death unless their specific motives justify it. The proprietor may report the incident afterward."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Interactive terrain",
+              "entries": [
+                "Use the local tavern map where one exists. For a blank grid, use the 14 × 10 reference: each square is 5 feet. West entrance A5–A6; east service exit N8–N9. Bar counter C2–L2; behind-bar lane C1–L1. Four 2 × 2 tables D4–E5, H4–I5, D8–E9 and H8–I9. Leave F–G as a clear north–south aisle. The bartender begins G1, the instigator D3, their rival D6, the third patron H6, and Bruiser J5 if used. Place PCs where they were actually sitting or standing.",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/appendices/tavern_brawl_floor_plan.png"
+                  },
+                  "title": "Tavern Brawl — DM Floor Plan",
+                  "width": 1440,
+                  "height": 1150,
+                  "maxWidth": 650
+                },
+                "Overturned table: a creature adjacent to a table may use its action to tip it toward an empty adjacent square. It grants half cover when intervening; its square is difficult terrain. No extra damage.",
+                "Chair, tankard or serving tray: use the normal improvised-weapon rules. If the object is not weapon-equivalent, no proficiency unless a feature grants it; 1d4 damage plus appropriate ability modifier. A thrown improvised weapon has 20/60-foot range. The NPCs use the attacks in their own stat blocks instead of changing their damage case by case.",
+                "Spilled ale: mark one 5-foot square where a substantial spill occurs. A creature crossing it can slow down and treat it as difficult terrain; if it chooses to move through at normal speed, DC 10 Dexterity saving throw or fall Prone. This is an optional encounter hazard.",
+                "Counter: 5 feet of movement plus 5 extra feet to clamber across; no check for an unobstructed counter. The side door remains a clear route out."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Opponents and quick rules",
+              "entries": [
+                "{@creature Tavern Brawler|HDP2026} — AC 12; HP 11; Initiative +1; Speed 30 ft. Bar-room punch +4, 1d4+2 bludgeoning; Grab/Shove DC 12 Strength or Dexterity (target chooses).",
+                "{@creature Tavern Bruiser|HDP2026} — AC 13; HP 22; Initiative +2; Speed 30 ft. Heavy swing +5, 1d6+3 bludgeoning; Grab/Shove DC 13 Strength or Dexterity (target chooses).",
+                "Knocking someone out (2024 rules): a melee attack that would drop a creature to 0 HP can instead leave it at 1 HP and Unconscious, starting a Short Rest. It wakes if it regains HP or another creature uses an action and succeeds on a DC 10 Wisdom (Medicine) check to administer first aid. Do not apply this option to purely ranged damage.",
+                "A grappled creature can use its action to attempt Strength (Athletics) or Dexterity (Acrobatics) against the listed escape DC. The normal grapple/shove size and free-hand restrictions apply."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Ending the scene",
+              "entries": [
+                "The brawl ends when the aggressors surrender, separate, withdraw, or are knocked out; it can end immediately if the players talk it down. Allow reasonable apologies and payment for actual damage to restore the proprietor's goodwill. For minor broken mugs and a chair, a few gold pieces total is usually sufficient; assess more only for actual destruction.",
+                "No automatic arrest, reward, or plot clue. Use the local consequences already established in the adventure. A willing character can exit through either door as normal. If it suits the fiction, a patron can offer information, a new friendship, or a grudge after the dust settles."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Optional tie-in: Liv's Drink Table",
+              "entries": [
+                "If a magically unstable drink was already ordered, roll on {@table Liv's Drink Table|HDP2026} when its effect triggers. The result is cosmetic and doesn't replace or complicate the brawl's combat rules."
+              ]
+            },
+            "{@adventure Go to Liv's Drink Table|HDP-1|1}"
+          ]
+        }
+      ]
+    }
+  ],
+  "monster": [
+    {
+      "name": "Dinner Golem (3 PCs)",
+      "source": "HDP2026",
+      "size": [
+        "M"
+      ],
+      "type": "construct",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        9
+      ],
+      "hp": {
+        "average": 55,
+        "formula": "55"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 19,
+      "dex": 9,
+      "con": 18,
+      "int": 6,
+      "wis": 10,
+      "cha": 5,
+      "senses": [
+        "Darkvision 60 ft."
+      ],
+      "passive": 10,
+      "immune": [
+        "lightning",
+        "poison"
+      ],
+      "conditionImmune": [
+        "charmed",
+        "exhaustion",
+        "frightened",
+        "paralyzed",
+        "petrified",
+        "poisoned"
+      ],
+      "languages": [
+        "understands Common plus one other language; speaks only short, broken phrases (custom)"
+      ],
+      "cr": "5",
+      "trait": [
+        {
+          "name": "Aversion to Fire",
+          "entries": [
+            "After it takes Fire damage, the golem has Disadvantage on attacks and ability checks until the end of its next turn."
+          ]
+        },
+        {
+          "name": "Immutable Form",
+          "entries": [
+            "The golem cannot change its shape."
+          ]
+        },
+        {
+          "name": "Lightning Absorption",
+          "entries": [
+            "Lightning damage heals the golem by the damage amount instead of harming it; healing cannot exceed its maximum HP."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The golem has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Attack",
+          "entries": [
+            "The golem makes 1 Slam attack."
+          ]
+        },
+        {
+          "name": "Slam",
+          "entries": [
+            "{@atkr m} {@hit 7}, reach 5 ft. {@h}13 ({@damage 2d8 + 4}) Bludgeoning damage plus 4 ({@damage 1d8}) Lightning damage."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dinner Golem (4 PCs)",
+      "source": "HDP2026",
+      "size": [
+        "M"
+      ],
+      "type": "construct",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        9
+      ],
+      "hp": {
+        "average": 65,
+        "formula": "65"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 19,
+      "dex": 9,
+      "con": 18,
+      "int": 6,
+      "wis": 10,
+      "cha": 5,
+      "senses": [
+        "Darkvision 60 ft."
+      ],
+      "passive": 10,
+      "immune": [
+        "lightning",
+        "poison"
+      ],
+      "conditionImmune": [
+        "charmed",
+        "exhaustion",
+        "frightened",
+        "paralyzed",
+        "petrified",
+        "poisoned"
+      ],
+      "languages": [
+        "understands Common plus one other language; speaks only short, broken phrases (custom)"
+      ],
+      "cr": "5",
+      "trait": [
+        {
+          "name": "Aversion to Fire",
+          "entries": [
+            "After it takes Fire damage, the golem has Disadvantage on attacks and ability checks until the end of its next turn."
+          ]
+        },
+        {
+          "name": "Immutable Form",
+          "entries": [
+            "The golem cannot change its shape."
+          ]
+        },
+        {
+          "name": "Lightning Absorption",
+          "entries": [
+            "Lightning damage heals the golem by the damage amount instead of harming it; healing cannot exceed its maximum HP."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The golem has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Attack",
+          "entries": [
+            "The golem makes 1 Slam attack."
+          ]
+        },
+        {
+          "name": "Slam",
+          "entries": [
+            "{@atkr m} {@hit 7}, reach 5 ft. {@h}13 ({@damage 2d8 + 4}) Bludgeoning damage plus 4 ({@damage 1d8}) Lightning damage."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dinner Golem (5 PCs)",
+      "source": "HDP2026",
+      "size": [
+        "M"
+      ],
+      "type": "construct",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        9
+      ],
+      "hp": {
+        "average": 85,
+        "formula": "85"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 19,
+      "dex": 9,
+      "con": 18,
+      "int": 6,
+      "wis": 10,
+      "cha": 5,
+      "senses": [
+        "Darkvision 60 ft."
+      ],
+      "passive": 10,
+      "immune": [
+        "lightning",
+        "poison"
+      ],
+      "conditionImmune": [
+        "charmed",
+        "exhaustion",
+        "frightened",
+        "paralyzed",
+        "petrified",
+        "poisoned"
+      ],
+      "languages": [
+        "understands Common plus one other language; speaks only short, broken phrases (custom)"
+      ],
+      "cr": "5",
+      "trait": [
+        {
+          "name": "Aversion to Fire",
+          "entries": [
+            "After it takes Fire damage, the golem has Disadvantage on attacks and ability checks until the end of its next turn."
+          ]
+        },
+        {
+          "name": "Immutable Form",
+          "entries": [
+            "The golem cannot change its shape."
+          ]
+        },
+        {
+          "name": "Lightning Absorption",
+          "entries": [
+            "Lightning damage heals the golem by the damage amount instead of harming it; healing cannot exceed its maximum HP."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The golem has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Attack",
+          "entries": [
+            "The golem makes 1 Slam attack."
+          ]
+        },
+        {
+          "name": "Slam",
+          "entries": [
+            "{@atkr m} {@hit 7}, reach 5 ft. {@h}13 ({@damage 2d8 + 4}) Bludgeoning damage plus 4 ({@damage 1d8}) Lightning damage."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dinner Golem (6 PCs)",
+      "source": "HDP2026",
+      "size": [
+        "M"
+      ],
+      "type": "construct",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        9
+      ],
+      "hp": {
+        "average": 100,
+        "formula": "100"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 19,
+      "dex": 9,
+      "con": 18,
+      "int": 6,
+      "wis": 10,
+      "cha": 5,
+      "senses": [
+        "Darkvision 60 ft."
+      ],
+      "passive": 10,
+      "immune": [
+        "lightning",
+        "poison"
+      ],
+      "conditionImmune": [
+        "charmed",
+        "exhaustion",
+        "frightened",
+        "paralyzed",
+        "petrified",
+        "poisoned"
+      ],
+      "languages": [
+        "understands Common plus one other language; speaks only short, broken phrases (custom)"
+      ],
+      "cr": "5",
+      "trait": [
+        {
+          "name": "Aversion to Fire",
+          "entries": [
+            "After it takes Fire damage, the golem has Disadvantage on attacks and ability checks until the end of its next turn."
+          ]
+        },
+        {
+          "name": "Immutable Form",
+          "entries": [
+            "The golem cannot change its shape."
+          ]
+        },
+        {
+          "name": "Lightning Absorption",
+          "entries": [
+            "Lightning damage heals the golem by the damage amount instead of harming it; healing cannot exceed its maximum HP."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries": [
+            "The golem has Advantage on saving throws against spells and other magical effects."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "The golem makes 2 Slam attacks."
+          ]
+        },
+        {
+          "name": "Slam",
+          "entries": [
+            "{@atkr m} {@hit 7}, reach 5 ft. {@h}13 ({@damage 2d8 + 4}) Bludgeoning damage plus 4 ({@damage 1d8}) Lightning damage."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dinner Specter",
+      "source": "HDP2026",
+      "size": [
+        "M"
+      ],
+      "type": "undead",
+      "alignment": [
+        "C",
+        "E"
+      ],
+      "ac": [
+        12
+      ],
+      "hp": {
+        "average": 11,
+        "formula": "11"
+      },
+      "speed": {
+        "walk": 30,
+        "fly": {
+          "number": 50,
+          "condition": "(hover)"
+        }
+      },
+      "str": 1,
+      "dex": 14,
+      "con": 11,
+      "int": 10,
+      "wis": 10,
+      "cha": 11,
+      "senses": [
+        "darkvision 60 ft."
+      ],
+      "passive": 10,
+      "resist": [
+        "acid",
+        "bludgeoning",
+        "cold",
+        "fire",
+        "lightning",
+        "piercing",
+        "slashing",
+        "thunder"
+      ],
+      "immune": [
+        "necrotic",
+        "poison"
+      ],
+      "conditionImmune": [
+        "charmed",
+        "exhaustion",
+        "grappled",
+        "paralyzed",
+        "petrified",
+        "poisoned",
+        "prone",
+        "restrained",
+        "unconscious"
+      ],
+      "languages": [
+        "understands Common plus one other language but cannot speak"
+      ],
+      "cr": "1",
+      "trait": [
+        {
+          "name": "Incorporeal Movement",
+          "entries": [
+            "The specter can move through other creatures and objects as if they were Difficult Terrain. It takes 5 ({@damage 1d10}) Force damage if it ends its turn inside an object."
+          ]
+        },
+        {
+          "name": "Sunlight Sensitivity",
+          "entries": [
+            "While in sunlight, the specter has Disadvantage on ability checks and attack rolls."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Spectral Touch",
+          "entries": [
+            "{@atkr m} {@hit 4}, reach 5 ft. {@h}3 ({@damage 1d6}) Necrotic damage. This attack does not reduce the target’s Hit Point maximum."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tavern Brawler",
+      "source": "HDP2026",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "U"
+      ],
+      "ac": [
+        {
+          "ac": 12,
+          "from": [
+            "{@item Leather Armor|XPHB}"
+          ]
+        }
+      ],
+      "hp": {
+        "average": 11,
+        "formula": "2d8 + 2"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 14,
+      "dex": 12,
+      "con": 12,
+      "int": 10,
+      "wis": 10,
+      "cha": 10,
+      "passive": 10,
+      "languages": [
+        "Common"
+      ],
+      "cr": "1/8",
+      "action": [
+        {
+          "name": "Bar-room Punch",
+          "entries": [
+            "{@atk mw} {@hit 4} to hit, reach 5 feet, one target. {@h}4 ({@damage 1d4 + 2}) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Grab or Shove",
+          "entries": [
+            "One creature within 5 feet that is no more than one size larger must succeed on a {@dc 12} Strength or Dexterity saving throw (target's choice) or be {@condition Grappled} (escape DC 12; one free hand required), pushed 5 feet away, or knocked {@condition Prone}, as the brawler chooses."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tavern Bruiser",
+      "source": "HDP2026",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "U"
+      ],
+      "ac": [
+        {
+          "ac": 13,
+          "from": [
+            "{@item Leather Armor|XPHB}"
+          ]
+        }
+      ],
+      "hp": {
+        "average": 22,
+        "formula": "4d8 + 4"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 16,
+      "dex": 14,
+      "con": 12,
+      "int": 10,
+      "wis": 10,
+      "cha": 10,
+      "passive": 10,
+      "languages": [
+        "Common"
+      ],
+      "cr": "1/4",
+      "action": [
+        {
+          "name": "Heavy Swing",
+          "entries": [
+            "{@atk mw} {@hit 5} to hit, reach 5 feet, one target. {@h}6 ({@damage 1d6 + 3}) bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Grab or Shove",
+          "entries": [
+            "One creature within 5 feet that is no more than one size larger must succeed on a {@dc 13} Strength or Dexterity saving throw (target's choice) or be {@condition Grappled} (escape DC 13; one free hand required), pushed 5 feet away, or knocked {@condition Prone}, as the brawler chooses."
+          ]
+        }
+      ]
+    }
+  ],
+  "table": [
+    {
+      "name": "Liv's Drink Table",
+      "source": "HDP2026",
+      "type": "table",
+      "caption": "Liv's Drink Table",
+      "colLabels": [
+        "d100",
+        "Effect"
+      ],
+      "colStyles": [
+        "col-2 text-center",
+        "col-10"
+      ],
+      "intro": [
+        "Roll 1d100 when the DM calls for an unusual magical-drink effect. Unless the drink specifies another duration, the result lasts 10 minutes; a one-off event ends immediately. A new roll replaces the current result.",
+        "These are temporary magical gags, not changes to game statistics, size category, movement, senses, spellcasting, equipment, conditions, damage, hit points or actual possessions. No permanent creatures or objects are created. The drink itself may have separate rules. If an effect does not fit a creature, swap in a suitable feature or reroll.",
+        "Examples: Nightmare Fuel (fey-magic wine) and Salvagers Special (a magical tavern drink). Adapt the manifestation's flavor to the drink. The table does not determine when a given drink calls for a roll."
+      ],
+      "rows": [
+        [
+          "1",
+          "A leprechaun appears, punches you in the face, yells “That's for last time!” and disappears. The punch leaves no injury."
+        ],
+        [
+          "2",
+          "You look and move like a painted wooden marionette, complete with invisible strings. You retain complete control of your actions."
+        ],
+        [
+          "3",
+          "You speak in the voice of an extremely confident beaver. Your words remain perfectly intelligible."
+        ],
+        [
+          "4",
+          "Your entire body glows a lurid purple. The glow provides no usable illumination."
+        ],
+        [
+          "5",
+          "Two enormous balloon-animal horns sprout from your head and wobble indignantly."
+        ],
+        [
+          "6",
+          "Your head looks like a giant ham with your normal facial features."
+        ],
+        [
+          "7",
+          "A tiny illusory announcer introduces you by an increasingly inaccurate professional wrestling title whenever you enter a room."
+        ],
+        [
+          "8",
+          "Your eyebrows crawl about your forehead like two quarrelling caterpillars."
+        ],
+        [
+          "9",
+          "All your clothing looks as though it has been stitched together from raw sausages."
+        ],
+        [
+          "10",
+          "Your footsteps are accompanied by the sound of a distant, very determined marching band."
+        ],
+        [
+          "11",
+          "Your ears unfold into two enormous paper fans and periodically applaud."
+        ],
+        [
+          "12",
+          "You look like a three-foot-tall pink poodle with a spectacularly stern expression. Your actual size and abilities remain unchanged."
+        ],
+        [
+          "13",
+          "Every time you speak, a miniature version of your head appears beside your mouth and delivers the last word."
+        ],
+        [
+          "14",
+          "Your shadow develops a dance routine and performs it whenever you stand still."
+        ],
+        [
+          "15",
+          "The next frog you see clears its throat and insists that kissing it will restore a royal inheritance. Whether or not you oblige, it is still a frog."
+        ],
+        [
+          "16",
+          "Your voice sounds exactly like someone doing an appallingly bad impression of you."
+        ],
+        [
+          "17",
+          "You appear to have six additional arms, each making a different rude or dismissive gesture."
+        ],
+        [
+          "18",
+          "You develop a long, magnificent moustache that twists itself into particular shapes to express its opinions."
+        ],
+        [
+          "19",
+          "You resemble a chalk drawing that has escaped from a slate; your outline occasionally gets erased and redrawn."
+        ],
+        [
+          "20",
+          "Your teeth appear to orbit your head like a collection of tiny moons."
+        ],
+        [
+          "21",
+          "Every bite of food tastes like horribly overcooked, unseasoned chicken, even the drink you are washing it down with."
+        ],
+        [
+          "22",
+          "Your head resembles a floating balloon, bobbing just above your shoulders on a string."
+        ],
+        [
+          "23",
+          "Every time you blink, your facial features arrange themselves in a slightly different order."
+        ],
+        [
+          "24",
+          "An unseen voice announces “Incorrect!” immediately after you finish a sentence."
+        ],
+        [
+          "25",
+          "Your shoes appear to be giant rubber ducks, which squeak quietly with every step."
+        ],
+        [
+          "26",
+          "Everything you wear looks like it was knitted by a loving but catastrophically inept grandmother."
+        ],
+        [
+          "27",
+          "Your body appears to be inside an enormous fishbowl, with one bored goldfish swimming beside your head."
+        ],
+        [
+          "28",
+          "You look like a muscular pigeon in an absurdly elaborate suit of armour."
+        ],
+        [
+          "29",
+          "To you, every cat's meow sounds like a ferocious battle cry, and every dog's bark sounds like a magnificent operatic solo."
+        ],
+        [
+          "30",
+          "Whenever you open your mouth, a harmless puff of illusory confetti bursts out."
+        ],
+        [
+          "31",
+          "Your hands appear to be little wooden crocodile heads that occasionally snap at one another."
+        ],
+        [
+          "32",
+          "You look like a perfectly round version of yourself, with tiny apparent legs scurrying underneath."
+        ],
+        [
+          "33",
+          "An illusory frog wearing a judge's wig appears and solemnly bangs a gavel every time you disagree with someone."
+        ],
+        [
+          "34",
+          "Every time you turn around, a brief theatrical curtain appears and opens again."
+        ],
+        [
+          "35",
+          "Your eyebrows sprout a perfectly trimmed hedge. When someone compliments you, tiny topiary animals appear in it."
+        ],
+        [
+          "36",
+          "Your reflection insists on looking incredibly glamorous, regardless of your actual appearance."
+        ],
+        [
+          "37",
+          "Your hair, fur or head sprouts a little row of miniature flags, all inexplicably celebrating your birthday."
+        ],
+        [
+          "38",
+          "An illusory goose follows you, glaring at anyone who looks as if they might have bread."
+        ],
+        [
+          "39",
+          "Your voice is accompanied by a tiny choir singing a different note beneath each sentence."
+        ],
+        [
+          "40",
+          "Your face becomes a crudely painted portrait of itself, complete with visible brushstrokes."
+        ],
+        [
+          "41",
+          "Your head appears to vanish, leaving your neck and clothes perfectly visible. Everyone can still hear and understand you."
+        ],
+        [
+          "42",
+          "An illusory cat sits on your shoulder and continuously moves its mouth in apparent imitation of your speech."
+        ],
+        [
+          "43",
+          "Your clothing looks as though it is underwater, with imaginary seaweed drifting around your waist."
+        ],
+        [
+          "44",
+          "Your entire body appears upside down while you continue to move normally."
+        ],
+        [
+          "45",
+          "Your head appears the size of a grape, but your voice remains unchanged."
+        ],
+        [
+          "46",
+          "For no apparent reason, a banner unfurls above you declaring you the winner of the annual turnip contest."
+        ],
+        [
+          "47",
+          "Your face has the look of a badly inflated rubber mask. It squeaks whenever you make an expression."
+        ],
+        [
+          "48",
+          "Every time you sneeze, an illusory egg pops into existence, screams once, and vanishes."
+        ],
+        [
+          "49",
+          "An invisible tuba accompanies your every attempt at a dramatic entrance."
+        ],
+        [
+          "50",
+          "You seem to have a wobbling tower of tiny hats on your head, each wearing an even smaller hat."
+        ],
+        [
+          "51",
+          "A miniature chef appears on your shoulder, tastes your drink, recoils theatrically and writes a furious review."
+        ],
+        [
+          "52",
+          "You are seized by the conviction that ornamental bushes are the true local currency. You can still recognize and spend actual money."
+        ],
+        [
+          "53",
+          "You appear to be made of transparent jelly containing an entirely inaccurate cartoon skeleton."
+        ],
+        [
+          "54",
+          "A tiny illusory musician follows you and plays a sad tune every time you stop talking."
+        ],
+        [
+          "55",
+          "An illusory naturalist appears and narrates your ordinary movements as though observing a very strange animal in the wild."
+        ],
+        [
+          "56",
+          "An illusory pair of spectacles on your face keeps sliding down another illusory nose beneath it."
+        ],
+        [
+          "57",
+          "You look as though you are riding an invisible horse; imaginary coconut shells clop in the background."
+        ],
+        [
+          "58",
+          "Your fingers resemble ten miniature versions of your own face, each making a disapproving expression."
+        ],
+        [
+          "59",
+          "You grow two magnificent chicken wings made entirely of illusory cardboard."
+        ],
+        [
+          "60",
+          "An illusory paper crown appears and changes its inscription to a new, increasingly petty title every minute."
+        ],
+        [
+          "61",
+          "Your head seems to rotate gently like a weather vane, though you still look and see wherever you intend."
+        ],
+        [
+          "62",
+          "Your clothes appear to be a giant collection of loose tea bags, each labelled with your name."
+        ],
+        [
+          "63",
+          "A tiny mushroom with a monocle pops up beside your drink and asks absurd questions about the nature of existence."
+        ],
+        [
+          "64",
+          "Every time you laugh, a disembodied crowd gives a polite round of applause."
+        ],
+        [
+          "65",
+          "A tiny illusory door on your forehead opens and shuts; an irritated face peeks out and demands quiet."
+        ],
+        [
+          "66",
+          "A pet, familiar or nearby mundane object seems to be a celebrated philosopher. Its imaginary wisdom is just baffling nonsense."
+        ],
+        [
+          "67",
+          "Your tail, or an illusory substitute if you have none, wears a bow tie and conducts nearby conversation like an orchestra."
+        ],
+        [
+          "68",
+          "Your body appears covered in hundreds of googly eyes, all facing in different directions."
+        ],
+        [
+          "69",
+          "You are followed by an illusory applause sign that lights up at utterly inappropriate moments."
+        ],
+        [
+          "70",
+          "A pair of decorative horns detaches from your head and flutters around it like territorial gulls."
+        ],
+        [
+          "71",
+          "Your torso resembles a wooden barrel with your head awkwardly sticking out of the lid."
+        ],
+        [
+          "72",
+          "A tiny illusory horse gallops around your feet, periodically stopping to demand a toll."
+        ],
+        [
+          "73",
+          "Whenever you prepare for an especially heroic action, an illusory transformation sequence surrounds you with ribbons and sparkles and changes your apparent outfit."
+        ],
+        [
+          "74",
+          "Every time you raise your hand, an illusory puppet gestures a split second later, as if struggling to keep up."
+        ],
+        [
+          "75",
+          "A small cloud shaped like your face hovers above your head and mimics every expression with a much worse attitude."
+        ],
+        [
+          "76",
+          "Your clothes seem to be enormous playing cards held together by tiny clothes pegs."
+        ],
+        [
+          "77",
+          "An illusory skeleton wearing a bowler hat accompanies you and deeply regrets every decision you make."
+        ],
+        [
+          "78",
+          "When you hiccup, little illusory bubbles in the shape of lemons burst with the sound of a tiny service bell."
+        ],
+        [
+          "79",
+          "Your eyes grow enormous and cartoonishly expressive, complete with exaggerated blinking."
+        ],
+        [
+          "80",
+          "An illusory tiny oracle rolls out a scroll containing an absurdly precise prediction about your next sneeze, then runs away."
+        ],
+        [
+          "81",
+          "You resemble a gigantic walking birthday cake with candles that cannot burn anything."
+        ],
+        [
+          "82",
+          "A pair of invisible drummers produces a faint roll whenever you pause for emphasis, even when nothing important is happening."
+        ],
+        [
+          "83",
+          "Your voice becomes that of a gruff pirate accompanied by a second voice that keeps correcting your nautical terminology."
+        ],
+        [
+          "84",
+          "You appear to be wearing a large furry animal costume whose head is looking the wrong way."
+        ],
+        [
+          "85",
+          "Your silhouette resembles a scarecrow; imaginary crows periodically land in impossible positions around you."
+        ],
+        [
+          "86",
+          "Your speech is followed by a delayed echo that solemnly corrects your grammar, whether or not it needs correcting."
+        ],
+        [
+          "87",
+          "Every step causes a little illusory gravestone to rise behind you, depicting the death of your previous dignity."
+        ],
+        [
+          "88",
+          "You develop an impossibly tall hairstyle with a tiny illusory adventurer climbing up the side."
+        ],
+        [
+          "89",
+          "Your body appears made of living embroidery, with tiny stitches rearranging themselves whenever you change expression."
+        ],
+        [
+          "90",
+          "Your face appears on every nearby mug for a moment whenever someone raises a toast."
+        ],
+        [
+          "91",
+          "For some reason doors now strike you as a deeply suspicious invention. You can open them normally, but your reflection looks astonished each time."
+        ],
+        [
+          "92",
+          "You become an animated painting of yourself whose background refuses to match the room."
+        ],
+        [
+          "93",
+          "All your gestures seem to be performed in absurd slow motion, while your actual movements and actions occur at their normal speed."
+        ],
+        [
+          "94",
+          "Every time you draw a weapon, tool or other implement, a voice from it cries “NOT AGAIN!”"
+        ],
+        [
+          "95",
+          "An enormous illusory crab claw rises out of your glass and solemnly shakes your hand before retreating."
+        ],
+        [
+          "96",
+          "You appear to be a towering, elaborately crowned roast chicken, but your actual form and abilities are unchanged."
+        ],
+        [
+          "97",
+          "Three miniature copies of you appear and hold a frantic committee meeting about the wisdom of your decision to drink."
+        ],
+        [
+          "98",
+          "A tiny fey solicitor appears, waves a ludicrously long contract, declares your dignity forfeit and leaves you a vanishing receipt."
+        ],
+        [
+          "99",
+          "An illusory parade of tiny versions of your companions reenacts your entrance into the tavern, with scandalously exaggerated impressions."
+        ],
+        [
+          "100",
+          "An elaborate illusory door opens overhead. A formidable fey or fiendish grandmother leans out, takes you gently by the ear and tells mortifying childhood stories until the illusion disappears."
+        ]
+      ],
+      "outro": [
+        "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
+      ]
+    }
+  ]
+}
