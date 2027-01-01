@@ -5,7 +5,7 @@
       {
         "json": "CFCE2026",
         "abbreviation": "CFCE",
-        "full": "Chaos at the Food Court: Modern Earth",
+        "full": "Chaos at the Food Court",
         "authors": [
           "Offscreen Worlds"
         ],
@@ -14,11 +14,11 @@
     ],
     "edition": "one",
     "dateAdded": 1795300000,
-    "dateLastModified": 1798692815
+    "dateLastModified": 1798811254
   },
   "adventure": [
     {
-      "name": "Chaos at the Food Court: Modern Earth",
+      "name": "Chaos at the Food Court",
       "id": "CF-2026-1",
       "source": "CFCE2026",
       "group": "homebrew",
