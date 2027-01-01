@@ -21,7 +21,7 @@
     ],
     "edition": "one",
     "dateAdded": 1790311590,
-    "dateLastModified": 1798811503
+    "dateLastModified": 1798811704
   },
   "adventure": [
     {
@@ -334,7 +334,7 @@
                       "type": "image",
                       "href": {
                         "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/trouble-at-grogs/img/player/happy_orc_social.webp"
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/player/happy_orc_social.webp"
                       },
                       "imageType": "mapPlayer",
                       "title": "The Happy Orc — Social Setup",
@@ -369,7 +369,7 @@
                     }
                   ]
                 },
-                "{@link Open Social Map|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/trouble-at-grogs/img/player/happy_orc_social.webp}"
+                "{@link Open Social Map|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/player/happy_orc_social.webp}"
               ]
             },
             {
@@ -710,7 +710,7 @@
                       "type": "image",
                       "href": {
                         "type": "external",
-                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/trouble-at-grogs/img/dm/happy_orc_combat.webp"
+                        "url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/dm/happy_orc_combat.webp"
                       },
                       "imageType": "map",
                       "title": "The Happy Orc — Combat Setup",
@@ -745,7 +745,7 @@
                     }
                   ]
                 },
-                "{@link Open Combat Map|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/main/one-shots/trouble-at-grogs/img/dm/happy_orc_combat.webp}"
+                "{@link Open Combat Map|https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/img/dm/happy_orc_combat.webp}"
               ]
             },
             {
