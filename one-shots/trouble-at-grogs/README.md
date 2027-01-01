@@ -1,19 +1,14 @@
 # Trouble at Grog's — 5etools Assets
 
-Other one-shots, including Josric Pickle's Practical Course, are in [one-shots/](../).
+Hall of Heroes three-hour qualification one-shot, adapted from the original adventure by Grant and David Boucher.
 
-Hall of Heroes DM qualification one-shot conversion of the older published adventure **Trouble at Grog's**.
+- Current release: **v2.1** — **3–6 level-5 characters**, four party-size combat dashboards.
+- Setting: Dagger Rock, Faerûn; The Happy Troll, with Grog as a friendly retired forest troll.
+- Investigation: location-based, convincing chains of proof, natural public confrontation and early genuine wins.
+- Maps: keyed 28 × 20 tavern, matching player views and four scaled DM deployments; all static map images link to the full resolution.
+- Standard appendices: Liv’s Drink Table and The Tavern Brawl.
 
-- Live 5etools update file: `Trouble_at_Grogs_5etools_CURRENT.json`
-- Historical snapshot: `Trouble_at_Grogs_5etools_v0.5.json`
-- Baseline: **4 level-6 characters**, scalable for levels **4–8** and mixed-level Hall tables
-- Runtime target: **3 hours**
-- Setting: **Dagger Rock, Faerûn**
-- Physical maps: **one simple NCFA-style finale map**
-
-`Trouble_at_Grogs_5etools_CURRENT.json` is the canonical live/update target. Versioned snapshots are recovery points and should not replace the live file during normal updates.
-
-The adventure preserves the original mystery and comedy while using modern redundant clue design, a three-beat investigation structure, fail-forward investigation, and a timed combat finale.
+The canonical file and custom repository catalog use the same stable adventure and source identifiers. Use Update All for existing installs. Earlier versioned snapshots and older level-3/level-6 setups are historical, not the current table rules.
 
 ## 5etools import
 
