@@ -1,0 +1,39 @@
+name: Refresh 5etools homebrew catalog
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'one-shots/**.json'
+      - 'one-shots/**/*.json'
+      - 'homebrew/sources.json'
+      - 'homebrew/sync.py'
+      - '.github/workflows/refresh-homebrew.yml'
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: offscreen-worlds-homebrew-catalog
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Generate and validate
+        run: python3 homebrew/sync.py
+      - name: Publish generated changes only
+        run: |
+          git add homebrew/adventure homebrew/_generated homebrew/manifest.json
+          if git diff --cached --quiet; then
+            echo "Catalog already current"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh homebrew catalog"
+          git push origin HEAD:main
