@@ -9,21 +9,21 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "dateLastModified": 1798692815,
-        "_dateLastModifiedHash": "github-link-repair-1798692815"
+        "dateLastModified": 1798810923,
+        "_dateLastModifiedHash": "metadata-normalization-1798810923"
       }
     ],
     "edition": "classic",
     "dateAdded": 1791188839,
-    "dateLastModified": 1798692815,
-    "_dateLastModifiedHash": "github-link-repair-1798692815"
+    "dateLastModified": 1798810923,
+    "_dateLastModifiedHash": "metadata-normalization-1798810923"
   },
   "adventure": [
     {
       "name": "Josric Pickle's Practical Course for Adventurers",
       "id": "JPTC-1",
       "source": "JPTC2026",
-      "group": "other",
+      "group": "homebrew",
       "published": "2026-10-05",
       "storyline": "Hall One-Shots",
       "level": {
