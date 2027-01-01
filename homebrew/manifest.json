@@ -65,10 +65,10 @@
   {
     "title": "Trouble at Grog's",
     "source": "TGHall2026",
-    "version": "2.1",
+    "version": "2.2",
     "canonical_url": "https://raw.githubusercontent.com/sefjoe/one-shots-5etools/refs/heads/main/one-shots/trouble-at-grogs/Trouble_at_Grogs_5etools_CURRENT.json",
-    "canonical_sha256": "40c079925589b2ec1d222f8245194f4a00373c1233446e378ed03dbc1d370298",
-    "catalog_sha256": "40c079925589b2ec1d222f8245194f4a00373c1233446e378ed03dbc1d370298",
+    "canonical_sha256": "0c3fe38d51bbff5d532925ba8fc975e21401695b5bd01d94a513f0f7b5321b54",
+    "catalog_sha256": "0c3fe38d51bbff5d532925ba8fc975e21401695b5bd01d94a513f0f7b5321b54",
     "private_notes_omitted": false
   }
 ]
