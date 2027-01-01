@@ -5,7 +5,7 @@
       {
         "json": "TGHall2026",
         "abbreviation": "TGH",
-        "full": "Trouble at Grog's — Hall Qualification Conversion",
+        "full": "Trouble at Grog's",
         "version": "1.9-appendices",
         "authors": [
           "Grant Boucher",
@@ -17,13 +17,13 @@
           "ChatGPT",
           "Offscreen Worlds"
         ],
-        "dateLastModified": 1798810923
+        "dateLastModified": 1798811254
       }
     ],
     "edition": "one",
     "dateAdded": 1790311590,
-    "dateLastModified": 1798810923,
-    "_dateLastModifiedHash": "metadata-normalization-1798810923"
+    "dateLastModified": 1798811254,
+    "_dateLastModifiedHash": "title-normalization-1798811254"
   },
   "adventure": [
     {
